@@ -1,0 +1,2283 @@
+{
+  "id": "keats",
+  "unit": "Unit II",
+  "title": "John Keats: The Great Odes of 1819",
+  "shortTitle": "Keats",
+  "texts": [
+    "Ode to a Nightingale",
+    "Ode on a Grecian Urn",
+    "To Autumn"
+  ],
+  "hook": "Imagine being 23 and broke. You just watched your younger brother die of tuberculosis (a deadly lung disease), and you know you might be next. Instead of giving up, you write three of the greatest poems in English in a single year (1819). That is John Keats—a poet who turns fever, heartbreak, and fleeting beauty into pure sensory magic.",
+  "warmup": {
+    "watch": "Watch a 5-minute animated summary of Keats's 'Ode to a Nightingale' or 'Ode on a Grecian Urn' on YouTube (such as TED-Ed or CrashCourse) to hear the rhythm aloud. Warning: many short videos make Keats sound purely dreamy or escapist, whereas the actual poems always pull him back to harsh human reality and unanswered questions.",
+    "inOneMinute": [
+      "Keats (1795–1821) wrote all three prescribed odes in 1819 (his 'annus mirabilis', or year of wonders) and published them in 1820.",
+      "Memory hook — The 3-Ode Journey: Nightingale = trying to escape pain through imagination (and failing); Grecian Urn = trying to freeze beauty in art (and finding it cold); To Autumn = accepting time, change, and death peacefully.",
+      "Key concept: Negative Capability — the power to sit with doubts and mysteries without rushing for logical answers.",
+      "Keats is the master of sensuousness (writing that appeals to sight, sound, smell, taste, and touch all at once).",
+      "In 'Ode to a Nightingale', the bird's song is immortal as a symbol of nature's continuity, while humans age and die.",
+      "In 'Ode on a Grecian Urn', art freezes a moment forever—the lover never kisses, but his love never fades either.",
+      "In 'To Autumn', there is no 'I' (the speaker disappears) and no rebellion against winter; ripeness and fading are both part of nature's music.",
+      "Exam alert: The third poem is titled 'To Autumn' (NOT 'Ode to Autumn', even though one DU PYQ and the SOL notes mistakenly call it that)."
+    ]
+  },
+  "author": {
+    "life": [
+      "Born in London in 1795 to a stable-keeper's family; orphaned by age 14 (father died in a riding accident in 1804, mother died of tuberculosis in 1810).",
+      "Trained as a surgeon-apothecary (doctor/pharmacist) at Guy's Hospital, which gave him sharp medical awareness of pain, fever, and decay (seen in 'palsy', 'spectre-thin', 'burning forehead').",
+      "Gave up medicine in 1816 to devote himself to poetry, facing harsh class-based mockery from conservative magazines (who sneered at him as a 'Cockney' upstart).",
+      "Nursed his younger brother Tom until Tom died of tuberculosis in December 1818 ('Where youth grows pale, and spectre-thin, and dies').",
+      "Fell deeply in love with Fanny Brawne in 1818–1819, but poverty and illness prevented marriage—fueling his obsession with unfulfilled desire and fleeting love.",
+      "Contracted tuberculosis himself in 1820 and died in Rome in February 1821 at just 25; Shelley mourned him in 'Adonais'."
+    ],
+    "context": [
+      "Second-generation Romantic (alongside Byron and Shelley), writing after the French Revolution's hopes had soured and during post-Waterloo conservative repression in England.",
+      "All three odes were composed in 1819 (Nightingale and Grecian Urn in May 1819; To Autumn in September 1819) and published in July 1820 in 'Lamia, Isabella, The Eve of St. Agnes, and Other Poems'.",
+      "The 1820 volume appeared in a society increasingly shaped by Jeremy Bentham's Utilitarianism (measuring everything by practical usefulness), which mocked poetry as impractical daydreaming.",
+      "Inspired by classical Greek art and the Elgin Marbles at the British Museum, which Keats visited with painter Benjamin Robert Haydon.",
+      "Memory hook — The 1819 Timeline: Spring (May 1819) = 'Nightingale' & 'Grecian Urn' (restless questioning); Autumn (September 1819) = 'To Autumn' (calm acceptance after walking near Winchester)."
+    ],
+    "bigIdeas": [
+      "Negative Capability (Dec 1817 letter to George and Thomas Keats): the power to stay in 'uncertainties, mysteries, doubts, without any irritable reaching after fact and reason.' Think of it like watching a magic trick without demanding to see the wires backstage.",
+      "The Chameleon Poet: Wordsworth practised the 'egotistical sublime' (where everything filters through the poet's own ego). Keats believed a poet has no fixed identity and enters the life of a sparrow, a tree, or a Grecian urn.",
+      "Keats's Quiet Sublime: Edmund Burke and Wordsworth linked the sublime (overwhelming awe) to towering mountains, storms, and terror. Keats finds a quieter, sensory sublime in passing time and fragile beauty—like 'magic casements' in 'Nightingale' or the vast sunset sky in 'To Autumn'.",
+      "Pain and Joy Are Twins (Oxymoronic Experience): Intense pleasure always carries a shadow of pain ('My heart aches'). Think of them as two sides of the same coin: you cannot have one without the other.",
+      "Art vs. Life Paradox: Art outlives humans and preserves beauty forever, yet it is 'cold' and lifeless. Real life is warm and passionate, yet it decays and dies.",
+      "Sensuousness as a Path to Truth: Keats trusts physical senses (taste of wine, scent of flowers, warmth of sun) to explore deep truths. He called this 'a Life of Sensations rather than of Thoughts'."
+    ]
+  },
+  "works": [
+    {
+      "name": "Ode to a Nightingale",
+      "fullText": "My heart aches, and a drowsy numbness pains\nMy sense, as though of hemlock I had drunk,\nOr emptied some dull opiate to the drains\nOne minute past, and Lethe-wards had sunk:\n'Tis not through envy of thy happy lot,\nBut being too happy in thine happiness,—\nThat thou, light-winged Dryad of the trees\nIn some melodious plot\nOf beechen green, and shadows numberless,\nSingest of summer in full-throated ease.\n\nO, for a draught of vintage! that hath been\nCool'd a long age in the deep-delved earth,\nTasting of Flora and the country green,\nDance, and Provençal song, and sunburnt mirth!\nO for a beaker full of the warm South,\nFull of the true, the blushful Hippocrene,\nWith beaded bubbles winking at the brim,\nAnd purple-stained mouth;\nThat I might drink, and leave the world unseen,\nAnd with thee fade away into the forest dim:\n\nFade far away, dissolve, and quite forget\nWhat thou among the leaves hast never known,\nThe weariness, the fever, and the fret\nHere, where men sit and hear each other groan;\nWhere palsy shakes a few, sad, last gray hairs,\nWhere youth grows pale, and spectre-thin, and dies;\nWhere but to think is to be full of sorrow\nAnd leaden-eyed despairs,\nWhere Beauty cannot keep her lustrous eyes,\nOr new Love pine at them beyond to-morrow.\n\nAway! away! for I will fly to thee,\nNot charioted by Bacchus and his pards,\nBut on the viewless wings of Poesy,\nThough the dull brain perplexes and retards:\nAlready with thee! tender is the night,\nAnd haply the Queen-Moon is on her throne,\nCluster'd around by all her starry Fays;\nBut here there is no light,\nSave what from heaven is with the breezes blown\nThrough verdurous glooms and winding mossy ways.\n\nI cannot see what flowers are at my feet,\nNor what soft incense hangs upon the boughs,\nBut, in embalmed darkness, guess each sweet\nWherewith the seasonable month endows\nThe grass, the thicket, and the fruit-tree wild;\nWhite hawthorn, and the pastoral eglantine;\nFast fading violets cover'd up in leaves;\nAnd mid-May's eldest child,\nThe coming musk-rose, full of dewy wine,\nThe murmurous haunt of flies on summer eves.\n\nDarkling I listen; and, for many a time\nI have been half in love with easeful Death,\nCall'd him soft names in many a mused rhyme,\nTo take into the air my quiet breath;\nNow more than ever seems it rich to die,\nTo cease upon the midnight with no pain,\nWhile thou art pouring forth thy soul abroad\nIn such an ecstasy!\nStill wouldst thou sing, and I have ears in vain—\nTo thy high requiem become a sod.\n\nThou wast not born for death, immortal Bird!\nNo hungry generations tread thee down;\nThe voice I hear this passing night was heard\nIn ancient days by emperor and clown:\nPerhaps the self-same song that found a path\nThrough the sad heart of Ruth, when, sick for home,\nShe stood in tears amid the alien corn;\nThe same that oft-times hath\nCharm'd magic casements, opening on the foam\nOf perilous seas, in faery lands forlorn.\n\nForlorn! the very word is like a bell\nTo toll me back from thee to my sole self!\nAdieu! the fancy cannot cheat so well\nAs she is fam'd to do, deceiving elf.\nAdieu! adieu! thy plaintive anthem fades\nPast the near meadows, over the still stream,\nUp the hill-side; and now 'tis buried deep\nIn the next valley-glades:\nWas it a vision, or a waking dream?\nFled is that music:—Do I wake or sleep?",
+      "basics": [
+        "Written in May 1819 (in the garden of Wentworth Place, Hampstead); published in July 1819 in 'Annals of the Fine Arts' and collected in the 1820 volume.",
+        "Form: 8 ten-line stanzas. Each stanza blends a Shakespearean quatrain (abab) with a Petrarchan sestet (cdecde).",
+        "Metre: Iambic pentameter (10 syllables per line), EXCEPT line 8 of every stanza, which is shortened to iambic trimeter (6 syllables)—creating a sudden pause or sigh.",
+        "Speaker: A weary, mortal poet-listener addressing an unseen nightingale singing in a dark beech wood."
+      ],
+      "summary": [
+        "The poem opens with a paradox (a seeming contradiction that holds truth). The speaker feels a drug-like numbness and heartache. He is not jealous of the nightingale; he feels 'too happy' in its effortless summer song.\n\nMemory hook — Noise-Cancelling Headphones: Think of the speaker putting on headphones to block out a noisy, painful world. First he wishes for (1) Wine to numb his pain and flee the 'fever and the fret' of aging and death. Then he rejects wine for (2) Poetry ('viewless wings of Poesy'). Poetry flies him into a pitch-dark, flower-scented forest where he guesses each bloom by smell.",
+        "In the dark forest, he tries escape vehicle (3) Easeful Death. He thinks it would be 'rich to die' painlessly at midnight while the bird sings his funeral song. Then reality hits: death would turn him into a deaf 'sod' (lump of earth) unable to hear the music.\n\nNext, he calls the bird 'immortal' because its song has echoed unchanged across history. Emperors, clowns, the lonely Biblical figure Ruth, and fairy-tale princesses all heard this same song.",
+        "Suddenly, the word 'forlorn' (abandoned and lonely) rings like a funeral bell. It snaps him back to his lonely human self. He calls imagination a 'deceiving elf' because its illusion cannot last.\n\nAs the bird's song fades over hills and valleys, the speaker is left confused. He cannot tell reality from dream: 'Do I wake or sleep?'"
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (lines 1-10)",
+          "explain": "The speaker feels a drowsy, drug-like numbness, as if he drank hemlock (poison) or opium. He feels like he is sinking toward Lethe (the Greek river of forgetfulness). His pain comes from over-empathy with the nightingale. He imagines the bird as a 'light-winged Dryad' (wood-nymph) singing effortlessly of summer."
+        },
+        {
+          "part": "Stanza 2 (lines 11-20)",
+          "explain": "He longs for aged, earth-cooled wine from warm southern Europe (Provence). He connects this wine with dance, music, and poetic inspiration ('blushful Hippocrene', the fountain of the Muses). He wants wine to help him slip away unseen into the dark forest with the bird."
+        },
+        {
+          "part": "Stanza 3 (lines 21-30)",
+          "explain": "He lists everything the bird never knows: human exhaustion ('weariness, the fever, and the fret') and old age ('palsy', or shaking limbs). He mourns early death ('youth grows pale, and spectre-thin, and dies'—an echo of his brother Tom). On earth, thinking brings despair, and Beauty and Love fade quickly."
+        },
+        {
+          "part": "Stanza 4 (lines 31-40)",
+          "explain": "He rejects wine ('Bacchus and his pards', the wine-god and his leopards). Instead, he flies on 'the viewless wings of Poesy' (invisible wings of poetry), though his 'dull brain' (rational thought) slows him down. Suddenly he is in the forest under a moonlit sky. Only faint breezes blow light through the thick green shadows ('verdurous glooms')."
+        },
+        {
+          "part": "Stanza 5 (lines 41-50)",
+          "explain": "In total darkness ('embalmed darkness'—sweet-smelling, yet hinting at embalming the dead), he cannot see the flowers. He identifies them by scent and touch: hawthorn, eglantine, fading violets, and the musk-rose full of 'dewy wine' and buzzing flies."
+        },
+        {
+          "part": "Stanza 6 (lines 51-60)",
+          "explain": "Listening in the dark ('Darkling'), he admits he has often been 'half in love with easeful Death.' Dying painlessly at midnight during the bird's ecstasy feels 'rich'. Then he realizes death would make him a deaf 'sod' (clod of earth) unable to hear the bird's 'high requiem' (funeral mass)."
+        },
+        {
+          "part": "Stanza 7 (lines 61-70)",
+          "explain": "He calls the bird 'immortal'—not because one bird lives forever, but because its timeless song defies 'hungry generations.' Emperors and peasants ('clown') heard this same song in ancient times. Homesick Ruth in the Bible heard it amid 'alien corn' (foreign grain), and it opened 'magic casements' (enchanted windows) in 'faery lands forlorn.'"
+        },
+        {
+          "part": "Stanza 8 (lines 71-80)",
+          "explain": "The word 'forlorn' rings like a church bell, tolling him back to his 'sole self' (lonely reality). He bids the bird 'Adieu!' and calls fancy (imagination) a 'deceiving elf' whose spell cannot last. As the song fades across meadows and valleys, he ends in doubt: 'Was it a vision, or a waking dream? / Fled is that music:—Do I wake or sleep?'"
+        }
+      ],
+      "devices": [
+        {
+          "device": "Synaesthesia (blending senses)",
+          "example": "Tasting of Flora and the country green / Dance, and Provençal song, and sunburnt mirth",
+          "effect": "Mixes taste, sight, sound, and warmth so the wine feels like an entire joyful summer landscape."
+        },
+        {
+          "device": "Alliteration & Onomatopoeia",
+          "example": "beaded bubbles winking at the brim / murmurous haunt of flies",
+          "effect": "Explosive 'b' sounds mimic wine fizzing; nasal 'm' and 'n' sounds recreate the hum of summer insects."
+        },
+        {
+          "device": "Oxymoron & Paradox",
+          "example": "aching pleasure / too happy in thine happiness / embalmed darkness",
+          "effect": "Captures Keats's core truth: extreme joy and deep pain live inside the same moment."
+        },
+        {
+          "device": "Allusion (Classical & Biblical)",
+          "example": "Lethe-wards / Dryad / Hippocrene / sad heart of Ruth",
+          "effect": "Connects the poet's private midnight sadness to ancient myth and universal human longing."
+        },
+        {
+          "device": "Shortened 8th Line (Trimeter)",
+          "example": "In some melodious plot / To thy high requiem become a sod",
+          "effect": "Breaks the steady iambic pentameter rhythm like a catch in the throat or a moment of stillness."
+        }
+      ],
+      "solSays": [
+        "The poem contrasts the bird's spontaneous, joyous world with the tragic, disease-ridden world of humans ('fever and the fret').",
+        "Keats uses the ode form (lyric apostrophe) to create an internal dialogue between the human 'I' and the non-human bird.",
+        "Following John Barnard, the poem's tension between flux (change) and stasis (stillness), sensation and thought, is built into its very structure.",
+        "The nightingale is 'immortal' as a symbol of its species and its timeless song across history and geography, not as a single living bird.",
+        "The ending ('Do I wake or sleep?') undermines the visionary flight, showing that imagination cannot permanently shield humans from reality."
+      ]
+    },
+    {
+      "name": "Ode on a Grecian Urn",
+      "fullText": "Thou still unravish'd bride of quietness,\nThou foster-child of silence and slow time,\nSylvan historian, who canst thus express\nA flowery tale more sweetly than our rhyme:\nWhat leaf-fring'd legend haunts about thy shape\nOf deities or mortals, or of both,\nIn Tempe or the dales of Arcady?\nWhat men or gods are these? What maidens loth?\nWhat mad pursuit? What struggle to escape?\nWhat pipes and timbrels? What wild ecstasy?\n\nHeard melodies are sweet, but those unheard\nAre sweeter; therefore, ye soft pipes, play on;\nNot to the sensual ear, but, more endear'd,\nPipe to the spirit ditties of no tone:\nFair youth, beneath the trees, thou canst not leave\nThy song, nor ever can those trees be bare;\nBold Lover, never, never canst thou kiss,\nThough winning near the goal yet, do not grieve;\nShe cannot fade, though thou hast not thy bliss,\nFor ever wilt thou love, and she be fair!\n\nAh, happy, happy boughs! that cannot shed\nYour leaves, nor ever bid the Spring adieu;\nAnd, happy melodist, unwearied,\nFor ever piping songs for ever new;\nMore happy love! more happy, happy love!\nFor ever warm and still to be enjoy'd,\nFor ever panting, and for ever young;\nAll breathing human passion far above,\nThat leaves a heart high-sorrowful and cloy'd,\nA burning forehead, and a parching tongue.\n\nWho are these coming to the sacrifice?\nTo what green altar, O mysterious priest,\nLead'st thou that heifer lowing at the skies,\nAnd all her silken flanks with garlands drest?\nWhat little town by river or sea shore,\nOr mountain-built with peaceful citadel,\nIs emptied of this folk, this pious morn?\nAnd, little town, thy streets for evermore\nWill silent be; and not a soul to tell\nWhy thou art desolate, can e'er return.\n\nO Attic shape! Fair attitude! with brede\nOf marble men and maidens overwrought,\nWith forest branches and the trodden weed;\nThou, silent form, dost tease us out of thought\nAs doth eternity: Cold Pastoral!\nWhen old age shall this generation waste,\nThou shalt remain, in midst of other woe\nThan ours, a friend to man, to whom thou say'st,\n\"Beauty is truth, truth beauty,—that is all\nYe know on earth, and all ye need to know.\"",
+      "basics": [
+        "Written in May 1819 (inspired by ancient Greek vases and the Elgin Marbles at the British Museum); published in 1820.",
+        "Form: 5 ten-line stanzas in iambic pentameter.",
+        "Rhyme scheme: Each stanza opens with a Shakespearean quatrain (abab) followed by a variable sestet (cdedce in stanzas 1 & 5, cdeced in 2, cdecde in 3 & 4).",
+        "Speaker: An observer questioning an ancient marble urn decorated with carved scenes of pursuit, music, and sacrifice."
+      ],
+      "summary": [
+        "The speaker addresses an ancient Greek urn (a marble vase) as an untouched bride of quietness. He also calls it a 'Sylvan historian' (a forest storyteller) that tells tales better than poetry.\n\nHe studies the carved figures: gods or men chasing reluctant maidens, and musicians playing pipes. He bombards the silent urn with rapid questions.",
+        "Memory hook — The Frozen Screenshot: Imagine taking a screenshot at the best moment of a movie. The speaker praises 'unheard' melodies (music imagined by the spirit, not heard by ears). On the urn, the piper will never stop playing, and the trees will never lose their leaves. The 'Bold Lover' will never kiss his beloved, yet she will never grow old and his love will stay fresh.\n\nIn Stanza 3, he repeats 'happy' six times. He celebrates this timeless love as far above human passion, which leaves people exhausted with 'a burning forehead, and a parching tongue.'",
+        "In Stanza 4, the mood shifts to a solemn ritual. A priest leads a decorated heifer (young cow) to sacrifice, followed by townsfolk. The poet suddenly realizes their little town will stay empty forever, with no one able to return and explain why.\n\nIn Stanza 5, he steps back and calls the urn a 'Cold Pastoral'—eternal and silent, teasing us out of thought. Yet when our generation dies of old age, the urn will remain as a 'friend to man'. It delivers its famous riddle: 'Beauty is truth, truth beauty.'"
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (lines 1-10)",
+          "explain": "The speaker greets the urn with three metaphors: 'unravish'd bride of quietness' (untouched by time), 'foster-child of silence and slow time', and 'Sylvan historian' (forest storyteller). He examines the 'leaf-fring'd legend' of gods or mortals chasing 'maidens loth' (reluctant girls) amidst pipes and tambourines ('timbrels'). The stanza ends in seven breathless questions."
+        },
+        {
+          "part": "Stanza 2 (lines 11-20)",
+          "explain": "He states that 'Heard melodies are sweet, but those unheard / Are sweeter.' Art's silent music appeals to the spirit rather than the physical ('sensual') ear. He comforts the 'Bold Lover' who is frozen inches from a kiss. Though he can never achieve 'bliss', his beloved will never fade and his love will stay eternal."
+        },
+        {
+          "part": "Stanza 3 (lines 21-30)",
+          "explain": "The speaker celebrates the frozen spring ('happy, happy boughs'), the tireless musician, and the 'happy, happy love' that is always warm and young. He contrasts this with real human passion, which burns out. Real passion leaves a 'heart high-sorrowful and cloy'd' (over-satisfied and sick), a hot forehead, and a dry tongue."
+        },
+        {
+          "part": "Stanza 4 (lines 31-40)",
+          "explain": "Turning to the other side of the urn, he sees a 'mysterious priest' leading a lowing heifer dressed in garlands to a green altar. He imagines the 'little town' by river, sea, or mountain from which these people came. That town is now permanently 'desolate' (empty) and silent because its citizens are frozen on the urn."
+        },
+        {
+          "part": "Stanza 5 (lines 41-50)",
+          "explain": "Addressing the urn as an 'Attic shape' (classical Greek form) and 'Cold Pastoral' (lifeless countryside scene), he admits its silent eternity 'dost tease us out of thought.' Yet after old age wastes this generation, the urn will outlive human sorrow as a 'friend to man'. It speaks the famous final lines: 'Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to know.'"
+        }
+      ],
+      "devices": [
+        {
+          "device": "Apostrophe (addressing an inanimate object)",
+          "example": "Thou still unravish'd bride of quietness",
+          "effect": "Turns a silent stone vase into a living partner in conversation, creating drama."
+        },
+        {
+          "device": "Paradox",
+          "example": "Heard melodies are sweet, but those unheard / Are sweeter",
+          "effect": "Shows that imagination can experience a purer, timeless beauty than physical senses can."
+        },
+        {
+          "device": "Anaphora & Repetition",
+          "example": "Ah, happy, happy boughs! ... More happy love! more happy, happy love! / For ever...",
+          "effect": "The obsessive repetition of 'happy' and 'for ever' reveals the speaker's desperate wish to convince himself that frozen art is better than mortal life."
+        },
+        {
+          "device": "Rhetorical Questions",
+          "example": "What men or gods are these? What maidens loth? / Who are these coming to the sacrifice?",
+          "effect": "Enacts Keats's 'Negative Capability'—the poem thrives on mystery rather than forcing factual answers."
+        },
+        {
+          "device": "Oxymoron",
+          "example": "Cold Pastoral",
+          "effect": "Captures the central tension of art: it depicts warm countryside life ('Pastoral'), yet it is made of lifeless, unfeeling stone ('Cold')."
+        }
+      ],
+      "solSays": [
+        "Inspired by Keats's visits to the British Museum, the poem treats the urn as a timeless art object existing beyond human aging and decay.",
+        "In Stanza 2, the 'unheard melodies' represent metaphysical beauty that appeals to the soul rather than just the physical senses.",
+        "Stanza 3 exposes a 'living-death' paradox: everything on the urn is eternally young, yet completely motionless and unfulfilled.",
+        "In Stanza 4, the emptied town shows the limits of art—it freezes a moment but cannot answer real-world questions of origin or return.",
+        "In Stanza 5, the urn is both 'Cold Pastoral' (distant from mortal warmth) and 'a friend to man' that consoles future generations through 'Beauty is truth, truth beauty.'"
+      ]
+    },
+    {
+      "name": "To Autumn",
+      "fullText": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run;\nTo bend with apples the moss'd cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more,\nAnd still more, later flowers for the bees,\nUntil they think warm days will never cease,\nFor Summer has o'er-brimm'd their clammy cells.\n\nWho hath not seen thee oft amid thy store?\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind;\nOr on a half-reap'd furrow sound asleep,\nDrows'd with the fume of poppies, while thy hook\nSpares the next swath and all its twined flowers:\nAnd sometimes like a gleaner thou dost keep\nSteady thy laden head across a brook;\nOr by a cyder-press, with patient look,\nThou watchest the last oozings hours by hours.\n\nWhere are the songs of Spring? Ay, where are they?\nThink not of them, thou hast thy music too,—\nWhile barred clouds bloom the soft-dying day,\nAnd touch the stubble-plains with rosy hue;\nThen in a wailful choir the small gnats mourn\nAmong the river sallows, borne aloft\nOr sinking as the light wind lives or dies;\nAnd full-grown lambs loud bleat from hilly bourn;\nHedge-crickets sing; and now with treble soft\nThe red-breast whistles from a garden-croft;\nAnd gathering swallows twitter in the skies.",
+      "basics": [
+        "Written on 19 September 1819 after a calm walk through stubble-fields near Winchester; published in 1820. Keats's last great ode.",
+        "Title note: The exact title is 'To Autumn' (NOT 'Ode to Autumn').",
+        "Form: 3 eleven-line stanzas in iambic pentameter (10 lines + 1 extra line forming a rhyming couplet before the final line).",
+        "Rhyme scheme: abab cdedcce (Stanza 1 uses abab cd ed cce; Stanzas 2 & 3 use abab cde cdde).",
+        "Speaker: An invisible, selfless observer—notice there is NO 'I' anywhere in the poem!"
+      ],
+      "summary": [
+        "Memory hook — The 3 Stages of Day, Season, and Harvest: Stanza 1 = Morning / Early Autumn (ripeness and growth). Stanza 2 = Noon / Mid-Autumn (harvest and rest). Stanza 3 = Evening / Late Autumn (music and farewell).\n\nIn Stanza 1, Autumn and the 'maturing sun' are 'close bosom-friends'. They playfully plot to overload vines, bend apple trees with weight, and swell gourds. They even trick bees into thinking summer will never end.",
+        "In Stanza 2, Autumn is personified (shown as a human) through four relaxed farm figures. We see a winnower sitting carelessly on a granary floor, and a reaper drugged asleep by poppy fumes half-way through a furrow. Next is a gleaner (grain-gatherer) balancing a heavy bundle across a stream, and a patient watcher beside a cider-press watching the last apple juice ooze drop by drop.\n\nUnlike the frantic escape in 'Nightingale' or the frozen stillness in 'Grecian Urn', time here moves slowly and peacefully.",
+        "Memory hook — The Sunset Playlist: In Stanza 3, the speaker asks 'Where are the songs of Spring?' He immediately comforts Autumn: 'Think not of them, thou hast thy music too.'\n\nAs sunset clouds tint the harvested 'stubble-plains' rosy, nature's quiet orchestra plays. Gnats mourn in the wind, full-grown lambs bleat, crickets sing, a robin whistles, and swallows gather to fly south before winter. Death and winter are near, yet there is zero panic—only calm acceptance."
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (lines 1-11)",
+          "explain": "Autumn is a 'Season of mists and mellow fruitfulness'. It conspires with the 'maturing sun' to fill every fruit with ripeness to the core. Together they load thatch-eave vines, bend mossed apple trees, swell gourds, and plump hazel shells. They also bloom late flowers so bees think warm days will never end."
+        },
+        {
+          "part": "Stanza 2 (lines 12-22)",
+          "explain": "Autumn appears as four human harvest figures: (1) sitting carelessly on a granary floor with hair lifted by the winnowing wind; (2) fast asleep on a half-reaped furrow, drowsed by poppy fumes while the sickle ('hook') spares the next row; (3) walking like a gleaner balancing a laden head across a brook (stream); (4) patiently watching a cider-press drip its 'last oozings hours by hours.'"
+        },
+        {
+          "part": "Stanza 3 (lines 23-33)",
+          "explain": "Answering 'Where are the songs of Spring?', the speaker affirms Autumn's own music at sunset ('soft-dying day') over harvested 'stubble-plains' (cut wheat fields). Small gnats mourn in a 'wailful choir' among river willows ('sallows'). Full-grown lambs bleat from hills, hedge-crickets sing, a red-breast whistles, and swallows gather to migrate."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Personification",
+          "example": "Close bosom-friend of the maturing sun / Thee sitting careless on a granary floor",
+          "effect": "Turns the season into a generous friend and four ordinary rural workers, making nature feel intimate and human."
+        },
+        {
+          "device": "Tactile & Gustatory Imagery (touch and weight)",
+          "example": "load and bless / bend with apples / swell the gourd, and plump the hazel shells / clammy cells",
+          "effect": "Makes the reader physically feel the heavy, bursting fullness of ripe autumn fruit."
+        },
+        {
+          "device": "Enjambment (line-break enactment)",
+          "example": "thou dost keep / Steady thy laden head across a brook",
+          "effect": "The pause after 'keep' before 'Steady' mimics the gleaner carefully balancing her heavy load over stepping stones."
+        },
+        {
+          "device": "Onomatopoeia & Sound Symbolism",
+          "example": "last oozings hours by hours / twitter in the skies / whistles",
+          "effect": "Long vowels and 'z' sounds slow down time at the cider press; crisp bird sounds capture evening air."
+        },
+        {
+          "device": "Absence of 'I' (Selfless Observation)",
+          "example": "Season of mists... / Who hath not seen thee... / thou hast thy music too",
+          "effect": "Shows Keats's ultimate Negative Capability: the poet's personal ego disappears completely into the scene."
+        }
+      ],
+      "solSays": [
+        "The poem moves smoothly across three phases: pre-harvest ripeness (morning/cottage garden), harvest labour and rest (noon/fields), and post-harvest emptiness (evening/distant sky).",
+        "Following John Barnard, the poem answers the threat of winter by showing that death and renewal are natural partners—without autumn moving into winter, there can be no spring.",
+        "Stanza 2 is one of the finest examples of personification in English poetry, showing human labour resting in nature's generosity.",
+        "Following Brian Stone, Stanza 3 shifts from visual symphonies to sound symphonies ('wailful choir', crickets, robin, swallows), leading the reader to calmly accept autumn's farewell.",
+        "Full-grown lambs hint at spring's renewal, while gathering swallows signal departure and winter."
+      ]
+    }
+  ],
+  "keyLines": [
+    {
+      "lines": "My heart aches, and a drowsy numbness pains\nMy sense, as though of hemlock I had drunk,\nOr emptied some dull opiate to the drains\nOne minute past, and Lethe-wards had sunk:",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 1, lines 1-4",
+      "priority": 3,
+      "meaning": "The speaker's heart hurts and his senses feel drugged and numb, as if he had drunk poison (hemlock) or opium and sunk into Lethe (the mythological river of forgetfulness).",
+      "analysis": "Opens in media res (right in the middle of an intense feeling). Sets up the central Keatsian paradox: extreme joy feels like pain and drugged numbness. Introduces the theme of escaping consciousness.",
+      "rtcTemplate": "IDENTIFY: These opening lines are from John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Hearing a nightingale sing in a dark garden, the speaker is overwhelmed by the bird's effortless joy. MEANING: He feels a heavy, drug-like numbness—as if he had swallowed hemlock or opium and was sinking into Lethe, the Greek river of forgetfulness. COMMENT: (1) Keats uses sensory paradox ('drowsy numbness pains') to show that intense happiness can ache like sorrow. (2) Classical allusion ('Lethe-wards') and medical imagery ('hemlock', 'opiate') reflect Keats's apothecary background. (3) The slow, heavy vowels mimic the speaker's sinking consciousness. (4) The opening plunges straight into physical sensation before any abstract thought, establishing Keats's signature sensory immediacy. CONCLUSION: These lines launch the poem's central conflict between mortal human heaviness and the bird's carefree music.",
+      "themes": [
+        "Pain and Joy Together",
+        "Escapism vs. Reality",
+        "Mortality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "'Tis not through envy of thy happy lot,\nBut being too happy in thine happiness,—\nThat thou, light-winged Dryad of the trees\nIn some melodious plot\nOf beechen green, and shadows numberless,\nSingest of summer in full-throated ease.",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 1, lines 5-10",
+      "priority": 2,
+      "meaning": "The speaker clarifies he is not jealous of the bird; rather, he feels painfully overwhelmed by sharing its joy as it sings effortlessly like a wood-nymph among beech trees.",
+      "analysis": "Shows Keats's 'Negative Capability' and empathy—entering so deeply into the bird's joy that his own senses ache. 'Full-throated ease' contrasts natural spontaneity with human struggle.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza 1 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Having described his drugged numbness, the speaker explains its true cause to the unseen bird. MEANING: He is not envious of the bird; instead, he is 'too happy' in its happiness, watching it sing effortlessly like a forest nymph ('Dryad') in the shadowy beech trees. COMMENT: (1) 'Too happy in thine happiness' shows Keats's sympathetic imagination—losing his ego in another creature. (2) Calling the bird a 'Dryad' elevates a real English bird into a timeless mythic spirit. (3) 'Full-throated ease' emphasizes effortless art, contrasting with the poet's aching heart. (4) The 10-line ode stanza shifts here from personal ache to lush woodland description, showing Keats's flexible sonnet-derived form. CONCLUSION: The stanza ends by establishing the bird's woodland paradise before the speaker seeks a way to join it.",
+      "themes": [
+        "Imagination and Empathy",
+        "Nature and Myth",
+        "Pain and Joy Together"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "O for a beaker full of the warm South,\nFull of the true, the blushful Hippocrene,\nWith beaded bubbles winking at the brim,\nAnd purple-stained mouth;",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 2, lines 15-18",
+      "priority": 3,
+      "meaning": "The speaker wishes for a large cup of red wine from warm southern Europe—as inspiring as the Muses' fountain Hippocrene—with fizzing bubbles at the rim and purple wine-stains on his lips.",
+      "analysis": "Peak Keatsian sensuousness: explosive 'b' alliteration ('beaded bubbles... brim'), rich colour ('blushful', 'purple-stained'), and classical allusion (Hippocrene, sacred to the Muses).",
+      "rtcTemplate": "IDENTIFY: These lines are from Stanza 2 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Seeking to escape human sorrow and join the bird, the speaker longs for aged, sun-soaked wine. MEANING: He craves a cup of red southern wine that brings poetic inspiration like Hippocrene (the Muses' spring), sparkling with bubbles and staining his mouth purple. COMMENT: (1) Explosive 'b' alliteration ('beaded bubbles', 'brim') recreates the fizz of wine in sound. (2) 'Blushful Hippocrene' links physical intoxication with poetic inspiration. (3) Matthew Arnold praised this kind of vivid imagery as 'abundantly and enchantingly sensuous.' (4) Synaesthesia (blending senses) turns wine into something you can taste, see ('blushful'), and almost hear ('winking'). CONCLUSION: Wine serves as the speaker's first—and soon rejected—vehicle of escape from reality.",
+      "themes": [
+        "Sensuousness",
+        "Escapism vs. Reality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "The weariness, the fever, and the fret\nHere, where men sit and hear each other groan;",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 3, lines 23-24",
+      "priority": 3,
+      "meaning": "The exhaustion, sickness, and restless anxiety of human life on earth, where people sit together listening to one another suffer.",
+      "analysis": "Blunt, unvarnished realism interrupting Romantic escapism. 'Fever and the fret' evokes both physical illness (tuberculosis) and mental anguish.",
+      "rtcTemplate": "IDENTIFY: These lines come from Stanza 3 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: The speaker wants to dissolve into the forest to forget the human misery the bird has never known. MEANING: Earthly life is full of exhaustion, sickness ('fever'), and anxious worry ('fret'), where people helplessly hear each other groan in pain. COMMENT: (1) The harsh, monosyllabic diction ('sit', 'hear', 'groan') breaks the lush musicality of Stanza 2. (2) 'Fever' reflects Keats's medical training and his brother Tom's fatal tuberculosis. (3) The lines show that Keats's poetry is rooted in real human suffering, not blind daydreaming. (4) Anaphora ('Where...') in the surrounding lines builds a relentless rhythm that traps mortals inside suffering. CONCLUSION: This bleak portrait explains why the speaker desperately seeks refuge in the bird's world.",
+      "themes": [
+        "Mortality and Human Suffering",
+        "Escapism vs. Reality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Where palsy shakes a few, sad, last gray hairs,\nWhere youth grows pale, and spectre-thin, and dies;\nWhere but to think is to be full of sorrow\nAnd leaden-eyed despairs,\nWhere Beauty cannot keep her lustrous eyes,\nOr new Love pine at them beyond to-morrow.",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 3, lines 25-30",
+      "priority": 3,
+      "meaning": "A world where trembling old age clings to its last gray hairs, young people grow pale and ghost-thin and die, thinking itself brings heavy-eyed despair, and neither Beauty nor Love lasts beyond tomorrow.",
+      "analysis": "ASKED IN PYQ (Paper 2, 6470). Deeply personal—'youth grows pale, and spectre-thin, and dies' recalls Keats's brother Tom dying of tuberculosis in 1818. Personifies Beauty and Love as fragile victims of time.",
+      "rtcTemplate": "IDENTIFY: These lines form the latter half of Stanza 3 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Wishing to escape the 'fever and the fret' of human existence, the speaker lists the sorrows that the nightingale never experiences. MEANING: In the human world, old age trembles with palsy, young people waste away like ghosts and die, deep thought leads to dull-eyed despair, and both Beauty and Love fade almost overnight. COMMENT: (1) 'Youth grows pale, and spectre-thin, and dies' is a poignant biographical echo of Keats's brother Tom, who died of tuberculosis in December 1818. (2) 'Where but to think is to be full of sorrow' captures the Romantic burden of self-consciousness. (3) Capitalizing 'Beauty' and 'Love' turns them into fragile, mortal figures defeated by time. (4) Capitalizing 'Beauty' and 'Love' elevates them into fragile, personified ideals helpless against passing time. CONCLUSION: By confronting decay so starkly, Keats sharpens the contrast between mortal human life and the bird's timeless song.",
+      "themes": [
+        "Mortality and Human Suffering",
+        "Time and Transience",
+        "Melancholy"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Away! away! for I will fly to thee,\nNot charioted by Bacchus and his pards,\nBut on the viewless wings of Poesy,\nThough the dull brain perplexes and retards:",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 4, lines 31-34",
+      "priority": 3,
+      "meaning": "The speaker commands himself to fly to the bird—not drunk on wine (like the god Bacchus pulled by leopards), but on the invisible wings of poetry, even though rational thought slows him down.",
+      "analysis": "Pivotal turning point: rejects physical escape (wine) for imaginative escape (poetry). 'Dull brain' shows the Romantic conflict between reason and imagination.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 4 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: After dwelling on human decay in Stanza 3, the speaker abandons his earlier wish for wine and chooses a higher path to join the bird. MEANING: He vows to fly to the nightingale not through wine (symbolized by Bacchus, god of wine, in his leopard-drawn chariot), but on the invisible ('viewless') wings of poetry, despite his rational mind ('dull brain') holding him back. COMMENT: (1) The urgent repetition 'Away! away!' marks a sudden burst of imaginative energy. (2) Rejecting Bacchus for 'Poesy' elevates creative imagination over physical escapism. (3) Calling reason the 'dull brain' reflects Keats's distrust of cold, over-analytical thought. (4) Classical allusion to 'Bacchus and his pards' is rejected in favour of 'viewless wings of Poesy', marking a shift from physical escape to imaginative flight. CONCLUSION: Through this leap of poetic fancy, the speaker instantly arrives in the bird's moonlit forest.",
+      "themes": [
+        "Imagination vs. Reason",
+        "Escapism vs. Reality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "I cannot see what flowers are at my feet,\nNor what soft incense hangs upon the boughs,\nBut, in embalmed darkness, guess each sweet",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 5, lines 41-43",
+      "priority": 2,
+      "meaning": "In the pitch-dark forest, the speaker cannot see the flowers below or blossoms above, so he guesses each fragrant plant by smell in the perfumed darkness.",
+      "analysis": "Shows Keats compensating for lost sight with heightened smell and touch. 'Embalmed darkness' has a double meaning: soothingly perfumed, yet hinting at embalming the dead.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 5 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Having flown into the dark forest on the wings of poetry, the speaker finds himself surrounded by invisible plant life. MEANING: Unable to see the flowers at his feet or the blossoms overhead, he relies on their sweet scents in the fragrant darkness to guess what is blooming. COMMENT: (1) Keats uses synaesthesia ('soft incense') to blend touch and smell into a rich sensory experience. (2) 'Embalmed darkness' carries a subtle double meaning—both 'balmy/fragrant' and 'preserved for burial', foreshadowing death in Stanza 6. (3) Sightlessness forces the imagination to work harder. (4) The dark forest setting forces the speaker to rely on smell and touch rather than sight, intensifying his sensory immersion. CONCLUSION: This sensory richness builds the lush woodland heaven that makes the speaker wish to die.",
+      "themes": [
+        "Sensuousness",
+        "Imagination and Empathy",
+        "Mortality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Now more than ever seems it rich to die,\nTo cease upon the midnight with no pain,\nWhile thou art pouring forth thy soul abroad\nIn such an ecstasy!\nStill wouldst thou sing, and I have ears in vain—\nTo thy high requiem become a sod.",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 6, lines 55-60",
+      "priority": 3,
+      "meaning": "At this peak of beauty, dying painlessly at midnight feels luxurious ('rich to die') while the bird pours out its soul—yet he realizes he would become a deaf lump of earth ('sod'), unable to hear the bird's funeral song.",
+      "analysis": "Crucial anti-escapist realization. Death is exposed as an illusion of permanence: once dead, the speaker loses the very sensory perception needed to enjoy the bird's 'high requiem'.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza 6 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Immersed in the fragrant dark forest, the speaker confesses he has long been 'half in love with easeful Death.' MEANING: Dying painlessly at midnight while listening to the bird's ecstatic song feels like a rich reward—until he realizes the bird would keep singing while he lay deaf and lifeless as a clod of earth ('sod'). COMMENT: (1) 'Rich to die' is a striking paradox, treating death as a luxury rather than a horror. (2) 'High requiem' elevates the bird's song into a sacred funeral mass. (3) The blunt word 'sod' punctures the romantic death-wish, proving death ends all sensation. (4) Calling death 'rich' creates a sharp irony: dying at peak ecstasy sounds luxurious, yet would deafen him to the song. CONCLUSION: This realization separates the mortal speaker from the bird and leads into Stanza 7's meditation on immortality.",
+      "themes": [
+        "Mortality and Human Suffering",
+        "Time and Transience"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Thou wast not born for death, immortal Bird!\nNo hungry generations tread thee down;\nThe voice I hear this passing night was heard\nIn ancient days by emperor and clown:",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 7, lines 61-64",
+      "priority": 3,
+      "meaning": "The speaker calls the nightingale immortal—not crushed by 'hungry generations' of time—because the exact same song he hears tonight was heard centuries ago by both rulers and commoners ('clown').",
+      "analysis": "Clarifies what 'immortal' means: the bird's song symbolizes nature's unbroken continuity across history and social class, contrasted with individual human mortality.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 7 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Having realized that death would make him a deaf 'sod', the speaker contrasts his own mortality with the bird's seeming timelessness. MEANING: He declares the nightingale an 'immortal Bird' untouched by the 'hungry generations' that crush humans, noting that its song tonight is the same one heard by ancient emperors and peasants alike. COMMENT: (1) The bird is 'immortal' not literally as one creature, but as a symbol of its species and timeless art/nature. (2) 'Hungry generations' personifies time and human struggle as a devouring force. (3) Pairing 'emperor and clown' shows the song transcends both class and historical era. (4) As critic John Barnard notes, the bird is 'immortal' as a timeless species and symbol, not as a single physical creature. CONCLUSION: This sense of timelessness expands in the rest of the stanza to Biblical and fairy-tale worlds.",
+      "themes": [
+        "Time and Transience",
+        "Nature and Permanence"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Charm'd magic casements, opening on the foam\nOf perilous seas, in faery lands forlorn.",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 7, lines 69-70",
+      "priority": 3,
+      "meaning": "The same song has enchanted castle windows opening onto stormy, dangerous seas in lonely, distant fairy lands.",
+      "analysis": "Famous condensation of medieval romance and Gothic mystery. Ironically, the final word 'forlorn' (lonely/deserted) breaks the spell and pulls Keats back to reality in Stanza 8.",
+      "rtcTemplate": "IDENTIFY: These lines close Stanza 7 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Tracing the nightingale's song from ancient emperors to Biblical Ruth, the speaker now imagines its reach in medieval romance. MEANING: The bird's music has enchanted the windows ('magic casements') of castles overlooking dangerous ocean foam in remote, deserted fairy lands. COMMENT: (1) Images like 'magic casements', 'perilous seas', and 'faery lands' capture the essence of Romantic escapism and medievalism. (2) The soft 'm', 'f', and 'l' sounds create a hypnotic, dreamy musicality. (3) Crucially, the final word 'forlorn' triggers the speaker's sudden awakening in Stanza 8. (4) The shift from biblical 'Ruth' to fairy-tale 'magic casements' shows imagination widening across both sacred history and romance. CONCLUSION: At the very peak of fantasy, the poem plants the word that shatters the illusion.",
+      "themes": [
+        "Imagination and Romance",
+        "Escapism vs. Reality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Forlorn! the very word is like a bell\nTo toll me back from thee to my sole self!\nAdieu! the fancy cannot cheat so well\nAs she is fam'd to do, deceiving elf.",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 8, lines 71-74",
+      "priority": 3,
+      "meaning": "The word 'forlorn' rings like a funeral bell, pulling him back from the bird to his lonely self. He says goodbye, admitting that imagination ('fancy') cannot fool him forever.",
+      "analysis": "The poem's dramatic collapse of illusion. Calling imagination a 'deceiving elf' shows Keats's honesty: art and fantasy give temporary relief, not permanent escape.",
+      "rtcTemplate": "IDENTIFY: These lines open the final stanza (Stanza 8) of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Echoing the word 'forlorn' from the end of Stanza 7, the speaker abruptly wakes from his imaginative trance. MEANING: The word 'forlorn' strikes him like a tolling bell, calling him back to his lonely human self; he bids farewell to the bird and admits that imagination ('fancy') is a 'deceiving elf' whose trick cannot last. COMMENT: (1) The echo of 'forlorn' shows how a single word shifts from romantic distance to personal loneliness. (2) Comparing the word to a bell recalls a funeral knell, reminding him of real-world mortality. (3) Calling fancy a 'deceiving elf' shows Keats's mature critique of pure escapism. (4) The chime of 'forlorn' acts as an acoustic hinge, snapping the speaker out of his trance back into solitary self-awareness. CONCLUSION: The spell breaks completely, leading to the poem's famous uncertain ending.",
+      "themes": [
+        "Escapism vs. Reality",
+        "Imagination vs. Reason"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Was it a vision, or a waking dream?\nFled is that music:—Do I wake or sleep?",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 8, lines 79-80",
+      "priority": 3,
+      "meaning": "As the bird's song disappears into the next valley, the speaker asks whether the experience was a true spiritual vision or just a daydream—and whether he is awake or asleep now.",
+      "analysis": "Classic example of Negative Capability: Keats refuses a neat moral ending and leaves the reader suspended in genuine mystery.",
+      "rtcTemplate": "IDENTIFY: These are the closing two lines of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: After the word 'forlorn' breaks his trance, the speaker listens to the bird's 'plaintive anthem' fading across the meadows and hills. MEANING: Now that the music has vanished, he cannot tell whether his journey was a profound vision or a mere daydream, ending in bewilderment: 'Do I wake or sleep?' COMMENT: (1) The abrupt questions mirror the speaker's disorientation upon returning to ordinary reality. (2) Refusing to resolve whether the experience was real or illusory exemplifies Keats's 'Negative Capability'—staying in doubts without forcing answers. (3) The fading music contrasts with the intense, drugged opening of Stanza 1. (4) The trochaic drop and final question leave the poem in unresolved wonder rather than offering a neat moral lesson. CONCLUSION: The poem ends not with certainty, but with an honest, lingering question about the power and limits of imagination.",
+      "themes": [
+        "Imagination vs. Reality",
+        "Negative Capability"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Thou still unravish'd bride of quietness,\nThou foster-child of silence and slow time,\nSylvan historian, who canst thus express\nA flowery tale more sweetly than our rhyme:",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 1, lines 1-4",
+      "priority": 3,
+      "meaning": "The speaker addresses the ancient Greek urn as an untouched bride of silence, an adopted child of quietness and slow-moving time, and a woodland storyteller whose carved pictures tell a tale better than poetry.",
+      "analysis": "Establishes the urn's paradox: 'still' means both 'motionless' and 'not yet'. 'Sylvan historian' links visual art to storytelling, sparking a rivalry between sculpture and poetry.",
+      "rtcTemplate": "IDENTIFY: These opening lines are from John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: Standing before an ancient Greek marble vase, the speaker addresses it directly using lyric apostrophe. MEANING: He calls the urn an untouched bride of quietness, a foster-child raised by silence and slow time, and a forest historian ('Sylvan historian') that tells a floral story more gracefully than written poetry. COMMENT: (1) The pun on 'still' suggests both 'motionless' and 'not yet violated by time.' (2) Calling it a 'foster-child of silence and slow time' means its original maker is gone, leaving time as its guardian. (3) Comparing the urn's visual art favorably to 'our rhyme' sets up the central contest between visual stillness and poetic time. (4) Calling the urn a 'Sylvan historian' suggests visual art can preserve rural stories more quietly and permanently than spoken poetry. CONCLUSION: These metaphors frame the urn as a mysterious, timeless survivor from the ancient world.",
+      "themes": [
+        "Art vs. Life",
+        "Time and Permanence"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Heard melodies are sweet, but those unheard\nAre sweeter; therefore, ye soft pipes, play on;\nNot to the sensual ear, but, more endear'd,\nPipe to the spirit ditties of no tone:",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 2, lines 11-14",
+      "priority": 3,
+      "meaning": "Music heard by the physical ears is sweet, but silent music imagined in the mind is even sweeter; so the carved piper should keep playing silent songs directly to the soul.",
+      "analysis": "ASKED TWICE IN PYQs (Paper 4 2225 & Paper 1 5038). Famous paradox elevating imaginative/spiritual beauty above fleeting physical sensation.",
+      "rtcTemplate": "IDENTIFY: These famous lines open Stanza 2 of John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: After questioning the lively carved scenes of pursuit and music in Stanza 1, the speaker focuses on a carved youth playing pipes beneath trees. MEANING: Real music heard by the physical ('sensual') ear is pleasant, but silent music imagined by the spirit is even sweeter; therefore, the painted pipes should keep playing their soundless songs to the soul. COMMENT: (1) The opening paradox ('unheard / Are sweeter') sums up the Romantic faith in imagination over mere physical reality. (2) 'Sensual ear' contrasts earthly, temporary pleasure with 'the spirit', which appreciates timeless art. (3) 'Ditties of no tone' captures the uncanny magic of visual art suggesting sound without making noise. (4) Soft sibilant and liquid sounds ('sweet', 'soft', 'spirit') create a hushed musicality that mirrors the silent marble. CONCLUSION: This stanza launches Keats's celebration—and later questioning—of art's frozen perfection.",
+      "themes": [
+        "Art vs. Life",
+        "Imagination and Spirit",
+        "Paradox"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Bold Lover, never, never canst thou kiss,\nThough winning near the goal yet, do not grieve;\nShe cannot fade, though thou hast not thy bliss,\nFor ever wilt thou love, and she be fair!",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 2, lines 17-20",
+      "priority": 3,
+      "meaning": "The carved lover will never be able to kiss his beloved even though he is inches away—but he should not be sad, because she will never grow old and his love will last forever.",
+      "analysis": "The core trade-off of the urn: eternal youth and desire in exchange for never achieving physical fulfillment ('bliss').",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza 2 of John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: Having praised the urn's silent music, the speaker addresses a carved young man reaching out to kiss a woman. MEANING: Although the 'Bold Lover' is frozen forever just short of his kiss, he should not grieve—because his beloved will never age or fade, and he will love her eternally. COMMENT: (1) The repetition 'never, never' emphasizes the absolute finality of art's frozen pause. (2) Keats balances loss ('hast not thy bliss') against gain ('she cannot fade'), showing art's bittersweet bargain. (3) Critics note a subtle irony: is eternal unfulfilled longing truly a blessing, or a kind of living death? (4) The repeated 'never, never' hints at frustration beneath the praise: frozen passion is safe from decay only because it is never fulfilled. CONCLUSION: These lines capture the central tension between fleeting human fulfillment and static artistic immortality.",
+      "themes": [
+        "Art vs. Life",
+        "Time and Transience",
+        "Love and Desire"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "More happy love! more happy, happy love!\nFor ever warm and still to be enjoy'd,\nFor ever panting, and for ever young;\nAll breathing human passion far above,\nThat leaves a heart high-sorrowful and cloy'd,\nA burning forehead, and a parching tongue.",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 3, lines 25-30",
+      "priority": 3,
+      "meaning": "The carved love is forever warm, eager, and young—far better than real, breathing human passion, which burns out and leaves a sick, over-satisfied heart, a feverish forehead, and a dry tongue.",
+      "analysis": "The frantic repetition of 'happy' and 'for ever' hints that the speaker is protesting too much, while the physical symptoms ('burning forehead', 'parching tongue') recall Keats's own feverish illness and passion.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza 3 of John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: Extending his praise of the urn's eternal spring and tireless piper, the speaker compares the carved lovers to real human beings. MEANING: He calls their frozen love 'happy' and eternally young, placing it far above 'breathing human passion,' which ends in disappointment, disgust ('cloy'd'), fever, and thirst. COMMENT: (1) The excessive repetition of 'happy' and 'for ever' feels slightly forced, hinting at the speaker's underlying anxiety about real life. (2) 'All breathing human passion' reminds us that the urn's figures do not actually breathe—they are stone. (3) 'Burning forehead' and 'parching tongue' draw on Keats's medical knowledge and personal experience of fever and heartbreak. (4) Repeating 'happy' six times sounds almost breathless and forced, hinting that the speaker is trying too hard to convince himself. CONCLUSION: By the end of Stanza 3, the contrast between static art and exhausting human life reaches its peak, preparing for the darker turn in Stanza 4.",
+      "themes": [
+        "Art vs. Life",
+        "Mortality and Human Suffering",
+        "Love and Desire"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Who are these coming to the sacrifice?\nTo what green altar, O mysterious priest,\nLead'st thou that heifer lowing at the skies,\nAnd all her silken flanks with garlands drest?\nWhat little town by river or sea shore,\nOr mountain-built with peaceful citadel,\nIs emptied of this folk, this pious morn?",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 4, lines 31-37",
+      "priority": 3,
+      "meaning": "The speaker sees a procession of people led by a mysterious priest taking a flower-garlanded young cow ('heifer') to a green altar for sacrifice, and wonders what river, coastal, or mountain town was emptied to form this crowd.",
+      "analysis": "ASKED IN PYQ (Paper 2, 4733). Shifts from private love to communal ritual and loss. Inspired by classical art (like Claude Lorrain's paintings). Raises the eerie consequence of frozen art: the town stays deserted forever.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 4 of John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: Turning to another scene carved on the urn, the speaker shifts from the ecstatic lovers of Stanza 3 to a solemn religious procession. MEANING: He asks who these worshippers are, where the 'mysterious priest' is leading the flower-decorated cow ('heifer') to be sacrificed, and what riverside, seaside, or mountain town has been emptied of its people on this holy morning. COMMENT: (1) The series of unanswered questions showcases Keats's 'Negative Capability'—entering the mystery without demanding factual answers. (2) The vivid imagery ('silken flanks with garlands drest', 'lowing at the skies') brings the marble scene to life with sound and texture. (3) Imagining the unseen 'little town' beyond the urn's frame reveals the poignant cost of frozen art: its streets will remain empty forever. (4) The shift from festive lovers to a solemn sacrifice widens the urn's world while exposing the eerie stillness of the emptied town. CONCLUSION: This stanza deepens the poem by showing that timeless art also brings permanent silence and desolation.",
+      "themes": [
+        "Art vs. Life",
+        "Negative Capability",
+        "Time and Permanence"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Thou, silent form, dost tease us out of thought\nAs doth eternity: Cold Pastoral!",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 5, lines 44-45",
+      "priority": 3,
+      "meaning": "The silent urn baffles our rational thinking just as the idea of eternity does—it is a 'Cold Pastoral', a countryside scene frozen in unfeeling marble.",
+      "analysis": "Key moment of disillusionment. 'Tease us out of thought' echoes Negative Capability; 'Cold Pastoral' is an oxymoron exposing art's emotional detachment from warm human life.",
+      "rtcTemplate": "IDENTIFY: These lines are from the final stanza (Stanza 5) of John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: Stepping back from the carved scenes, the speaker addresses the urn as a whole 'Attic shape' of marble. MEANING: The silent urn exhausts and bewilders human reason just like eternity itself, and he calls it a 'Cold Pastoral.' COMMENT: (1) 'Tease us out of thought' captures how great art pushes the mind beyond logical explanation into mystery. (2) 'Cold Pastoral' is a brilliant oxymoron: 'Pastoral' suggests warm, living nature, while 'Cold' reminds us the urn is lifeless stone. (3) The tone shifts from excited admiration to sober distance. (4) Calling the urn a 'Cold Pastoral' compresses the whole poem's paradox into two words: warm rural life frozen in lifeless stone. CONCLUSION: Yet even after calling it 'Cold', the speaker goes on to affirm the urn's lasting value to future suffering generations.",
+      "themes": [
+        "Art vs. Life",
+        "Negative Capability",
+        "Imagination vs. Reason"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "When old age shall this generation waste,\nThou shalt remain, in midst of other woe\nThan ours, a friend to man, to whom thou say'st,\n\"Beauty is truth, truth beauty,—that is all\nYe know on earth, and all ye need to know.\"",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 5, lines 46-50",
+      "priority": 3,
+      "meaning": "When old age destroys our generation, the urn will still survive amidst future human sorrows as a friend to humanity, declaring that beauty and truth are one—and that is all humans know or need to know on earth.",
+      "analysis": "The most debated lines in Romantic poetry. Cleanth Brooks argued the urn speaks this 'in character' as a dramatic truth of art, not a literal scientific rule. T.S. Eliot found the statement philosophically vague, while Keats's 1817 letter says 'What the imagination seizes as Beauty must be truth.'",
+      "rtcTemplate": "IDENTIFY: These are the famous concluding lines of John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: Having called the urn a 'Cold Pastoral', the speaker reflects on what the urn will mean to future generations long after his own dies. MEANING: When old age destroys the present generation, the urn will remain amidst future sorrows as a 'friend to man', offering the message that 'Beauty is truth, truth beauty'—all the wisdom humans need on earth. COMMENT: (1) The contrast between 'waste' (human decay) and 'remain' (artistic survival) summarizes the poem's central theme. (2) Calling the urn a 'friend to man' softens the harshness of 'Cold Pastoral', showing art consoles human suffering. (3) Critics debate who speaks the final words (the urn or the poet); Cleanth Brooks reads them dramatically as the urn's own artistic truth. (4) As critic Cleanth Brooks argues, the final aphorism is spoken dramatically by the urn itself, offering aesthetic comfort rather than a scientific formula. CONCLUSION: The poem ends by affirming that enduring beauty offers meaning and comfort in a mortal world.",
+      "themes": [
+        "Art vs. Life",
+        "Time and Transience",
+        "Beauty and Truth"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;\nConspiring with him how to load and bless\nWith fruit the vines that round the thatch-eves run;",
+      "work": "To Autumn",
+      "where": "Stanza 1, lines 1-4",
+      "priority": 3,
+      "meaning": "Autumn is a season of cool mists and soft, ripe fruit—an intimate friend of the ripening sun, plotting together to weigh down and bless the thatched cottage roofs with grape vines.",
+      "analysis": "ASKED IN PYQ (Paper 3, 1658). Sets the cozy, cottage-garden morning scene. 'Mists' subtly hints at approaching winter, while 'mellow fruitfulness' and 'maturing sun' celebrate peak ripeness. 'Conspiring' turns nature's work into a playful, generous plot.",
+      "rtcTemplate": "IDENTIFY: These opening lines are from John Keats's last great ode, 'To Autumn' (1819). CONTEXT: Written in September 1819 after a walk near Winchester, the poem opens with a direct, affectionate address to the season itself. MEANING: Autumn is greeted as a season of soft mists and ripe abundance, an intimate friend ('Close bosom-friend') of the autumn sun, playfully plotting with it to load and bless cottage roofs with heavy grape vines. COMMENT: (1) 'Mists' suggests cool early morning and hints quietly at coming winter, balanced by 'mellow fruitfulness.' (2) Personifying Autumn and the sun as 'conspiring' friends makes nature feel warm, generous, and deliberate. (3) Notice the absence of the poet's 'I'—unlike 'Nightingale' or 'Grecian Urn', Keats disappears completely into the natural scene. (4) Soft 'm' and 's' sounds ('mists', 'mellow', 'sun') give the opening a warm, slow, humming rhythm. CONCLUSION: These lines establish the lush, unhurried richness of early autumn before moving to harvest and evening.",
+      "themes": [
+        "Nature and Ripeness",
+        "Time and Transience",
+        "Negative Capability"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Until they think warm days will never cease,\nFor Summer has o'er-brimm'd their clammy cells.",
+      "work": "To Autumn",
+      "where": "Stanza 1, lines 10-11",
+      "priority": 2,
+      "meaning": "Late-blooming flowers keep tricking the bees into believing warm weather will last forever, because summer has already filled their sticky honeycombs to overflowing.",
+      "analysis": "Subtle irony: the bees think warmth will 'never cease', just like humans wish joy would last forever—yet the reader knows winter is coming. 'Clammy cells' uses vivid tactile imagery.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza 1 of John Keats's 'To Autumn' (1819). CONTEXT: After describing how Autumn and the sun swell apples, gourds, and hazelnuts, the speaker turns to late-blooming flowers and bees. MEANING: Autumn keeps producing flowers so abundantly that the bees are fooled into thinking warm summer days will never end, their sticky ('clammy') honeycombs already overflowing. COMMENT: (1) Tactile diction ('o'er-brimm'd', 'clammy cells') lets the reader almost feel the thick, sticky honey. (2) There is gentle dramatic irony: the bees believe warmth will 'never cease', whereas the reader knows autumn leads to winter. (3) Unlike the panicked escapism of earlier odes, this illusion is treated with warmth and humour. (4) The subtle word 'o'er-brimm'd' hints at excess—the bees' cells are so full they are about to overflow, signalling that summer's peak is ending. CONCLUSION: The stanza ends on a note of overflowing abundance, ready for the harvest in Stanza 2.",
+      "themes": [
+        "Nature and Ripeness",
+        "Sensuousness",
+        "Time and Transience"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Who hath not seen thee oft amid thy store?\nSometimes whoever seeks abroad may find\nThee sitting careless on a granary floor,\nThy hair soft-lifted by the winnowing wind;",
+      "work": "To Autumn",
+      "where": "Stanza 2, lines 12-15",
+      "priority": 3,
+      "meaning": "Everyone has seen Autumn among its stored harvest—sitting relaxed on a barn floor while the breeze that separates grain from chaff gently lifts its hair.",
+      "analysis": "ASKED IN PYQ (Paper 3, 6304). Marks the shift from growth (Stanza 1) to human harvest and rest (Stanza 2). Famous personification of Autumn as a carefree farm figure.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 2 of John Keats's 'To Autumn' (1819). CONTEXT: Moving from the cottage garden of morning (Stanza 1) to the midday harvest fields, the speaker now personifies Autumn as a human figure. MEANING: Asking who has not seen Autumn among its abundant harvest, the speaker pictures the season sitting relaxed ('careless') on a granary floor, its hair gently blown by the winnowing breeze. COMMENT: (1) The rhetorical question invites the reader to share a familiar, everyday sight of rural life. (2) 'Sitting careless' conveys blissful rest and plenty—the harvest is so generous that there is no anxious rush. (3) Soft alliteration ('winnowing wind') and the compound 'soft-lifted' create a gentle, drowsy rhythm. (4) As critic John Barnard notes, personifying Autumn as a relaxed farm worker shows human labour resting peacefully inside nature's cycle. CONCLUSION: This image introduces a series of four peaceful harvest figures that define mid-autumn.",
+      "themes": [
+        "Personification of Nature",
+        "Nature and Ripeness",
+        "Sensuousness"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "And sometimes like a gleaner thou dost keep\nSteady thy laden head across a brook;\nOr by a cyder-press, with patient look,\nThou watchest the last oozings hours by hours.",
+      "work": "To Autumn",
+      "where": "Stanza 2, lines 19-22",
+      "priority": 2,
+      "meaning": "At other times, Autumn walks like a poor gatherer balancing a heavy bundle of grain across a stream, or sits patiently beside an apple-press watching the very last drops of cider drip out hour after hour.",
+      "analysis": "Masterpiece of poetic enactment: the enjambment 'keep / Steady' forces the reader to pause and balance, while the long vowels and 'z' sounds in 'last oozings hours by hours' slow time down.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza 2 of John Keats's 'To Autumn' (1819). CONTEXT: Completing his portrait of Autumn as four rural workers, the speaker moves from the sleeping reaper to the gleaner and cider-maker. MEANING: Autumn appears as a gleaner carefully balancing a heavy bundle of leftover grain across a stream, and then as a patient watcher beside a cider-press, observing the final drops of juice ooze out over hours. COMMENT: (1) The line break between 'keep' and 'Steady' enacts the physical effort of balancing a heavy load. (2) In the final line, long vowel sounds and the 'z' in 'oozings' slow the pace to mirror hours passing drop by drop. (3) 'Last oozings' gently signals that the harvest—and the season—is nearly finished. (4) Slow, heavy vowels in 'last oozings hours by hours' stretch out time, turning the slow end of harvest into patient contemplation. CONCLUSION: The stanza ends in patient stillness, preparing for the sunset music of Stanza 3.",
+      "themes": [
+        "Personification of Nature",
+        "Time and Transience",
+        "Sensuousness"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Where are the songs of Spring? Ay, where are they?\nThink not of them, thou hast thy music too,—\nWhile barred clouds bloom the soft-dying day,\nAnd touch the stubble-plains with rosy hue;",
+      "work": "To Autumn",
+      "where": "Stanza 3, lines 23-26",
+      "priority": 3,
+      "meaning": "Where are the famous songs of spring? Don't worry about them—Autumn has its own music, while streaked sunset clouds colour the dying day and tint the harvested fields pink.",
+      "analysis": "The emotional heart of the poem. Instead of mourning lost spring or youth, Keats affirms that maturity and fading have their own unique beauty. 'Soft-dying day' accepts mortality without fear.",
+      "rtcTemplate": "IDENTIFY: These lines open the final stanza (Stanza 3) of John Keats's 'To Autumn' (1819). CONTEXT: Having moved from morning ripeness to midday harvest, the poem now arrives at evening and late autumn. MEANING: The speaker asks where spring's songs have gone, then immediately reassures Autumn not to miss them because it has its own music—as streaked ('barred') sunset clouds light up the dying day and paint the harvested stubble-fields rosy. COMMENT: (1) Raising and dismissing 'the songs of Spring' rejects nostalgia, affirming that every stage of life has its own value. (2) 'Bloom the soft-dying day' blends visual colour with the idea of a gentle, painless death. (3) 'Stubble-plains'—bare fields left after reaping—look bleak until the sunset turns them rosy. (4) The gentle rhetorical question ('Where are the songs of Spring?') acknowledges loss without panic, immediately comforting Autumn with 'Think not of them'. CONCLUSION: This visual sunset introduces the quiet natural orchestra that closes the poem.",
+      "themes": [
+        "Time and Transience",
+        "Acceptance of Mortality",
+        "Nature and Music"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Then in a wailful choir the small gnats mourn\nAmong the river sallows, borne aloft\nOr sinking as the light wind lives or dies;\nAnd full-grown lambs loud bleat from hilly bourn;\nHedge-crickets sing; and now with treble soft\nThe red-breast whistles from a garden-croft;\nAnd gathering swallows twitter in the skies.",
+      "work": "To Autumn",
+      "where": "Stanza 3, lines 27-33",
+      "priority": 3,
+      "meaning": "Small gnats hum mournfully among river willows, rising and falling with the breeze; full-grown lambs bleat from the hills; crickets chirp; a robin whistles softly from a garden; and swallows gather in the sky to migrate.",
+      "analysis": "A complete sound symphony of late autumn. 'Full-grown lambs' signal both maturity and future spring renewal, while 'gathering swallows' quietly point to winter's arrival without despair.",
+      "rtcTemplate": "IDENTIFY: These closing lines complete Stanza 3 of John Keats's 'To Autumn' (1819). CONTEXT: Having told Autumn 'thou hast thy music too', the speaker now lets us hear that evening music across the English countryside. MEANING: Gnats mourn like a tiny choir among river willows, rising and falling with the light breeze; mature lambs bleat from the hills; crickets sing; a robin whistles; and swallows gather in the sky before migrating south. COMMENT: (1) Onomatopoeic verbs ('bleat', 'sing', 'whistles', 'twitter') create a rich auditory symphony after Stanza 2's visual pictures. (2) 'Wailful choir' and 'sallows' (willows, symbols of mourning) acknowledge sadness and approaching winter without panic. (3) 'Full-grown lambs' link autumn to spring's cycle of renewal, while 'gathering swallows' signal departure. (4) As critic Brian Stone notes, Stanza 3 shifts from visual scenes to a rich soundscape—gnats, lambs, crickets, redbreast, and swallows—completing the day and the year. CONCLUSION: The poem ends in serene balance—accepting time, change, and farewell as natural parts of life's music.",
+      "themes": [
+        "Nature and Music",
+        "Acceptance of Mortality",
+        "Time and Transience"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "O, for a draught of vintage! that hath been\nCool'd a long age in the deep-delved earth,\nTasting of Flora and the country green,\nDance, and Provençal song, and sunburnt mirth!",
+      "work": "Ode to a Nightingale",
+      "where": "Stanza 2, lines 11-14",
+      "priority": 2,
+      "meaning": "The speaker longs for a drink of aged wine that has been chilled for years underground, tasting of spring flowers ('Flora'), green countryside, folk dancing, troubadour songs from southern France, and joyful sun-tanned peasants.",
+      "analysis": "Keats uses synaesthesia (blending taste, sight, sound, and warmth) so the wine embodies an entire Mediterranean summer. The exclamation 'O, for a draught of vintage!' shows his urgent wish to escape mortal heaviness.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 2 of John Keats's 'Ode to a Nightingale' (1819). CONTEXT: Overwhelmed by his drugged numbness in Stanza 1, the speaker looks for a way to leave the human world and join the bird's carefree forest life. MEANING: He craves a sip of old wine cooled deep underground, rich with the taste of flowers, country dances, southern French songs, and cheerful sunlit laughter. COMMENT: (1) Synaesthesia (mixing senses) lets the wine taste of 'Dance', 'song', and 'sunburnt mirth', turning drink into a full sensory festival. (2) Classical allusion to 'Flora' (Roman goddess of flowers) and 'Provençal song' (medieval troubadours) links nature with artistic tradition. (3) The compound 'deep-delved' and long vowels slow the rhythm, mimicking the cool depth of the cellar. (4) Wine serves as the speaker's first, physical attempt at escape—one he will later reject in favour of poetry in Stanza 4. CONCLUSION: These lines showcase Keats's lush sensuousness while launching the poem's search for a lasting bridge to the bird's world.",
+      "themes": [
+        "Sensuousness & Synaesthesia",
+        "Escapism vs. Reality",
+        "Nature & Art"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Ah, happy, happy boughs! that cannot shed\nYour leaves, nor ever bid the Spring adieu;\nAnd, happy melodist, unwearied,\nFor ever piping songs for ever new;",
+      "work": "Ode on a Grecian Urn",
+      "where": "Stanza 3, lines 21-24",
+      "priority": 2,
+      "meaning": "The speaker envies the carved trees that can never lose their leaves or say goodbye to spring, and the tireless carved musician who will keep playing fresh, unaging songs forever.",
+      "analysis": "Repeating 'happy' and 'for ever' captures the speaker's excitement at art's timelessness, yet the breathless repetition also hints at strain—a clue that frozen perfection is unnatural.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 3 of John Keats's 'Ode on a Grecian Urn' (1819). CONTEXT: Having praised 'unheard' melodies and reassured the 'Bold Lover' in Stanza 2, the speaker now celebrates the eternal spring carved on the marble vase. MEANING: He envies the painted branches that never drop their leaves or leave spring behind, and the tireless piper whose music stays permanently fresh. COMMENT: (1) Repetition ('happy, happy', 'For ever... for ever') creates a feverish, ecstatic tone that secretly borders on exhaustion. (2) Personification ('bid the Spring adieu') treats seasonal change like a painful human farewell that the urn escapes. (3) Calling the piper 'unwearied' contrasts art's endless energy with mortal fatigue. (4) By the end of Stanza 3, this frozen joy will turn into a 'burning forehead, and a parching tongue', showing the cost of unfulfilled desire. CONCLUSION: These lines mark the emotional peak of the speaker's envy of art before his doubts about 'Cold Pastoral' begin.",
+      "themes": [
+        "Art vs. Life",
+        "Time & Permanence",
+        "Unfulfilled Desire"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "To bend with apples the moss'd cottage-trees,\nAnd fill all fruit with ripeness to the core;\nTo swell the gourd, and plump the hazel shells\nWith a sweet kernel; to set budding more,\nAnd still more, later flowers for the bees,",
+      "work": "To Autumn",
+      "where": "Stanza 1, lines 5-9",
+      "priority": 2,
+      "meaning": "Autumn and the sun work together to weigh down mossy cottage apple trees with fruit, ripen every fruit right to its centre, swell gourds, fatten hazelnuts with sweet kernels, and keep making late blossoms for the bees.",
+      "analysis": "Keats packs tactile, weight-filled verbs ('bend', 'fill', 'swell', 'plump') to make ripeness feel physical and overflowing. The repetition of 'more, / And still more' stretches abundance to its limit.",
+      "rtcTemplate": "IDENTIFY: These lines come from Stanza 1 of John Keats's 'To Autumn' (1819). CONTEXT: Having introduced Autumn as the 'close bosom-friend of the maturing sun', the speaker shows the two partners conspiring to bring the countryside to peak ripeness. MEANING: Together they load mossy apple trees until the branches bend, ripen fruit to the core, swell gourds, fatten hazelnuts, and produce extra late flowers for bees. COMMENT: (1) Tactile verbs ('bend', 'fill', 'swell', 'plump') create a physical sense of weight and pressure, engaging touch and taste. (2) The enjambment across 'more, / And still more' mirrors nature's overflowing generosity. (3) Concrete rural details ('moss'd cottage-trees', 'hazel shells') ground the poem in an ordinary English orchard rather than a mythic dreamworld. (4) Beneath the plenty, the word 'later' quietly reminds us that winter is approaching. CONCLUSION: These lines embody Keats's mature, ego-free acceptance of natural abundance just before harvest begins.",
+      "themes": [
+        "Ripeness & Abundance",
+        "Time & Mutability",
+        "Sensuousness"
+      ],
+      "askedInPYQ": false
+    }
+  ],
+  "themes": [
+    {
+      "name": "Time, Transience, and Mortality",
+      "explain": "Keats's poetry is haunted by how quickly youth, beauty, love, and life pass away. Across the three 1819 odes, his attitude evolves: in 'Nightingale' he tries to flee mortality; in 'Grecian Urn' he tries to freeze time in art; in 'To Autumn' he peacefully accepts time and change as natural.",
+      "evidence": [
+        "'Where Beauty cannot keep her lustrous eyes, / Or new Love pine at them beyond to-morrow' ('Nightingale') — shows human beauty and love decaying rapidly.",
+        "'When old age shall this generation waste, / Thou shalt remain' ('Grecian Urn') — contrasts fleeting human generations with enduring stone art.",
+        "'Where are the songs of Spring? ... thou hast thy music too' ('To Autumn') — accepts the passing of spring and the 'soft-dying day' without grief."
+      ],
+      "connects": "Compare with Shelley's 'Ozymandias' (political power decays, only shattered stone and art survive) and Wordsworth's 'Tintern Abbey' (time changes the poet from youthful 'dizzy raptures' to mature reflection)."
+    },
+    {
+      "name": "Imagination vs. Reality (Escapism and Return)",
+      "explain": "Keats tests whether poetic imagination ('fancy') can rescue us from painful reality. In 'Nightingale', imagination flies him to a dark paradise, only to collapse when 'forlorn' tolls him back. In 'To Autumn', he stops trying to escape and finds beauty right inside reality.",
+      "evidence": [
+        "'Not charioted by Bacchus and his pards, / But on the viewless wings of Poesy' ('Nightingale') — chooses poetry over wine to escape.",
+        "'Adieu! the fancy cannot cheat so well / As she is fam'd to do, deceiving elf' ('Nightingale') — admits imagination cannot permanently fool us.",
+        "'Do I wake or sleep?' ('Nightingale') — leaves the boundary between dream and reality unresolved."
+      ],
+      "connects": "Links directly to Coleridge's 'Kubla Khan' (fragility of the visionary dream) and 'Dejection: An Ode' (where the mind's inner joy shapes how we see nature), as well as Shelley's 'Ode to the West Wind' (where imagination drives real-world change)."
+    },
+    {
+      "name": "Art vs. Life (Permanence vs. Warmth)",
+      "explain": "Keats explores a painful trade-off: art is immortal and never decays, but it is cold, silent, and unfulfilled; human life is warm and passionate, but it suffers, ages, and dies.",
+      "evidence": [
+        "'Bold Lover, never, never canst thou kiss ... She cannot fade' ('Grecian Urn') — art saves beauty from aging at the cost of freezing desire forever.",
+        "'Cold Pastoral!' ('Grecian Urn') — an oxymoron capturing how art looks alive yet feels icy and detached.",
+        "'Still wouldst thou sing, and I have ears in vain— / To thy high requiem become a sod' ('Nightingale') — the bird's song continues even after the listener dies."
+      ],
+      "connects": "Compare with Blake's 'The Tyger' (artistic creation of fearful beauty) and Shelley's 'Ozymandias' (the sculptor's art outliving the king's empire)."
+    },
+    {
+      "name": "Negative Capability (Living with Mystery)",
+      "explain": "Coined in Keats's December 1817 letter, Negative Capability is the ability to stay in 'uncertainties, mysteries, doubts, without any irritable reaching after fact and reason.' Instead of preaching moral lessons, Keats lets contradictions stand side by side.",
+      "evidence": [
+        "'Was it a vision, or a waking dream? / Fled is that music:—Do I wake or sleep?' ('Nightingale') — refuses a tidy conclusion.",
+        "'What men or gods are these? What maidens loth?' ('Grecian Urn') — fills Stanza 1 and Stanza 4 with unanswered questions.",
+        "Complete absence of 'I' in 'To Autumn' — the poet removes his personal ego so the season speaks for itself."
+      ],
+      "connects": "Contrast with Wordsworth's 'egotistical sublime' (where the poet's own mind dominates) and Coleridge's philosophical longing; connects to Mary Shelley's 'Frankenstein', where Victor's restless, ego-driven 'reaching after fact and reason' leads to disaster."
+    },
+    {
+      "name": "Sensuousness and Synaesthesia",
+      "explain": "Keats is the most sensory Romantic poet. He uses sight, sound, smell, taste, and touch—often blending them (synaesthesia)—not for cheap pleasure, but to experience truth through physical sensation.",
+      "evidence": [
+        "'With beaded bubbles winking at the brim, / And purple-stained mouth' ('Nightingale') — visual, tactile, and gustatory richness.",
+        "'Soft incense', 'embalmed darkness', 'dewy wine' ('Nightingale') — blending touch, smell, and taste in the dark.",
+        "'To swell the gourd, and plump the hazel shells / With a sweet kernel' ('To Autumn') — physical weight and ripeness."
+      ],
+      "connects": "Compare with Blake's symbolic/visionary imagery or Wordsworth's austere, meditative landscapes in 'Tintern Abbey'."
+    },
+    {
+      "name": "Pain and Joy Inseparable (Melancholy)",
+      "explain": "For Keats, joy and sorrow are not opposites—they are woven together. The very things that bring the highest ecstasy (beauty, love, music, autumn ripeness) also remind us that they must end.",
+      "evidence": [
+        "'My heart aches, and a drowsy numbness pains / My sense ... being too happy in thine happiness' ('Nightingale') — happiness itself causes an ache.",
+        "'All breathing human passion far above, / That leaves a heart high-sorrowful and cloy'd' ('Grecian Urn') — human passion always brings sorrow and exhaustion.",
+        "'In a wailful choir the small gnats mourn' ('To Autumn') — even ripe autumn carries a mournful note."
+      ],
+      "connects": "Links to Coleridge's 'Dejection: An Ode' (grief and loss of joy) and Shelley's 'sweet though in sadness' ('Ode to the West Wind')."
+    }
+  ],
+  "characters": [
+    {
+      "name": "The Poet-Speaker (in Nightingale & Grecian Urn)",
+      "role": "Mortal observer and seeker",
+      "details": [
+        "Feels intense empathy ('too happy in thine happiness') yet is weighed down by human sickness, aging, and 'the dull brain'.",
+        "Tests different escapes—wine, poetry, death, and frozen art—but honestly admits when each illusion breaks."
+      ],
+      "keyQuote": "Was it a vision, or a waking dream? / Fled is that music:—Do I wake or sleep?"
+    },
+    {
+      "name": "The Nightingale (Immortal Bird)",
+      "role": "Symbol of nature's timeless song and spontaneous art",
+      "details": [
+        "Addressed as a 'light-winged Dryad' (wood-nymph) singing effortlessly of summer.",
+        "Immortal not as a single living bird, but as a symbol of its species whose song has echoed from ancient emperors and Ruth to fairy lands."
+      ],
+      "keyQuote": "Thou wast not born for death, immortal Bird!"
+    },
+    {
+      "name": "The Grecian Urn (Sylvan Historian / Cold Pastoral)",
+      "role": "Silent, timeless work of marble art",
+      "details": [
+        "Preserves youth, music, and ritual forever on its carved surface, outliving human generations.",
+        "Both a 'Cold Pastoral' (lifeless stone) and a 'friend to man' offering the comfort of beauty."
+      ],
+      "keyQuote": "Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to know."
+    },
+    {
+      "name": "Autumn (Personified Season)",
+      "role": "Benevolent deity and four rural harvest workers",
+      "details": [
+        "First appears as a 'close bosom-friend' plotting with the sun to ripen fruit and flowers.",
+        "In Stanza 2, appears as a carefree winnower, a poppy-drugged reaper, a careful gleaner crossing a brook, and a patient cider-press watcher."
+      ],
+      "keyQuote": "Sometimes whoever seeks abroad may find / Thee sitting careless on a granary floor"
+    },
+    {
+      "name": "The Bold Lover & Fair Youth (on the Urn)",
+      "role": "Carved figures frozen in eternal youth",
+      "details": [
+        "The Fair Youth plays silent, endless melodies beneath trees that never shed leaves.",
+        "The Bold Lover can never kiss his beloved, yet she can never fade and his love remains forever young."
+      ],
+      "keyQuote": "For ever wilt thou love, and she be fair!"
+    },
+    {
+      "name": "Ruth (Biblical Figure)",
+      "role": "Symbol of ancient human homesickness",
+      "details": [
+        "A Moabite widow from the Old Testament who left her homeland out of loyalty to her mother-in-law Naomi.",
+        "Keats imagines her weeping 'amid the alien corn' in Bethlehem, comforted by the exact same nightingale song."
+      ],
+      "keyQuote": "Through the sad heart of Ruth, when, sick for home, / She stood in tears amid the alien corn"
+    }
+  ],
+  "critics": [
+    {
+      "critic": "John Keats (1817 Letter to his brothers)",
+      "idea": "Defined 'Negative Capability' as being able to stay in 'uncertainties, mysteries, doubts, without any irritable reaching after fact and reason'—praising Shakespeare for it.",
+      "useFor": "Negative Capability essays, 'Ode on a Grecian Urn' questions, and 'Do I wake or sleep?' endings."
+    },
+    {
+      "critic": "John Barnard (1987, cited in SOL)",
+      "idea": "Argued that Keats's odes are built on the tension between what is and what might be. He calls Keats's core discovery the 'oxymoronic realization that pain is indivisible from joy.' He also noted that 'To Autumn' answers winter's threat by showing death and renewal are natural partners.",
+      "useFor": "Melancholy, 'Nightingale', 'To Autumn', and any SOL-aligned DU essay."
+    },
+    {
+      "critic": "Cleanth Brooks (New Criticism)",
+      "idea": "Argued that 'Beauty is truth, truth beauty' is not a flat philosophical slogan. Instead, it must be read dramatically 'in character' as spoken by the silent urn inside the poem.",
+      "useFor": "Essays and RTCs on 'Ode on a Grecian Urn' Stanza 5."
+    },
+    {
+      "critic": "Helen Vendler (1983, The Odes of John Keats)",
+      "idea": "Read the 1819 odes as an unfolding psychological drama. Each stanza marks a shifting phase of the poet's mind working through desire, trauma, and mortality.",
+      "useFor": "Essays comparing multiple odes or tracing imagination, time, and mutability."
+    },
+    {
+      "critic": "Matthew Arnold (cited in SOL)",
+      "idea": "Famously described Keats as 'abundantly and enchantingly sensuous', praising his ability to make abstract feelings physically vivid.",
+      "useFor": "Sensuousness in 'Nightingale' (Stanzas 2 & 5) and 'To Autumn' (Stanza 1)."
+    },
+    {
+      "critic": "T.S. Eliot",
+      "idea": "Praised Keats's technical mastery and noted that his letters often showed a sharper mind than his verse. Eliot's own idea of poetic impersonality (keeping the poet's ego out of the poem) echoes Keats's Negative Capability.",
+      "useFor": "Negative Capability and Keats's poetic maturity."
+    },
+    {
+      "critic": "Brian Stone (cited in SOL)",
+      "idea": "Showed how 'To Autumn' rises from swelling fruit (Stanza 1) to visual harvest scenes (Stanza 2) to 'sound symphonies' (Stanza 3). These sounds guide the reader to peacefully accept autumn's farewell.",
+      "useFor": "Structure and imagery of 'To Autumn'."
+    }
+  ],
+  "pyqs": [
+    {
+      "question": "Heard melodies are sweet, but those unheard / Are sweeter; therefore, ye soft pipes, play on; / Not to the sensual ear, but, more endear’d, / Pipe to the spirit ditties of no tone",
+      "type": "RTC",
+      "timesAsked": 2,
+      "plan": [
+        "IDENTIFY: 'Ode on a Grecian Urn' (1819), Stanza 2, lines 11-14, by John Keats.",
+        "CONTEXT: Speaker looks at a carved youth playing pipes on an ancient Greek vase.",
+        "MEANING: Physical music is sweet, but silent music imagined by the spirit is sweeter.",
+        "COMMENT: (1) Paradox of 'unheard' melodies; (2) 'sensual ear' vs 'spirit'; (3) links to frozen timelessness of the Bold Lover; (4) reflects Keats's faith in imagination.",
+        "CONCLUSION: Sets up the central art-vs-life tension of the poem."
+      ],
+      "openingLine": "These celebrated lines open Stanza 2 of John Keats's 'Ode on a Grecian Urn' (1819), where the speaker praises the timeless, silent music of visual art.",
+      "mustQuote": [
+        "Heard melodies are sweet, but those unheard / Are sweeter",
+        "sensual ear",
+        "ditties of no tone"
+      ]
+    },
+    {
+      "question": "Who are these coming to the sacrifice? / To what green altar, O mysterious priest, / Lead’st thou that heifer lowing at the skies, / And all her silken flanks with garlands drest? / What little town by river or sea shore, / Or mountain-built with peaceful citadel, / Is emptied of this folk, this pious morn?",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: 'Ode on a Grecian Urn' (1819), Stanza 4, lines 31-37, by John Keats.",
+        "CONTEXT: Speaker turns from the lovers in Stanza 3 to a sacrificial procession on the urn.",
+        "MEANING: Questions where the priest is leading the garlanded cow and which town was emptied.",
+        "COMMENT: (1) Series of unanswered questions shows Negative Capability; (2) vivid visual/auditory detail ('silken flanks', 'lowing'); (3) introduces the eerie cost of frozen art—the town stays 'desolate' forever.",
+        "CONCLUSION: Shifts the poem from ecstatic praise to sober reflection on art's limits."
+      ],
+      "openingLine": "These lines open Stanza 4 of John Keats's 'Ode on a Grecian Urn' (1819), shifting the focus from private love to a solemn communal sacrifice.",
+      "mustQuote": [
+        "mysterious priest",
+        "silken flanks with garlands drest",
+        "emptied of this folk"
+      ]
+    },
+    {
+      "question": "Where palsy shakes a few, sad, last gray hairs, / Where youth grows pale, and spectre-thin, and dies; / Where but to think is to be full of sorrow / And leaden-eyed despairs, / Where Beauty cannot keep her lustrous eyes, / Or new Love pine at them beyond to-morrow.",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: 'Ode to a Nightingale' (1819), Stanza 3, lines 25-30, by John Keats.",
+        "CONTEXT: Speaker wants to fade into the forest to forget human suffering unknown to the bird.",
+        "MEANING: Lists old age, early death, despairing thought, and fading Beauty and Love.",
+        "COMMENT: (1) Biographical link to brother Tom's death from tuberculosis ('spectre-thin'); (2) 'but to think is to be full of sorrow' shows the burden of consciousness; (3) personifies Beauty and Love as mortal.",
+        "CONCLUSION: Sharpens the painful contrast between human decay and the bird's carefree song."
+      ],
+      "openingLine": "These stark, deeply personal lines come from Stanza 3 of John Keats's 'Ode to a Nightingale' (1819), where the speaker confronts the inescapable decay of human life.",
+      "mustQuote": [
+        "youth grows pale, and spectre-thin, and dies",
+        "leaden-eyed despairs",
+        "Beauty cannot keep her lustrous eyes"
+      ]
+    },
+    {
+      "question": "Season of mists and mellow fruitfulness, / Close bosom-friend of the maturing sun; / Conspiring with him how to load and bless / With fruit the vines that round the thatch-eves run;",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: 'To Autumn' (1819), Stanza 1, lines 1-4, by John Keats.",
+        "CONTEXT: Opening invocation of Keats's last great ode, written in September 1819.",
+        "MEANING: Autumn and the ripening sun plot like close friends to fill cottage vines with ripe fruit.",
+        "COMMENT: (1) 'Mists' hints at cool winter ahead, balanced by 'mellow fruitfulness'; (2) playful personification ('conspiring', 'bosom-friend'); (3) complete absence of 'I' shows mature Negative Capability.",
+        "CONCLUSION: Establishes the warm, abundant morning setting of early autumn."
+      ],
+      "openingLine": "These richly sensory lines open John Keats's last great ode, 'To Autumn' (1819), celebrating the season's peak abundance without any personal 'I'.",
+      "mustQuote": [
+        "mellow fruitfulness",
+        "Close bosom-friend",
+        "Conspiring with him"
+      ]
+    },
+    {
+      "question": "Who hath not seen thee oft amid thy store? / Sometimes whoever seeks abroad may find / Thee sitting careless on a granary floor, / Thy hair soft-lifted by the winnowing wind;",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: 'To Autumn' (1819), Stanza 2, lines 12-15, by John Keats.",
+        "CONTEXT: Shift from Stanza 1's ripening garden to Stanza 2's midday harvest fields.",
+        "MEANING: Autumn is pictured as a relaxed figure sitting on a barn floor while the grain-separating breeze lifts its hair.",
+        "COMMENT: (1) Famous personification of Autumn as a carefree harvester; (2) 'sitting careless' conveys abundance and rest; (3) soft alliteration ('winnowing wind') slows the rhythm.",
+        "CONCLUSION: Launches the stanza's four visual portraits of autumn labour and rest."
+      ],
+      "openingLine": "These lines open Stanza 2 of John Keats's 'To Autumn' (1819), turning the season from an unseen force of growth into a relaxed human harvester.",
+      "mustQuote": [
+        "amid thy store",
+        "sitting careless",
+        "winnowing wind"
+      ]
+    },
+    {
+      "question": "Discuss Keats’s “Ode to a Nightingale” as a poem on melancholy.",
+      "type": "Short note",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Define Keatsian melancholy—not mere gloom, but the realization that pain and joy are inseparable (John Barnard).",
+        "Body 1: Opening paradox ('heart aches', 'too happy in thine happiness')—joy itself hurts.",
+        "Body 2: Human misery in Stanza 3 ('fever and the fret', Tom's death, fading Beauty and Love).",
+        "Body 3: Death-wish ('half in love with easeful Death') and its collapse ('become a sod').",
+        "Conclusion: 'Forlorn' tolls him back; melancholy arises because beauty and vision cannot last."
+      ],
+      "openingLine": "In 'Ode to a Nightingale' (1819), melancholy is not simple sadness but the bittersweet awareness that intense joy and human mortality are inseparable.",
+      "mustQuote": [
+        "My heart aches",
+        "Where youth grows pale, and spectre-thin, and dies",
+        "half in love with easeful Death",
+        "Forlorn!"
+      ]
+    },
+    {
+      "question": "Write a short note on the theme of transience in John Keat’s “Ode to Autumn”. (Note: PYQ misprints 'Keat's' and 'Ode to Autumn'; actual title is 'To Autumn'.)",
+      "type": "Short note",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Note the correct title 'To Autumn' (1819). Unlike earlier odes, it accepts transience calmly.",
+        "Body 1: Stanza 1 — 'mists' hint at winter, and bees are gently fooled into thinking warm days 'will never cease.'",
+        "Body 2: Stanza 2 — harvest is finishing ('half-reap'd furrow', 'last oozings hours by hours').",
+        "Body 3: Stanza 3 — 'soft-dying day', 'wailful choir' of gnats, and 'gathering swallows' signal winter's approach.",
+        "Conclusion: Transience is accepted as part of nature's cycle ('thou hast thy music too')."
+      ],
+      "openingLine": "In 'To Autumn' (1819), John Keats transforms his earlier anxiety about fleeting time into a serene acceptance of transience.",
+      "mustQuote": [
+        "Season of mists",
+        "last oozings hours by hours",
+        "soft-dying day",
+        "thou hast thy music too"
+      ]
+    },
+    {
+      "question": "Temperality and mortality are recurring motifs in Keat’s works. Discuss with reference to any two poems in your course. (Note: PYQ misprints 'Temperality' and 'Keat's'.)",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Introduce Keats's 1819 odes and how personal loss (Tom's death) shaped his obsession with time (temporality) and death (mortality).",
+        "Body 1 ('Nightingale'): Mortal human decay (Stanza 3) vs. the 'immortal Bird'; why 'rich to die' fails ('become a sod').",
+        "Body 2 ('Grecian Urn'): Art freezes time ('For ever warm', 'she cannot fade') while 'old age shall this generation waste'—yet art is 'Cold Pastoral'.",
+        "Body 3 (Comparison): Nightingale ends in doubt ('Do I wake or sleep?'); Urn finds limited solace in 'Beauty is truth, truth beauty.'",
+        "Conclusion: Temporality and mortality give Keats's poetry its urgency and emotional depth."
+      ],
+      "openingLine": "Written in the shadow of personal bereavement and fatal illness in 1819, John Keats's great odes are haunted by temporality and human mortality.",
+      "mustQuote": [
+        "Where youth grows pale, and spectre-thin, and dies",
+        "Thou wast not born for death",
+        "When old age shall this generation waste",
+        "Cold Pastoral!"
+      ]
+    },
+    {
+      "question": "How does Keats depict the passage of time in “Ode on a Grecian Urn” and “Ode to a Nightingale”? Compare the ways in which both poems address the fleeting nature of human experience versus the timelessness of art.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Both May 1819 odes pit fleeting human life against timeless art (the bird's song vs. the marble urn).",
+        "Body 1 ('Nightingale'): Time as decay ('palsy', 'beyond to-morrow') vs. the bird's song heard across centuries (emperors, Ruth, fairy lands).",
+        "Body 2 ('Grecian Urn'): Time frozen on stone ('slow time', 'unheard' melodies, Bold Lover never kissing) vs. exhausting human passion.",
+        "Body 3 (Key Comparison): Nightingale's art is dynamic and fleeting (music fades); the Urn's art is static and enduring ('Cold Pastoral', remains a 'friend to man').",
+        "Conclusion: Both poems show that while art outlives mortals, humans cannot permanently escape time."
+      ],
+      "openingLine": "In both 'Ode to a Nightingale' and 'Ode on a Grecian Urn' (May 1819), John Keats stages a dramatic contest between fleeting human experience and the timelessness of art.",
+      "mustQuote": [
+        "Beauty cannot keep her lustrous eyes",
+        "No hungry generations tread thee down",
+        "Heard melodies are sweet",
+        "Cold Pastoral!"
+      ]
+    },
+    {
+      "question": "“The consciousness of mortality is an ever-present strand in the poetry of John Keats.” Discuss with respect to Keats’s negotiation of death with reference to at least one of his Odes.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Keats's medical training and family losses to tuberculosis made mortality central to his 1819 odes.",
+        "Body 1 ('Nightingale'): Death appears first as numbness ('hemlock', 'Lethe-wards'), then as brutal decay (Stanza 3), then as tempting luxury ('half in love with easeful Death').",
+        "Body 2 ('Nightingale'): Rejecting death—realizing 'become a sod' means losing all sensory joy.",
+        "Body 3 ('To Autumn' contrast): Death is no longer fought or romanticized; 'soft-dying day' and 'wailful choir' accept natural endings calmly.",
+        "Conclusion: Keats moves from yearning for easeful death to mature acceptance of life's cycle."
+      ],
+      "openingLine": "Shaped by his training as a surgeon-apothecary and the loss of his mother and brother to tuberculosis, John Keats's poetry is deeply conscious of human mortality.",
+      "mustQuote": [
+        "half in love with easeful Death",
+        "To thy high requiem become a sod",
+        "soft-dying day",
+        "wailful choir"
+      ]
+    },
+    {
+      "question": "The Odes of Keats can be read as “an investigation of the imagination’s ability to cope with time and change.” Do you agree ? Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Agree—the three 1819 odes form a three-part test of how far imagination can handle time and change.",
+        "Body 1 ('Nightingale'): Imagination ('viewless wings of Poesy') creates a dark paradise, but fails against time when 'forlorn' breaks the spell.",
+        "Body 2 ('Grecian Urn'): Imagination animates a silent vase ('unheard' melodies), yet exposes art's frozen sterility ('streets for evermore / Will silent be', 'Cold Pastoral').",
+        "Body 3 ('To Autumn'): Imagination stops fighting time and instead celebrates change itself—ripeness, harvest, and sunset music.",
+        "Conclusion: Keats's honesty about imagination's limits is what makes his odes mature and enduring."
+      ],
+      "openingLine": "John Keats's 1819 odes can indeed be read as a progressive investigation of whether human imagination can overcome—or learn to accept—time and change.",
+      "mustQuote": [
+        "viewless wings of Poesy",
+        "deceiving elf",
+        "tease us out of thought",
+        "thou hast thy music too"
+      ]
+    },
+    {
+      "question": "Write a note on Keats’ concept of ‘negative capability’, and its importance to the poetic imagination.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Define Negative Capability from Keats's Dec 1817 letter ('uncertainties, mysteries, doubts, without any irritable reaching after fact and reason').",
+        "Body 1: Contrast with Wordsworth's 'egotistical sublime' and Coleridge's philosophical certainty; Keats's 'chameleon poet' has no fixed ego.",
+        "Body 2 ('Nightingale'): Empathy with the bird ('too happy in thine happiness') and open ending ('Do I wake or sleep?').",
+        "Body 3 ('Grecian Urn'): Unanswered questions (Stanzas 1 & 4), 'tease us out of thought', and the paradoxical ending.",
+        "Body 4 ('To Autumn'): Total self-effacement—no 'I' in the poem.",
+        "Conclusion: Negative Capability frees poetic imagination to embrace complex truth without dogma."
+      ],
+      "openingLine": "Coined in a 1817 letter to his brothers, John Keats's concept of 'Negative Capability' is the cornerstone of his poetic imagination.",
+      "mustQuote": [
+        "Do I wake or sleep?",
+        "What men or gods are these?",
+        "tease us out of thought",
+        "Beauty is truth, truth beauty"
+      ]
+    },
+    {
+      "question": "Critically comment on the concept of the sublime in Keats’ consideration of nature and transience in his poetry.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Contrast the traditional Romantic sublime (Edmund Burke's terror/vastness; Wordsworth's 'egotistical sublime' on mountains) with Keats's quiet, sensory sublime in nature and transience (passing time).",
+        "Body 1 ('Nightingale'): The sublime of vastness and romance ('magic casements, opening on the foam / Of perilous seas') collides with human frailty ('weariness, the fever, and the fret').",
+        "Body 2 ('Grecian Urn'): The sublime of eternity that 'dost tease us out of thought / As doth eternity'—beauty mixed with awe and chill ('Cold Pastoral').",
+        "Body 3 ('To Autumn'): Quiet, earthly sublime—vast evening sky ('barred clouds bloom the soft-dying day') accepting transience without fear.",
+        "Conclusion: Keats locates the sublime not in terror alone, but in the awe-inspiring meeting of beauty and passing time."
+      ],
+      "openingLine": "While first-generation Romantics often found the sublime in towering mountains and storms, John Keats locates a quieter, deeply human sublime in nature's beauty and transience.",
+      "mustQuote": [
+        "perilous seas, in faery lands forlorn",
+        "tease us out of thought / As doth eternity",
+        "barred clouds bloom the soft-dying day"
+      ]
+    },
+    {
+      "question": "Attempt a critical essay on the relationship between imagination, time and mutability with reference to the odes of John Keats.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Define mutability (constant change) as Keats's central antagonist, and imagination as his tool to confront it.",
+        "Body 1 ('Nightingale'): Imagination builds a timeless bower, but mutability returns via 'forlorn' and 'deceiving elf.'",
+        "Body 2 ('Grecian Urn'): Art resists mutability ('cannot shed / Your leaves'), yet pays the price of lifeless stillness.",
+        "Body 3 ('To Autumn'): Imagination reconciles with mutability, turning harvest completion and sunset into music.",
+        "Conclusion: Across the odes, imagination matures from escaping mutability to harmonizing with it."
+      ],
+      "openingLine": "Across the 1819 odes, John Keats explores how the poetic imagination responds to time and mutability—moving from desperate escape to serene acceptance.",
+      "mustQuote": [
+        "viewless wings of Poesy",
+        "deceiving elf",
+        "For ever panting, and for ever young",
+        "thou hast thy music too"
+      ]
+    },
+    {
+      "question": "Q7 Cross-Course PYQ Example: Trace the evolution of imagination as a central concern in the poetics of the first and second generation Romantic poets. / Through imagination we transcend reality and access a deeper truth.",
+      "type": "Essay",
+      "timesAsked": 4,
+      "plan": [
+        "Intro: Compare 1st-gen (Wordsworth/Coleridge) and 2nd-gen (Shelley/Keats) views on imagination.",
+        "Body 1 (1st Gen): Wordsworth's healing memory ('Tintern Abbey') and Coleridge's fragile vision ('Kubla Khan', 'Dejection').",
+        "Body 2 (Keats): Imagination as 'viewless wings of Poesy' that tests transcendence in 'Nightingale' and 'Grecian Urn', yet honestly questions its own limits ('deceiving elf').",
+        "Body 3 (Keats's resolution): In 'To Autumn', imagination doesn't escape reality—it deepens our perception of the real world.",
+        "Conclusion: Keats brings second-generation Romanticism's boldest yet most self-aware test of imagination."
+      ],
+      "openingLine": "In Romantic poetry, imagination is never a simple escape; for second-generation poets like John Keats, it is a rigorous test of what art can—and cannot—do.",
+      "mustQuote": [
+        "viewless wings of Poesy",
+        "deceiving elf",
+        "Heard melodies are sweet",
+        "Do I wake or sleep?"
+      ]
+    }
+  ],
+  "likelyQuestions": [
+    {
+      "question": "Examine Keats's use of sensuousness and synaesthesia in 'Ode to a Nightingale' and 'To Autumn'.",
+      "why": "Sensuousness is highlighted in SOL notes (Matthew Arnold quote) and Check Your Progress questions, yet hasn't had a standalone Part B essay recently.",
+      "plan": [
+        "Intro: Define sensuousness and synaesthesia; cite Matthew Arnold ('abundantly and enchantingly sensuous').",
+        "Body 1 ('Nightingale'): Wine imagery (Stanza 2) and blind scent-guessing in 'embalmed darkness' (Stanza 5).",
+        "Body 2 ('To Autumn'): Tactile ripeness (Stanza 1), visual harvest figures (Stanza 2), and sound symphonies (Stanza 3).",
+        "Conclusion: For Keats, physical senses are a gateway to philosophical insight, not mere decoration."
+      ]
+    },
+    {
+      "question": "Discuss the significance of the ending of 'Ode on a Grecian Urn' ('Beauty is truth, truth beauty'). How does it resolve—or complicate—the poem's tensions?",
+      "why": "Stanza 5 has not appeared as a recent RTC, making it prime for an RTC or short note.",
+      "plan": [
+        "Intro: Quote the closing lines and note the critical debate.",
+        "Body 1: Summarize the tension between warm, mortal life and 'Cold Pastoral' art.",
+        "Body 2: Cleanth Brooks's dramatic reading (spoken by the urn 'in character') vs. T.S. Eliot's skepticism.",
+        "Conclusion: The lines offer aesthetic consolation ('a friend to man') rather than a scientific formula."
+      ]
+    },
+    {
+      "question": "Compare the treatment of nature in Keats's 'To Autumn' with Shelley's 'Ode to the West Wind'.",
+      "why": "Both are Unit II poems about autumn, making a direct Unit II comparison or Q7 question very likely.",
+      "plan": [
+        "Intro: Both 1819 odes address autumn, but with opposite energies.",
+        "Body 1 (Shelley): Autumn wind as a violent revolutionary 'Destroyer and Preserver' tied to the poet's ego ('Be thou me').",
+        "Body 2 (Keats): Autumn as a calm, generous friend and worker, with zero personal 'I' and peaceful acceptance.",
+        "Conclusion: Shelley uses autumn for political prophecy; Keats uses autumn for selfless acceptance of time."
+      ]
+    },
+    {
+      "question": "'To Autumn' is often praised as Keats's most 'objective' and mature poem. Discuss with close reference to its structure and imagery.",
+      "why": "John Barnard and SOL notes emphasize the absence of 'I' and the 3-stage progression.",
+      "plan": [
+        "Intro: Contrast the restless 'I' of 'Nightingale' with the invisible observer of 'To Autumn'.",
+        "Body 1: Structural progression—morning/growth (Stanza 1) -> noon/harvest (Stanza 2) -> evening/music (Stanza 3).",
+        "Body 2: Personification of Autumn as four ordinary workers.",
+        "Conclusion: Objectivity here is Negative Capability in full bloom."
+      ]
+    },
+    {
+      "question": "Analyze the role of wine, poetry, and death as modes of escape in 'Ode to a Nightingale'.",
+      "why": "Directly mirrors Stanzas 2, 4, and 6—a classic DU structural question.",
+      "plan": [
+        "Intro: The speaker's desire to flee 'the weariness, the fever, and the fret.'",
+        "Body 1: Wine ('warm South', 'Hippocrene')—rejected as temporary physical intoxication.",
+        "Body 2: Poetry ('viewless wings of Poesy')—succeeds briefly in Stanzas 4-5, then collapses at 'forlorn.'",
+        "Body 3: Death ('easeful Death')—rejected because a 'sod' cannot hear the song.",
+        "Conclusion: Every escape fails, returning Keats honestly to waking reality."
+      ]
+    },
+    {
+      "question": "Write a short note on Keats's adaptation of the sonnet form into the Ode stanza.",
+      "why": "Explicitly asked in SOL Check Your Progress #2 (General Introduction).",
+      "plan": [
+        "Intro: Keats wanted a stanza that kept the tightness of a sonnet while allowing long meditation.",
+        "Body 1: Combined a Shakespearean quatrain (abab) with a Petrarchan sestet (cdecde) for 10-line stanzas in 'Nightingale' and 'Grecian Urn'.",
+        "Body 2: Shortened line 8 in 'Nightingale' for lyrical pause; expanded 'To Autumn' to 11 lines with a pre-final couplet for a richer close.",
+        "Conclusion: Form and meaning work together seamlessly."
+      ]
+    },
+    {
+      "question": "How does Keats use classical and Biblical allusions in 'Ode to a Nightingale' and 'Ode on a Grecian Urn'?",
+      "why": "SOL notes spend several paragraphs on Lethe, Dryad, Hippocrene, Bacchus, Ruth, Tempe, Arcady, and Attic.",
+      "plan": [
+        "Intro: Allusions universalize private emotion.",
+        "Body 1 ('Nightingale'): Lethe, Dryad, Hippocrene, Bacchus (Greek myth) + Ruth ('alien corn', Bible).",
+        "Body 2 ('Grecian Urn'): Tempe, Arcady, Attic shape, Elgin Marbles context.",
+        "Conclusion: Myth connects 1819 London to timeless human experience."
+      ]
+    },
+    {
+      "question": "Discuss the theme of unfulfilled desire and 'living death' in 'Ode on a Grecian Urn'.",
+      "why": "Highlighted in SOL notes on Stanzas 2 and 3.",
+      "plan": [
+        "Intro: The urn's paradox—eternal youth without movement or consummation.",
+        "Body 1: The Bold Lover never kisses; the trees never shed leaves.",
+        "Body 2: The frantic repetition of 'happy' and 'for ever' in Stanza 3.",
+        "Conclusion: Frozen perfection borders on 'Cold Pastoral' stillness."
+      ]
+    },
+    {
+      "question": "RTC Practice: 'Darkling I listen; and, for many a time / I have been half in love with easeful Death...' (Nightingale, Stanza 6)",
+      "why": "Frequently taught key passage on mortality that hasn't been asked in recent 8 papers.",
+      "plan": [
+        "IDENTIFY: 'Ode to a Nightingale', Stanza 6, lines 51-60.",
+        "CONTEXT: Standing in the dark, fragrant forest listening to the bird.",
+        "MEANING: He has often courted gentle death, and now dying painlessly seems 'rich'—until he realizes he'd become a deaf 'sod'.",
+        "COMMENT: Personification of Death, contrast of 'rich to die' vs 'sod', shift to Stanza 7."
+      ]
+    },
+    {
+      "question": "RTC Practice: 'O Attic shape! Fair attitude! with brede / Of marble men and maidens overwrought...' (Grecian Urn, Stanza 5)",
+      "why": "Stanza 5 is the most famous conclusion in Keats and hasn't appeared in the 8 PYQs yet.",
+      "plan": [
+        "IDENTIFY: 'Ode on a Grecian Urn', Stanza 5, lines 41-50.",
+        "CONTEXT: Stepping back to view the whole urn after the sacrificial scene.",
+        "MEANING: The marble urn baffles reason like eternity ('Cold Pastoral'), yet remains a 'friend to man' with 'Beauty is truth, truth beauty.'",
+        "COMMENT: Oxymoron 'Cold Pastoral', Cleanth Brooks's dramatic reading, permanence of art."
+      ]
+    },
+    {
+      "question": "Trace the evolution of the speaker's mood from escapism to acceptance across Keats's 1819 odes ('Ode to a Nightingale', 'Ode on a Grecian Urn', and 'To Autumn').",
+      "why": "Tests the big-picture arc across all three prescribed odes—a classic DU Part B Q5 comparative essay.",
+      "plan": [
+        "Intro: Briefly situate the three 1819 odes as a connected psychological journey (Helen Vendler).",
+        "Stage 1 — Escapism ('Nightingale'): Speaker tries wine, poetry ('viewless wings'), and painless death to flee 'fever and the fret', but 'forlorn' breaks the illusion.",
+        "Stage 2 — Frozen Ambivalence ('Grecian Urn'): Speaker shifts from fleeing time to freezing it in art; celebrates 'unheard' melodies, yet exposes the 'Cold Pastoral' and empty town.",
+        "Stage 3 — Mature Acceptance ('To Autumn'): 'I' disappears completely (Negative Capability); ripeness, harvest rest, and sunset music accept transience without grief.",
+        "Conclusion: Keats moves from fighting mutability to harmonizing with it."
+      ]
+    },
+    {
+      "question": "Keats is often called a poet of the senses, yet his odes are deeply philosophical. Discuss how sensory imagery leads to existential questioning in any two odes.",
+      "why": "Combines Matthew Arnold's 'abundantly and enchantingly sensuous' remark (in SOL) with philosophical depth (Negative Capability, mortality).",
+      "plan": [
+        "Intro: Quote Arnold ('abundantly and enchantingly sensuous') and explain that for Keats, sensation is the gateway to thought, not mere decoration.",
+        "Body 1 ('Nightingale'): 'Drowsy numbness', 'blushful Hippocrene', and 'embalmed darkness' (synaesthesia) immerse the speaker in beauty, which immediately triggers thoughts of 'palsy', 'spectre-thin' youth, and 'rich to die'.",
+        "Body 2 ('Grecian Urn'): Visual details of 'marble men and maidens', 'warm' passion, and 'burning forehead' provoke philosophical questions about art vs. life and 'Beauty is truth, truth beauty'.",
+        "Conclusion: Keats thinks through the senses, proving that physical beauty and mortal questioning are inseparable in his poetry."
+      ]
+    },
+    {
+      "question": "'Art consoles humanity, yet it remains cold and lifeless.' Evaluate this paradox with reference to 'Ode on a Grecian Urn' and 'Ode to a Nightingale'.",
+      "why": "Directly targets the 'Cold Pastoral' / 'friend to man' paradox and the 'deceiving elf' critique of imagination.",
+      "plan": [
+        "Intro: Define the central paradox of art in Keats—it outlives human suffering yet lacks human warmth.",
+        "Body 1 ('Grecian Urn'): Urn as 'friend to man' offering 'Beauty is truth' across generations, vs. 'Cold Pastoral', unkissed lovers, and the silent, emptied town.",
+        "Body 2 ('Nightingale'): The bird's 'immortal' song comforts 'emperor and clown' and 'Ruth', yet poetic fancy is finally called a 'deceiving elf' that cannot cure real mortality.",
+        "Conclusion: Keats refuses easy comfort; art consoles us precisely by reminding us how precious and fleeting real life is."
+      ]
+    }
+  ],
+  "modelAnswers": [
+    {
+      "question": "How does Keats depict the passage of time in “Ode on a Grecian Urn” and “Ode to a Nightingale”? Compare the ways in which both poems address the fleeting nature of human experience versus the timelessness of art.",
+      "type": "Essay",
+      "wordCount": 890,
+      "answer": "Written in the extraordinary spring of 1819, John Keats’s “Ode to a Nightingale” and “Ode on a Grecian Urn” both stage a desperate struggle against passing time. Keats wrote these poems at just 23, shortly after nursing his younger brother Tom through fatal tuberculosis (a deadly lung disease). Because death felt close, time in his poetry is never an abstract philosophical idea.\n\nIt is a physical threat that destroys youth, love, and beauty. Both odes test whether art or imagination can defeat time. Yet they use opposite strategies—a vanishing bird’s song versus a permanent marble vase—and reach very different, deeply honest conclusions.\n\nIn “Ode to a Nightingale,” time is experienced as a relentless enemy that destroys everything humans value. In Stanza 3, the speaker lists the sorrows of mortal life: “The weariness, the fever, and the fret / Here, where men sit and hear each other groan.” He watches old age tremble with “palsy” (uncontrollable shaking) over a few gray hairs. He watches youth grow “pale, and spectre-thin, and dies”—a direct echo of Tom’s death. Even beauty and love cannot survive time: “Where Beauty cannot keep her lustrous eyes, / Or new Love pine at them beyond to-morrow.” Because human life decays so fast, the speaker first tries to escape time through aged wine (“a beaker full of the warm South”) and then through poetry’s “viewless wings of Poesy.” For a brief moment in the dark forest, he forgets the clock and guesses flowers by scent alone.\n\nIn contrast, the nightingale is hailed as an “immortal Bird” untouched by “hungry generations.” As critic John Barnard notes, the bird is immortal not because one individual bird lives forever, but because its species’ song continues unchanged across centuries. Its voice crosses both historical time and geography: “The voice I hear this passing night was heard / In ancient days by emperor and clown.” The same timeless song comforted homesick Ruth in the Bible amid “alien corn” and opened “magic casements” (enchanted windows) in fairy-tale lands. Yet when the speaker thinks of dying painlessly at midnight (“rich to die”), he sees the fatal trap. Death would turn him into a deaf “sod” (lump of earth) unable to hear the bird’s “high requiem” (funeral song).\n\nSoon, the word “forlorn” tolls him back to his lonely human self. Calling imagination a “deceiving elf,” he proves that poetic escape from time is always temporary.\n\n“Ode on a Grecian Urn” reverses the medium completely. Instead of a vanishing song in the dark, the speaker confronts a solid, silent marble vase—a “foster-child of silence and slow time.” Where the nightingale flies away into the valleys, the urn freezes one moment forever. In Stanza 2, Keats introduces his famous paradox (a seeming contradiction that holds truth): “Heard melodies are sweet, but those unheard / Are sweeter.” Because the urn’s music is silent and carved in stone, it never ends or fades.\n\nThe trees can never shed their leaves, the piper can never tire, and the “Bold Lover” can never lose his passion. His beloved will stay young forever: “She cannot fade, though thou hast not thy bliss, / For ever wilt thou love, and she be fair!”\n\nAt first, in Stanza 3, the speaker celebrates this frozen permanence as “far above” real “breathing human passion.” Human love burns out quickly and leaves “a heart high-sorrowful and cloy’d” (over-satisfied and sick), “a burning forehead, and a parching tongue.” Yet the speaker slowly notices the heavy price of freezing time. The lover’s kiss is never achieved, and the sacrifice procession in Stanza 4 leaves a “little town” permanently empty: “thy streets for evermore / Will silent be.” Not a single citizen can ever return to tell why the town is deserted. Art defeats time only by removing life, movement, and fulfillment.\n\nThis tension reaches its peak in Stanza 5. Here, Keats calls the urn a “Cold Pastoral!”—an oxymoron (two opposite ideas joined together) that captures both its warm rural scenes and its lifeless marble chill. Its silent eternity “dost tease us out of thought / As doth eternity.” In this final stanza, Keats steps back from the urn's figures to address the object itself.\n\nUnlike the nightingale that disappears into the hills, the urn endures physically across human history: “When old age shall this generation waste, / Thou shalt remain, in midst of other woe / Than ours, a friend to man.” Its final message—“Beauty is truth, truth beauty”—offers limited comfort. As critic Cleanth Brooks argues, this line is spoken dramatically by the urn itself. It reminds mortals that art’s beauty outlives individual suffering even if it cannot solve every human mystery.\n\nComparing the two odes reveals Keats’s extraordinary honesty—what he called “Negative Capability” (the power to live with doubts without rushing for easy answers). In “Ode to a Nightingale,” time wins over the poet’s dream, leaving him bewildered: “Do I wake or sleep?” In “Ode on a Grecian Urn,” art wins over physical decay, yet its victory feels cold and incomplete because frozen life is not real life. Both poems reject cheap optimism or easy religious answers.\n\nInstead, Keats uses what Helen Vendler calls a shifting psychological drama to test every human defence against time. By showing the painful clash between fleeting human warmth and timeless art, Keats makes our brief time on earth feel precious, urgent, and deeply moving."
+    },
+    {
+      "question": "The Odes of Keats can be read as “an investigation of the imagination’s ability to cope with time and change.” Do you agree ? Discuss.",
+      "type": "Essay",
+      "wordCount": 857,
+      "answer": "I strongly agree that John Keats’s great odes of 1819 form a sustained, honest investigation of whether the human imagination can cope with time and change. Written between May and September 1819—a year of money worries, hopeless love for Fanny Brawne, and grief over his brother Tom’s death—these poems never treat imagination as a simple daydream. Instead, Keats tests imagination like a careful scientist testing a tool.\n\nAs critic Helen Vendler argues, the odes unfold as a connected psychological drama. Across “Ode to a Nightingale,” “Ode on a Grecian Urn,” and “To Autumn,” imagination moves from desperate escape, to frozen art, and finally to peaceful acceptance of change. Each poem marks a clear stage in Keats's growth as a thinker.\n\nIn “Ode to a Nightingale,” Keats tests imagination as an escape vehicle from mutability (constant change). Appalled by a world “Where youth grows pale, and spectre-thin, and dies,” the speaker rejects aged wine and flies to the bird “on the viewless wings of Poesy.” In the dark forest, his sensory imagination shines—what Matthew Arnold called Keats’s “abundantly and enchantingly sensuous” gift. Unable to see in the “embalmed darkness,” he guesses each flower by scent alone, from “fast fading violets” to the “coming musk-rose, full of dewy wine.” Yet imagination cannot sustain this timeless paradise. When he imagines dying painlessly at midnight (“rich to die”), he realizes death would turn him into a deaf “sod” (lump of earth).\n\nSoon, the word “forlorn” breaks the spell like a funeral bell. He calls fancy (imagination) a “deceiving elf” that cannot cheat mortality, ending in honest doubt: “Was it a vision, or a waking dream? / Fled is that music:—Do I wake or sleep?”\n\nIn “Ode on a Grecian Urn,” Keats shifts his test from escape to permanence. Here, the imagination works not by fleeing the world, but by entering a silent marble vase. Observing the carved figures, the speaker hears “unheard” melodies piped “to the spirit” rather than the physical ear.\n\nHe imagines a frozen spring where boughs never shed leaves and a “Bold Lover” stays “For ever panting, and for ever young.” Yet Keats’s imagination is too honest to ignore the cost of freezing time. In Stanza 4, he imagines the “little town” from which the carved townsfolk came, noting its streets “for evermore / Will silent be.” By inventing that empty town, he exposes the price of art’s eternity: it is a “Cold Pastoral” (lifeless scene), unfulfilled and chill. While the urn remains a “friend to man” declaring “Beauty is truth, truth beauty,” it still “dost tease us out of thought / As doth eternity.”\n\nIf the two May odes expose the limits of an imagination that fights time, “To Autumn” (September 1819) marks Keats’s deepest breakthrough. Here, imagination stops trying to escape or freeze time. Instead, it steps inside the real, changing season. Remarkably, the word “I” never appears in the poem, showing Keats’s “Negative Capability” (setting the ego aside to enter the world around him) and what T.S.\n\nEliot later praised as poetic impersonality. In Stanza 1, Autumn and the “maturing sun” are “close bosom-friends,” conspiring to load vines and fill every fruit with ripeness “to the core.” They bend mossed apple trees, swell gourds, and plump hazel shells. Even slow change feels rich rather than tragic, as late flowers trick bees into thinking warm days “will never cease.” There is no longing for an imaginary paradise because the real orchard is already overflowing.\n\nIn Stanza 2, Keats’s imagination personifies (gives human form to) Autumn as four relaxed farm figures amid the harvest. We see a winnower sitting carelessly on a granary floor and a reaper fast asleep on a “half-reap’d furrow,” spared by his resting sickle. Next, a gleaner balances grain across a brook, and a cider-maker patiently watches the “last oozings hours by hours.” Time is visibly running out, yet there is zero panic. As John Barnard notes, the poem answers winter’s threat by showing that ripeness, harvest, and decay belong to one natural rhythm.\n\nIn Stanza 3, the poem faces the fear of loss directly: “Where are the songs of Spring? Ay, where are they?” Instead of mourning spring’s departure, Keats’s imagination comforts the season: “Think not of them, thou hast thy music too.” As sunset clouds “bloom the soft-dying day” over harvested “stubble-plains,” the speaker celebrates what critic Brian Stone calls autumn’s “sound symphonies.” Gnats mourn in a “wailful choir,” full-grown lambs bleat, hedge-crickets sing, a red-breast whistles, and “gathering swallows” prepare to migrate before winter. Imagination transforms the approach of winter into quiet beauty. Rather than fleeing into a dark forest or freezing life in marble, the poet's mind stays grounded in the real English countryside.\n\nTaken together, the three 1819 odes show that Keats’s imagination does not fail—it matures. It begins by testing whether poetry can outrun death (“Nightingale”) and whether art can freeze youth (“Grecian Urn”). When both illusions crack, Keats’s imagination learns its finest lesson in “To Autumn.” It learns to accept time, change, and mortality as essential parts of life’s music. For Keats, true poetic imagination does not deny reality; it deepens our courage to face it."
+    },
+    {
+      "question": "Identify, contextualise and critically comment: 'Heard melodies are sweet, but those unheard / Are sweeter; therefore, ye soft pipes, play on; / Not to the sensual ear, but, more endear’d, / Pipe to the spirit ditties of no tone'",
+      "type": "RTC",
+      "wordCount": 340,
+      "answer": "IDENTIFY: These famous lines open Stanza 2 of John Keats’s “Ode on a Grecian Urn” (composed May 1819, published 1820). It is one of his great odes exploring the contrast between fleeting human life and timeless art.\n\nCONTEXT: In Stanza 1, the speaker addresses an ancient Greek marble vase as a “Sylvan historian” (forest storyteller) and “unravish’d bride of quietness.” Looking at its carved figures of lovers and musicians, he asks seven breathless questions about who they are. Turning to the carved piper in Stanza 2, he reflects on the strange power of silent visual art over real sound.\n\nMEANING: The speaker declares that real music heard by the physical (“sensual”) ear is pleasant. However, the silent music imagined by the mind and spirit is even sweeter. He urges the carved pipes to keep playing forever—not for mortal ears, but “to the spirit,” producing timeless “ditties of no tone” (songs without physical sound).\n\nCOMMENT: (1) Paradox (a seeming contradiction that holds truth): Keats makes absence richer than presence. Because the carved music is unheard, it can never end, fade, or disappoint like real sound.\n\n(2) Sensory vs. Spiritual: By contrasting the “sensual ear” with “the spirit,” Keats elevates imagination above physical reality. Real concerts end; imagined music lasts as long as the marble survives.\n\n(3) Apostrophe and Sound: Directly addressing the “soft pipes” brings the silent stone to life. Soft consonant sounds (“sweet,” “sweeter,” “soft,” “spirit”) create a quiet hush that matches the silent art. (4) Dramatic Tension: Later, in Stanzas 4 and 5, Keats’s “Negative Capability” (living with doubts) complicates this praise. The same timeless silence that makes the music sweet also makes the urn a “Cold Pastoral” (lifeless scene) whose carved town stays empty forever.\n\nCONCLUSION: These opening lines of Stanza 2 capture the poem’s central celebration of art’s power to outlast physical decay and human disappointment. At the same time, they quietly prepare us for the poem’s deeper debate over whether frozen, silent perfection can ever replace warm, living human experience—a tension that defines the whole ode."
+    },
+    {
+      "question": "Identify, contextualise and critically comment: 'Where palsy shakes a few, sad, last gray hairs, / Where youth grows pale, and spectre-thin, and dies; / Where but to think is to be full of sorrow / And leaden-eyed despairs, / Where Beauty cannot keep her lustrous eyes, / Or new Love pine at them beyond to-morrow.'",
+      "type": "RTC",
+      "wordCount": 335,
+      "answer": "IDENTIFY: These stark, deeply personal lines form the second half of Stanza 3 of John Keats’s “Ode to a Nightingale” (composed May 1819, published 1820), written during his remarkable year of wonders.\n\nCONTEXT: In Stanza 1, the speaker is overwhelmed by the nightingale’s carefree summer song. In Stanza 2, he wishes for aged wine to fade unseen into the forest with the bird. At the start of Stanza 3, he explains why he longs to leave the human world behind: the bird has never known “The weariness, the fever, and the fret” of mortal life on earth.\n\nMEANING: On earth, old age trembles helplessly with “palsy” (uncontrollable shaking) over its few remaining gray hairs. Young people turn pale, waste away until they look as thin as ghosts (“spectre-thin”), and die early. Simply thinking about human life brings deep sorrow and heavy-eyed despair (“leaden-eyed despairs”). Worst of all, physical beauty cannot keep its bright eyes, and new love fades away before tomorrow arrives.\n\nCOMMENT: (1) Biographical Weight: The line “Where youth grows pale, and spectre-thin, and dies” echoes Keats’s own grief. His younger brother Tom died of tuberculosis (a deadly lung disease) in December 1818, just five months before Keats wrote this ode. (2) Medical Realism: Trained as a surgeon-apothecary (doctor), Keats uses sharp physical details—“palsy,” “gray hairs,” “spectre-thin,” and “leaden-eyed”—to show decay without sugarcoating it.\n\n(3) Anaphora and Personification: Repeating “Where” four times builds a relentless, inescapable rhythm, trapping humans inside suffering. Capitalizing “Beauty” and “Love” turns them into tragic victims of time. (4) Thematic Link: Critic John Barnard notes that Keats shows pain and joy as inseparable. Seeing this harsh human decay is what drives the speaker to seek escape on “the viewless wings of Poesy” in Stanza 4.\n\nCONCLUSION: By confronting aging, illness, and fading love so honestly, these lines sharpen the tragic gulf between the mortal world and the nightingale’s timeless song. They explain why the poet’s urge to escape on the wings of poetry feels so urgent, painful, and deeply human."
+    }
+  ],
+  "examTips": [
+    "TITLE TRAP: Always write 'To Autumn'—never 'Ode to Autumn'. Both the DU SOL notes and one PYQ (Paper 1, 4542) mistakenly call it 'Ode to Autumn', which can cost you credibility with strict examiners.",
+    "SOL ERROR ALERT #1 (Anachronism): The SOL notes (Unit II(2), Section 2) mention 'the attitude of the Victorian public' toward Keats's 1820 volume. Do NOT repeat this! Queen Victoria's reign began in 1837; Keats published in 1820 (Regency/Romantic era). Say 'his 1820 contemporary public influenced by Bentham's Utilitarianism.'",
+    "SOL ERROR ALERT #2 (Misquotes): The SOL notes misquote 'Among the river sallows' as 'Among the river swallows' (and 'twittering swallows' as 'frittering swallows'), and 'Was it a vision, or a waking dream?' as 'Was it a vision of a waking dream?'. Memorize the exact lines from this course.",
+    "PYQ TYPOS: One PYQ prints 'Temperality' (meant 'Temporality') and 'Keat's' (meant 'Keats's'). Always spell it Keats's and temporality in your answers.",
+    "MEMORY HOOK — THE 3-ODE LADDER: Nightingale = Escape fails ('Do I wake or sleep?'); Grecian Urn = Art freezes life ('Cold Pastoral'); To Autumn = Peace with change ('thou hast thy music too'). Mentioning this progression in Part B essays immediately impresses examiners.",
+    "CRITIC DROPPING: You don't need 10 critics—just 3 sharp ones: Keats himself ('Negative Capability', 1817), John Barnard (pain indivisible from joy), and Cleanth Brooks ('Beauty is truth' spoken dramatically by the urn).",
+    "RTC FORMULA: Never skip IDENTIFY or CONTEXT. In COMMENT, always give 3-4 numbered points covering (1) theme, (2) poetic device/sound, (3) biographical or critical link, and (4) how it connects to the rest of the poem."
+  ],
+  "quiz": [
+    {
+      "q": "In 'Ode to a Nightingale', what causes the speaker's heartache and 'drowsy numbness' in Stanza 1?",
+      "options": [
+        "Being 'too happy in thine happiness' (over-empathy with the bird)",
+        "Anger at the noise of London streets",
+        "Jealousy of the nightingale's freedom",
+        "Actually drinking hemlock and opium before walking outside"
+      ],
+      "answer": 0,
+      "explain": "Keats explicitly says ''Tis not through envy of thy happy lot, / But being too happy in thine happiness.'",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "What is 'Lethe' in line 4 of 'Ode to a Nightingale'?",
+      "options": [
+        "A Greek mountain sacred to the Muses",
+        "The river of forgetfulness in the Greek underworld",
+        "A wood-nymph who lives in beech trees",
+        "A type of red wine from Provence"
+      ],
+      "answer": 1,
+      "explain": "In Greek mythology, souls drank from the river Lethe in Hades to forget their past earthly lives.",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "Why does Keats call the nightingale a 'light-winged Dryad of the trees'?",
+      "options": [
+        "Dryad is the Latin scientific name for an English nightingale",
+        "It refers to a tragic queen in an Old Testament story",
+        "A Dryad is a wood-nymph, making the bird seem like a carefree forest spirit",
+        "It means a bird that only sings during dry autumn weather"
+      ],
+      "answer": 2,
+      "explain": "In Greek mythology, a Dryad is a forest nymph; calling the bird a Dryad elevates it into a joyful spirit of nature.",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "What is the 'blushful Hippocrene' mentioned in Stanza 2 of 'Ode to a Nightingale'?",
+      "options": [
+        "The moon shining over the forest",
+        "A poisonous flower growing beside the beech trees",
+        "A chariot pulled by leopards",
+        "The Muses' spring on Mt. Helicon, linked here to inspiring red wine"
+      ],
+      "answer": 3,
+      "explain": "Hippocrene was a Greek fountain sacred to the Muses; Keats calls red wine 'blushful Hippocrene' because he hopes it will inspire poetic escape.",
+      "topic": "Ode to a Nightingale",
+      "level": "medium"
+    },
+    {
+      "q": "Which line in Stanza 3 of 'Ode to a Nightingale' directly echoes the death of Keats's brother Tom from tuberculosis?",
+      "options": [
+        "'Where youth grows pale, and spectre-thin, and dies'",
+        "'Where palsy shakes a few, sad, last gray hairs'",
+        "'With beaded bubbles winking at the brim'",
+        "'Here, where men sit and hear each other groan'"
+      ],
+      "answer": 0,
+      "explain": "Tom Keats died of tuberculosis in December 1818 at age 19, wasting away pale and 'spectre-thin'.",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "In Stanza 4, how does the speaker finally choose to fly to the nightingale?",
+      "options": [
+        "By falling into a deep, painless midnight sleep",
+        "On the 'viewless wings of Poesy' (poetry/imagination)",
+        "By drinking a beaker of Provençal wine",
+        "On a chariot pulled by Bacchus and his leopards"
+      ],
+      "answer": 1,
+      "explain": "He rejects wine ('Not charioted by Bacchus and his pards') and flies on 'the viewless wings of Poesy.'",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "What does 'viewless wings of Poesy' mean in 'Ode to a Nightingale'?",
+      "options": [
+        "Useless wings broken by rational thought",
+        "Small wings like those of a nightingale",
+        "Invisible wings of poetic imagination",
+        "Blind wings that cannot see the dark forest"
+      ],
+      "answer": 2,
+      "explain": "'Viewless' means invisible—poetic imagination cannot be seen physically, yet it transports the mind.",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "Why does the speaker say he 'cannot see what flowers are at my feet' in Stanza 5?",
+      "options": [
+        "The flowers have all withered in winter",
+        "He is blinded by tears over human suffering",
+        "He is looking up at the Queen-Moon instead",
+        "It is pitch dark under the forest canopy, so he identifies flowers by scent"
+      ],
+      "answer": 3,
+      "explain": "In the 'embalmed darkness' of the forest, he relies on smell ('soft incense') to guess hawthorn, eglantine, violets, and musk-rose.",
+      "topic": "Ode to a Nightingale",
+      "level": "medium"
+    },
+    {
+      "q": "What double meaning is carried by 'embalmed darkness' in Stanza 5 of 'Ode to a Nightingale'?",
+      "options": [
+        "Both 'sweetly perfumed' and 'prepared for burial/death'",
+        "Both 'noisy' and 'silent'",
+        "Both 'brightly lit' and 'shadowy'",
+        "Both 'cold' and 'feverish'"
+      ],
+      "answer": 0,
+      "explain": "'Embalmed' means filled with balm/fragrance, but also evokes embalming a corpse—foreshadowing Stanza 6's death-wish.",
+      "topic": "Ode to a Nightingale",
+      "level": "hard"
+    },
+    {
+      "q": "Why does the speaker reject 'easeful Death' at the end of Stanza 6?",
+      "options": [
+        "He fears the physical pain of dying",
+        "Death would turn him into a deaf 'sod' unable to hear the bird's song",
+        "He remembers he must care for Fanny Brawne",
+        "The nightingale stops singing at midnight"
+      ],
+      "answer": 1,
+      "explain": "He realizes: 'Still wouldst thou sing, and I have ears in vain— / To thy high requiem become a sod.'",
+      "topic": "Ode to a Nightingale",
+      "level": "medium"
+    },
+    {
+      "q": "In what sense does Keats call the nightingale an 'immortal Bird' in Stanza 7?",
+      "options": [
+        "It lives inside a marble painting on an urn",
+        "It is a Greek goddess disguised as a bird",
+        "Its species and timeless song remain unchanged across centuries and cultures",
+        "He literally believes one individual bird never dies"
+      ],
+      "answer": 2,
+      "explain": "The individual bird is mortal, but as a symbol of its race and nature's song, it was heard by ancient emperors, clowns, and Ruth.",
+      "topic": "Ode to a Nightingale",
+      "level": "medium"
+    },
+    {
+      "q": "Who is 'Ruth' in Stanza 7 of 'Ode to a Nightingale'?",
+      "options": [
+        "A Roman goddess of flowers and spring",
+        "A Greek princess trapped in a castle by the sea",
+        "Keats's sister who lived in London",
+        "A homesick Moabite widow from the Old Testament gleaning 'amid the alien corn'"
+      ],
+      "answer": 3,
+      "explain": "In the Bible's Book of Ruth, she left Moab with her mother-in-law Naomi to glean barley in foreign fields in Bethlehem.",
+      "topic": "Ode to a Nightingale",
+      "level": "medium"
+    },
+    {
+      "q": "Which single word tolls the speaker back from his imaginative flight to his 'sole self'?",
+      "options": [
+        "Forlorn",
+        "Sod",
+        "Requiem",
+        "Adieu"
+      ],
+      "answer": 0,
+      "explain": "'Forlorn! the very word is like a bell / To toll me back from thee to my sole self!'",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "What does Keats call imagination ('fancy') in Stanza 8 of 'Ode to a Nightingale'?",
+      "options": [
+        "A 'bosom-friend'",
+        "A 'deceiving elf'",
+        "A 'Sylvan historian'",
+        "A 'Cold Pastoral'"
+      ],
+      "answer": 1,
+      "explain": "'Adieu! the fancy cannot cheat so well / As she is fam'd to do, deceiving elf.'",
+      "topic": "Ode to a Nightingale",
+      "level": "easy"
+    },
+    {
+      "q": "How is line 8 of every stanza in 'Ode to a Nightingale' metrically different from the other nine lines?",
+      "options": [
+        "It is written in rhyming couplets",
+        "It has 12 syllables (an Alexandrine)",
+        "It is shortened to iambic trimeter (6 syllables) instead of pentameter",
+        "It is always a question"
+      ],
+      "answer": 2,
+      "explain": "Every stanza has nine iambic pentameter lines and a shortened 8th line in iambic trimeter (e.g., 'In some melodious plot').",
+      "topic": "Ode to a Nightingale",
+      "level": "hard"
+    },
+    {
+      "q": "Which three metaphors open Stanza 1 of 'Ode on a Grecian Urn'?",
+      "options": [
+        "Cold Pastoral, Attic shape, and friend to man",
+        "Season of mists, bosom-friend, and gleaner",
+        "Immortal bird, Dryad, and Queen-Moon",
+        "Unravish'd bride of quietness, foster-child of silence and slow time, and Sylvan historian"
+      ],
+      "answer": 3,
+      "explain": "Lines 1-3 address the urn as 'unravish'd bride of quietness', 'foster-child of silence and slow time', and 'Sylvan historian'.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "easy"
+    },
+    {
+      "q": "What does 'Sylvan historian' mean in 'Ode on a Grecian Urn'?",
+      "options": [
+        "A woodland storyteller that records legends in carved pictures",
+        "A poet who writes in iambic pentameter",
+        "A priest leading a sacrifice",
+        "A Roman soldier who guarded Greek temples"
+      ],
+      "answer": 0,
+      "explain": "'Sylvan' comes from Latin 'silva' (forest); the urn tells a 'flowery tale' of woodland scenes visually.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "easy"
+    },
+    {
+      "q": "What is the paradox in 'Heard melodies are sweet, but those unheard / Are sweeter'?",
+      "options": [
+        "The urn is actually playing a hidden flute inside",
+        "Silent music imagined by the spirit is richer and more lasting than music heard by physical ears",
+        "Loud music is always better than quiet music",
+        "Poetry is inferior to bird-song"
+      ],
+      "answer": 1,
+      "explain": "Unheard melodies appeal 'to the spirit' rather than 'the sensual ear', so they never end or decay.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "easy"
+    },
+    {
+      "q": "Why does Keats tell the 'Bold Lover' on the urn 'do not grieve' even though he can never kiss his beloved?",
+      "options": [
+        "Because another lover will take his place",
+        "Because the priest is about to interrupt them",
+        "Because she will never grow old and his love will remain eternally fresh",
+        "Because he does not actually love her"
+      ],
+      "answer": 2,
+      "explain": "'She cannot fade, though thou hast not thy bliss, / For ever wilt thou love, and she be fair!'",
+      "topic": "Ode on a Grecian Urn",
+      "level": "easy"
+    },
+    {
+      "q": "How does Stanza 3 of 'Ode on a Grecian Urn' describe real 'breathing human passion'?",
+      "options": [
+        "As eternal and carefree",
+        "As peaceful as a gleaner crossing a brook",
+        "As sweeter than unheard melodies",
+        "As leaving 'a heart high-sorrowful and cloy'd, / A burning forehead, and a parching tongue'"
+      ],
+      "answer": 3,
+      "explain": "Unlike the urn's frozen love, human passion burns out and leaves exhaustion, fever, and sorrow.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "medium"
+    },
+    {
+      "q": "What scene is depicted in Stanza 4 of 'Ode on a Grecian Urn'?",
+      "options": [
+        "A mysterious priest leading a garlanded heifer to sacrifice, followed by townsfolk",
+        "A harvest festival with cider presses",
+        "A young man playing pipes to a fairy queen",
+        "Soldiers returning from Troy"
+      ],
+      "answer": 0,
+      "explain": "Stanza 4 shifts from the lovers to a communal religious procession: 'Who are these coming to the sacrifice?'",
+      "topic": "Ode on a Grecian Urn",
+      "level": "easy"
+    },
+    {
+      "q": "Why will the 'little town' in Stanza 4 remain 'desolate' forever?",
+      "options": [
+        "It is winter and everyone moved south",
+        "Its citizens are frozen on the urn on their way to the sacrifice and can never return",
+        "It was destroyed by an earthquake",
+        "The speaker forgot its name"
+      ],
+      "answer": 1,
+      "explain": "Because art freezes time, the townsfolk carved on the urn can never walk back to their town.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "medium"
+    },
+    {
+      "q": "What does 'Attic shape' mean in Stanza 5 of 'Ode on a Grecian Urn'?",
+      "options": [
+        "A dusty vase stored in the roof of a house",
+        "A shape made of wood and leaves",
+        "A classical form from Attica (the region of Athens, Greece)",
+        "A broken piece of a statue"
+      ],
+      "answer": 2,
+      "explain": "'Attic' refers to Attica/Athens—symbolizing pure classical Greek artistry.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "medium"
+    },
+    {
+      "q": "Why is 'Cold Pastoral!' an oxymoron?",
+      "options": [
+        "Because the urn is hot from the sun",
+        "Because Greek summers are never cold",
+        "Because pastures have no priests",
+        "Because 'Pastoral' evokes warm, living countryside life, while 'Cold' reminds us the urn is lifeless marble"
+      ],
+      "answer": 3,
+      "explain": "'Cold Pastoral' captures the central paradox of art: it depicts warm life yet is made of cold, unfeeling stone.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "medium"
+    },
+    {
+      "q": "How did New Critic Cleanth Brooks interpret 'Beauty is truth, truth beauty'?",
+      "options": [
+        "As a dramatic statement spoken 'in character' by the urn within the poem's context",
+        "As a scientific law of physics",
+        "As a direct attack on Shakespeare",
+        "As a printing error added by Keats's publisher"
+      ],
+      "answer": 0,
+      "explain": "Brooks argued we shouldn't isolate the slogan from the poem; it is the urn's own dramatic message as a work of art.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "hard"
+    },
+    {
+      "q": "What does 'dost tease us out of thought / As doth eternity' mean?",
+      "options": [
+        "The urn makes fun of poets",
+        "Like the idea of eternity, the silent urn pushes our minds beyond logical thinking",
+        "The urn is too small to see clearly",
+        "Thinking about the urn makes people angry"
+      ],
+      "answer": 1,
+      "explain": "Contemplating timeless art exhausts rational analysis ('thought'), echoing Keats's Negative Capability.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "medium"
+    },
+    {
+      "q": "Which museum visit inspired Keats's 'Ode on a Grecian Urn'?",
+      "options": [
+        "The Uffizi in Florence",
+        "The Louvre in Paris",
+        "The British Museum (Elgin Marbles and Greek vases)",
+        "The Ashmolean in Oxford"
+      ],
+      "answer": 2,
+      "explain": "Keats's visits to the British Museum (especially viewing the Elgin Marbles with Benjamin Haydon) deeply inspired the poem.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "easy"
+    },
+    {
+      "q": "In Stanza 1 of 'Ode on a Grecian Urn', what effect does the pun on 'still' ('still unravish'd bride') create?",
+      "options": [
+        "It means 'always weeping'",
+        "It refers to distilled wine",
+        "It means 'noisy' and 'broken'",
+        "It means both 'motionless' and 'not yet touched/ruined by time'"
+      ],
+      "answer": 3,
+      "explain": "'Still' carries a double sense: physically motionless as a statue, and 'even now' unspoiled by time.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "hard"
+    },
+    {
+      "q": "Which of the following is NOT on the Grecian Urn?",
+      "options": [
+        "A reaper asleep on a half-reaped furrow",
+        "A Bold Lover reaching for a kiss",
+        "A priest leading a garlanded heifer",
+        "A youth playing pipes beneath trees"
+      ],
+      "answer": 0,
+      "explain": "The reaper asleep on a half-reaped furrow is from 'To Autumn', not 'Ode on a Grecian Urn'.",
+      "topic": "Ode on a Grecian Urn",
+      "level": "easy"
+    },
+    {
+      "q": "How many times has the 'Heard melodies are sweet...' extract appeared in the 8 DU PYQs?",
+      "options": [
+        "Never",
+        "Twice",
+        "Four times",
+        "Once"
+      ],
+      "answer": 1,
+      "explain": "It appeared twice as a Part A Q2 RTC: in Paper 4 (2225) and Paper 1 (5038).",
+      "topic": "Ode on a Grecian Urn",
+      "level": "medium"
+    },
+    {
+      "q": "What is the exact, correct title of Keats's September 1819 poem?",
+      "options": [
+        "Ode to Autumn",
+        "Hymn to Autumn",
+        "To Autumn",
+        "Autumn: An Ode"
+      ],
+      "answer": 2,
+      "explain": "The poem's real title is 'To Autumn' (though one DU PYQ and the SOL notes mistakenly write 'Ode to Autumn').",
+      "topic": "To Autumn",
+      "level": "easy"
+    },
+    {
+      "q": "Who are the 'close bosom-friends' conspiring together in Stanza 1 of 'To Autumn'?",
+      "options": [
+        "The gleaner and the reaper",
+        "Spring and Winter",
+        "The poet and the nightingale",
+        "Autumn and the maturing sun"
+      ],
+      "answer": 3,
+      "explain": "Autumn is called 'Close bosom-friend of the maturing sun; / Conspiring with him how to load and bless / With fruit...'",
+      "topic": "To Autumn",
+      "level": "easy"
+    },
+    {
+      "q": "Why do the bees in Stanza 1 of 'To Autumn' think 'warm days will never cease'?",
+      "options": [
+        "Because late flowers keep blooming and summer has overflowed their sticky honeycombs",
+        "Because they cannot feel cold",
+        "Because winter does not exist in England",
+        "Because the sun stands still at noon"
+      ],
+      "answer": 0,
+      "explain": "Autumn keeps setting 'later flowers for the bees, / Until they think warm days will never cease, / For Summer has o'er-brimm'd their clammy cells.'",
+      "topic": "To Autumn",
+      "level": "easy"
+    },
+    {
+      "q": "Which four harvest figures does Autumn take in Stanza 2 of 'To Autumn'?",
+      "options": [
+        "Bold Lover, piper, maiden, and Dryad",
+        "Winnower on a granary floor, sleeping reaper, gleaner crossing a brook, and cider-press watcher",
+        "King, priest, soldier, and sailor",
+        "Shepherd, baker, blacksmith, and poet"
+      ],
+      "answer": 1,
+      "explain": "Stanza 2 personifies Autumn as four rural workers: winnower, poppy-drowsed reaper, gleaner, and cider-press watcher.",
+      "topic": "To Autumn",
+      "level": "medium"
+    },
+    {
+      "q": "Why is the reaper in Stanza 2 of 'To Autumn' fast asleep on a 'half-reap'd furrow'?",
+      "options": [
+        "Night has already fallen",
+        "He drank too much Provençal wine",
+        "He is 'drows'd with the fume of poppies' growing among the grain",
+        "He is lazy and refuses to work"
+      ],
+      "answer": 2,
+      "explain": "Opium comes from poppies; the scent of poppies growing in the wheat field drugs the reaper to sleep, sparing the next row of flowers.",
+      "topic": "To Autumn",
+      "level": "easy"
+    },
+    {
+      "q": "How does Keats physically enact the gleaner's careful balancing act in Stanza 2 of 'To Autumn'?",
+      "options": [
+        "By using a sudden rhyme change",
+        "By shortening line 8 to 6 syllables",
+        "By repeating the word 'steady' three times",
+        "By breaking the line between 'keep' and 'Steady' ('thou dost keep / Steady thy laden head')"
+      ],
+      "answer": 3,
+      "explain": "The enjambment pause after 'keep' before 'Steady' makes the reader feel the gleaner pausing to balance the heavy bundle over the stream.",
+      "topic": "To Autumn",
+      "level": "hard"
+    },
+    {
+      "q": "What sound device slows down the final line of Stanza 2 ('Thou watchest the last oozings hours by hours')?",
+      "options": [
+        "Long vowel sounds and the buzzing 'z' in 'oozings'",
+        "Rapid short syllables",
+        "Question marks",
+        "Explosive 'p' and 't' consonants"
+      ],
+      "answer": 0,
+      "explain": "The long vowels and 'z' sound mimic cider dripping slowly, drop by drop, from the press.",
+      "topic": "To Autumn",
+      "level": "medium"
+    },
+    {
+      "q": "How does Stanza 3 of 'To Autumn' answer the question 'Where are the songs of Spring?'",
+      "options": [
+        "By promising spring will return tomorrow",
+        "By reassuring Autumn: 'Think not of them, thou hast thy music too'",
+        "By asking the nightingale to sing again",
+        "By mourning that all music is dead"
+      ],
+      "answer": 1,
+      "explain": "Keats affirms that autumn has its own distinct evening music—gnats, lambs, crickets, robin, and swallows.",
+      "topic": "To Autumn",
+      "level": "easy"
+    },
+    {
+      "q": "In Stanza 3 of 'To Autumn', what are 'river sallows' (note: misprinted as 'river swallows' in SOL notes)?",
+      "options": [
+        "Muddy river stones",
+        "Small river fish",
+        "Willow trees growing along the riverbanks",
+        "Swallows drinking water"
+      ],
+      "answer": 2,
+      "explain": "'Sallows' are low-growing willow trees (traditional symbols of mourning), where the 'wailful choir' of gnats hums.",
+      "topic": "To Autumn",
+      "level": "medium"
+    },
+    {
+      "q": "What do the 'gathering swallows' in the final line of 'To Autumn' signify?",
+      "options": [
+        "A violent storm about to destroy the harvest",
+        "The sudden arrival of spring",
+        "The poet's anger at nature",
+        "The end of autumn and approaching winter migration, accepted peacefully"
+      ],
+      "answer": 3,
+      "explain": "Swallows gather to migrate south before winter—signaling departure and seasonal change without fear.",
+      "topic": "To Autumn",
+      "level": "easy"
+    },
+    {
+      "q": "What is unique about the speaker's pronoun 'I' in 'To Autumn' compared to 'Nightingale' and 'Grecian Urn'?",
+      "options": [
+        "There is no 'I' anywhere in 'To Autumn'—the poet's ego disappears completely",
+        "The poem is written in the third-person plural 'we'",
+        "The word 'I' appears 20 times",
+        "The speaker calls himself 'Endymion'"
+      ],
+      "answer": 0,
+      "explain": "The complete absence of 'I' makes 'To Autumn' Keats's purest achievement in Negative Capability and poetic objectivity.",
+      "topic": "To Autumn",
+      "level": "medium"
+    },
+    {
+      "q": "How many lines are in each stanza of 'To Autumn'?",
+      "options": [
+        "8 lines",
+        "11 lines",
+        "14 lines",
+        "10 lines"
+      ],
+      "answer": 1,
+      "explain": "Keats added one extra line to his usual 10-line ode stanza, giving 'To Autumn' three 11-line stanzas.",
+      "topic": "To Autumn",
+      "level": "medium"
+    },
+    {
+      "q": "Which critic wrote that 'To Autumn' shifts from swelling fruit (Stanza 1) to visual harvest (Stanza 2) to 'sound symphonies' (Stanza 3)?",
+      "options": [
+        "T.S. Eliot",
+        "Cleanth Brooks",
+        "Brian Stone",
+        "Samuel Taylor Coleridge"
+      ],
+      "answer": 2,
+      "explain": "Brian Stone (quoted in the DU SOL notes) highlighted this three-part movement culminating in Stanza 3's sound symphonies.",
+      "topic": "To Autumn",
+      "level": "hard"
+    },
+    {
+      "q": "In which 1817 letter did John Keats define 'Negative Capability'?",
+      "options": [
+        "The preface to 'Endymion'",
+        "A review in Blackwood's Magazine",
+        "A letter to Percy Bysshe Shelley",
+        "A letter to his brothers George and Thomas Keats (Dec 1817)"
+      ],
+      "answer": 3,
+      "explain": "Keats coined 'Negative Capability' in a December 1817 letter to his brothers George and Thomas, praising Shakespeare.",
+      "topic": "Negative Capability",
+      "level": "medium"
+    },
+    {
+      "q": "How did Keats define 'Negative Capability'?",
+      "options": [
+        "Being capable of 'uncertainties, mysteries, doubts, without any irritable reaching after fact and reason'",
+        "Writing only sad poems about death",
+        "Using scientific facts to explain nature",
+        "Rejecting all classical Greek mythology"
+      ],
+      "answer": 0,
+      "explain": "It is the artistic openness to live with ambiguity and mystery rather than forcing rigid philosophical answers.",
+      "topic": "Negative Capability",
+      "level": "easy"
+    },
+    {
+      "q": "Which earlier English writer did Keats say possessed Negative Capability 'so enormously'?",
+      "options": [
+        "Alexander Pope",
+        "William Shakespeare",
+        "Samuel Johnson",
+        "John Milton"
+      ],
+      "answer": 1,
+      "explain": "Keats admired how Shakespeare disappeared into all his characters (good and bad) without preaching.",
+      "topic": "Negative Capability",
+      "level": "easy"
+    },
+    {
+      "q": "Which fellow Romantic did Keats contrast with Negative Capability, feeling he reached too irritably after fact and reason?",
+      "options": [
+        "William Blake",
+        "Lord Byron",
+        "Samuel Taylor Coleridge",
+        "Robert Burns"
+      ],
+      "answer": 2,
+      "explain": "In his 1817 letter, Keats noted that Coleridge would let go of a fine half-caught insight because he could not stay content with mystery.",
+      "topic": "Negative Capability",
+      "level": "hard"
+    },
+    {
+      "q": "Which critic famously called Keats 'abundantly and enchantingly sensuous'?",
+      "options": [
+        "Helen Vendler",
+        "Cleanth Brooks",
+        "F.R. Leavis",
+        "Matthew Arnold"
+      ],
+      "answer": 3,
+      "explain": "Matthew Arnold's phrase is quoted directly in the DU SOL notes on 'Ode to a Nightingale'.",
+      "topic": "Critics & Style",
+      "level": "medium"
+    },
+    {
+      "q": "What did John Barnard say is Keats's 'essential experience' in the 1819 odes?",
+      "options": [
+        "The 'oxymoronic realization that pain is indivisible from joy'",
+        "That poetry should teach utilitarian morals",
+        "That nature is completely indifferent to beauty",
+        "That political revolution always succeeds"
+      ],
+      "answer": 0,
+      "explain": "Barnard (1987, cited in SOL) emphasizes how Keats's odes fuse ecstasy and pain ('My heart aches... too happy in thine happiness').",
+      "topic": "Critics & Style",
+      "level": "medium"
+    },
+    {
+      "q": "In what year were all three prescribed Keats odes written, and in what year were they collected in his final volume?",
+      "options": [
+        "Written in 1821; collected in 1824",
+        "Written in 1819; collected in 1820 ('Lamia, Isabella, The Eve of St. Agnes, and Other Poems')",
+        "Written in 1798; collected in 1800",
+        "Written in 1816; collected in 1817"
+      ],
+      "answer": 1,
+      "explain": "1819 was Keats's 'annus mirabilis' (May for Nightingale/Urn, Sept for To Autumn); the volume appeared in July 1820.",
+      "topic": "Biography & Context",
+      "level": "easy"
+    },
+    {
+      "q": "Why is the SOL notes' mention of 'the Victorian public' in relation to Keats's 1820 volume factually inaccurate?",
+      "options": [
+        "Queen Victoria was Keats's patron",
+        "Keats never published any poems in 1820",
+        "Keats published in 1820 during the Regency/Romantic era, 17 years before Queen Victoria's reign began in 1837",
+        "The Victorian era ended in 1815"
+      ],
+      "answer": 2,
+      "explain": "While Bentham's Utilitarianism was already influential in 1820, calling the 1820 public 'Victorian' is an anachronism.",
+      "topic": "Exam Traps",
+      "level": "hard"
+    },
+    {
+      "q": "What medical profession did John Keats train for before turning to poetry?",
+      "options": [
+        "Lawyer",
+        "Clergyman",
+        "Architect",
+        "Surgeon-apothecary (doctor/pharmacist) at Guy's Hospital"
+      ],
+      "answer": 3,
+      "explain": "Keats's medical training sharpened his vivid eye for fever, palsy, and physical decay.",
+      "topic": "Biography & Context",
+      "level": "easy"
+    },
+    {
+      "q": "Which poem by P.B. Shelley mourns the death of John Keats in 1821?",
+      "options": [
+        "Adonais",
+        "Ozymandias",
+        "Ode to the West Wind",
+        "Kubla Khan"
+      ],
+      "answer": 0,
+      "explain": "Shelley wrote the pastoral elegy 'Adonais' in 1821 after Keats died of tuberculosis in Rome at age 25.",
+      "topic": "Biography & Context",
+      "level": "easy"
+    },
+    {
+      "q": "How did Keats construct the 10-line stanza used in 'Ode to a Nightingale' and 'Ode on a Grecian Urn'?",
+      "options": [
+        "By copying Spenser's 9-line stanza and adding a couplet",
+        "By combining a Shakespearean quatrain (abab) with a Petrarchan sestet (cdecde / variants)",
+        "By writing blank verse with no rhyme",
+        "By using terza rima like Shelley's 'Ode to the West Wind'"
+      ],
+      "answer": 1,
+      "explain": "Keats blended the quatrain (which anchors the thought) and the sestet (which lets it expand), creating a flexible sonnet-derived ode stanza.",
+      "topic": "Critics & Style",
+      "level": "hard"
+    },
+    {
+      "q": "Which of Keats's three odes best contrasts with Shelley's 'Ode to the West Wind' in how it treats autumn?",
+      "options": [
+        "Lamia",
+        "Ode on a Grecian Urn",
+        "To Autumn — calm, ego-free acceptance vs. Shelley's violent revolutionary energy",
+        "Ode to a Nightingale"
+      ],
+      "answer": 2,
+      "explain": "Shelley's autumn wind is fierce and political ('Be thou me'); Keats's 'To Autumn' is serene, patient, and completely free of the poet's 'I'.",
+      "topic": "Cross-Course (Q7)",
+      "level": "medium"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Keats's birth & death dates",
+      "back": "1795–1821 (died in Rome of tuberculosis at age 25; mourned by Shelley in 'Adonais').",
+      "type": "basic"
+    },
+    {
+      "front": "Keats's 'Annus Mirabilis' (year of wonders)",
+      "back": "1819 — wrote 'Ode to a Nightingale' (May), 'Ode on a Grecian Urn' (May), and 'To Autumn' (Sept).",
+      "type": "basic"
+    },
+    {
+      "front": "Keats's 1820 volume title",
+      "back": "'Lamia, Isabella, The Eve of St. Agnes, and Other Poems' (July 1820).",
+      "type": "basic"
+    },
+    {
+      "front": "Keats's medical background",
+      "back": "Trained as a surgeon-apothecary at Guy's Hospital—explains sharp medical imagery ('palsy', 'spectre-thin', 'burning forehead').",
+      "type": "basic"
+    },
+    {
+      "front": "Who was Tom Keats?",
+      "back": "Keats's younger brother who died of tuberculosis in Dec 1818—echoed in 'Where youth grows pale, and spectre-thin, and dies.'",
+      "type": "basic"
+    },
+    {
+      "front": "Who was Fanny Brawne?",
+      "back": "Keats's neighbour and fiancée (1818–19); poverty and illness kept them apart, fueling his themes of unfulfilled love.",
+      "type": "basic"
+    },
+    {
+      "front": "Exact title of the third prescribed ode",
+      "back": "'To Autumn' (NOT 'Ode to Autumn'—watch out for that typo in one PYQ and SOL notes!).",
+      "type": "basic"
+    },
+    {
+      "front": "Stanza form of 'Nightingale' & 'Grecian Urn'",
+      "back": "10 lines: Shakespearean quatrain (abab) + Petrarchan sestet (cdecde / variants). 'Nightingale' shortens line 8 to trimeter.",
+      "type": "basic"
+    },
+    {
+      "front": "Stanza form of 'To Autumn'",
+      "back": "3 eleven-line stanzas (10 lines + 1 extra line creating a couplet before the final line).",
+      "type": "basic"
+    },
+    {
+      "front": "What is 'Lethe'?",
+      "back": "The river of forgetfulness in the Greek underworld (Hades); souls drank from it to forget earthly life.",
+      "type": "basic"
+    },
+    {
+      "front": "What is a 'Dryad'?",
+      "back": "A Greek wood-nymph; Keats calls the nightingale a 'light-winged Dryad of the trees.'",
+      "type": "basic"
+    },
+    {
+      "front": "What is 'Hippocrene'?",
+      "back": "The Muses' fountain on Mt. Helicon in Greece; Keats calls red wine 'blushful Hippocrene' (source of poetic inspiration).",
+      "type": "basic"
+    },
+    {
+      "front": "Who are 'Bacchus and his pards'?",
+      "back": "Bacchus is the Roman god of wine, often depicted in a chariot pulled by leopards ('pards').",
+      "type": "basic"
+    },
+    {
+      "front": "Who is 'Ruth' in 'Ode to a Nightingale'?",
+      "back": "Old Testament Moabite widow who gleaned barley in Bethlehem ('sick for home, / She stood in tears amid the alien corn').",
+      "type": "basic"
+    },
+    {
+      "front": "What does 'Sylvan historian' mean?",
+      "back": "A forest storyteller ('silva' = woods); the Grecian Urn tells woodland legends visually.",
+      "type": "basic"
+    },
+    {
+      "front": "What does 'Attic shape' mean?",
+      "back": "Classical Greek form from Attica (Athens).",
+      "type": "basic"
+    },
+    {
+      "front": "What are 'river sallows' in 'To Autumn'?",
+      "back": "Low-growing willow trees along riverbanks (note: SOL notes misprint this as 'river swallows').",
+      "type": "basic"
+    },
+    {
+      "front": "What is 'synaesthesia'?",
+      "back": "Blending two or more senses at once—e.g. 'soft incense' (touch + smell) or 'Tasting of Flora and the country green.'",
+      "type": "basic"
+    },
+    {
+      "front": "Memory hook: The 3-Ode Ladder",
+      "back": "Nightingale = escape fails ('Do I wake or sleep?'); Grecian Urn = art freezes life ('Cold Pastoral'); To Autumn = peace with change.",
+      "type": "basic"
+    },
+    {
+      "front": "SOL error to avoid in exams",
+      "back": "SOL notes call Keats's 1820 readers 'the Victorian public'—wrong! Victoria's reign began in 1837 (Keats published in 1820).",
+      "type": "basic"
+    },
+    {
+      "front": "\"My heart aches, and a drowsy numbness pains / My sense...\"",
+      "back": "'Nightingale', Stanza 1: Oxymoronic opening—extreme empathy with the bird's joy feels like drugged pain.",
+      "type": "line"
+    },
+    {
+      "front": "\"'Tis not through envy of thy happy lot, / But being too happy in thine happiness\"",
+      "back": "'Nightingale', Stanza 1: Shows Keats's sympathetic imagination (entering the bird's joy).",
+      "type": "line"
+    },
+    {
+      "front": "\"With beaded bubbles winking at the brim, / And purple-stained mouth\"",
+      "back": "'Nightingale', Stanza 2: Explosive 'b' alliteration and rich sensory detail for Provençal wine.",
+      "type": "line"
+    },
+    {
+      "front": "\"The weariness, the fever, and the fret / Here, where men sit and hear each other groan\"",
+      "back": "'Nightingale', Stanza 3: Stark realism of human suffering and sickness.",
+      "type": "line"
+    },
+    {
+      "front": "\"Where youth grows pale, and spectre-thin, and dies\"",
+      "back": "'Nightingale', Stanza 3 (PYQ 6470): Echoes brother Tom's death from tuberculosis.",
+      "type": "line"
+    },
+    {
+      "front": "\"Not charioted by Bacchus and his pards, / But on the viewless wings of Poesy\"",
+      "back": "'Nightingale', Stanza 4: Rejects wine for invisible poetic imagination.",
+      "type": "line"
+    },
+    {
+      "front": "\"I cannot see what flowers are at my feet... But, in embalmed darkness, guess each sweet\"",
+      "back": "'Nightingale', Stanza 5: Blindness in dark forest heightens smell; 'embalmed' hints at both perfume and death.",
+      "type": "line"
+    },
+    {
+      "front": "\"Now more than ever seems it rich to die... To thy high requiem become a sod\"",
+      "back": "'Nightingale', Stanza 6: Rejects death-wish because a deaf 'sod' cannot hear the bird's song.",
+      "type": "line"
+    },
+    {
+      "front": "\"Thou wast not born for death, immortal Bird! / No hungry generations tread thee down\"",
+      "back": "'Nightingale', Stanza 7: Bird's song is immortal as a symbol of nature's continuity across history.",
+      "type": "line"
+    },
+    {
+      "front": "\"Charm'd magic casements, opening on the foam / Of perilous seas, in faery lands forlorn\"",
+      "back": "'Nightingale', Stanza 7: Peak of medieval romance—and 'forlorn' triggers the return to reality.",
+      "type": "line"
+    },
+    {
+      "front": "\"Forlorn! the very word is like a bell / To toll me back from thee to my sole self!\"",
+      "back": "'Nightingale', Stanza 8: The trance breaks; fancy is called a 'deceiving elf.'",
+      "type": "line"
+    },
+    {
+      "front": "\"Was it a vision, or a waking dream? / Fled is that music:—Do I wake or sleep?\"",
+      "back": "'Nightingale', Stanza 8: Classic Negative Capability ending—suspends the reader in mystery.",
+      "type": "line"
+    },
+    {
+      "front": "\"Thou still unravish'd bride of quietness, / Thou foster-child of silence and slow time\"",
+      "back": "'Grecian Urn', Stanza 1: 'Still' = motionless AND untouched by time's decay.",
+      "type": "line"
+    },
+    {
+      "front": "\"Heard melodies are sweet, but those unheard / Are sweeter\"",
+      "back": "'Grecian Urn', Stanza 2 (asked TWICE in PYQs): Silent art imagined by the spirit outlasts physical sound.",
+      "type": "line"
+    },
+    {
+      "front": "\"Bold Lover, never, never canst thou kiss... She cannot fade... For ever wilt thou love, and she be fair!\"",
+      "back": "'Grecian Urn', Stanza 2: Art's trade-off—eternal youth and love in exchange for no physical fulfillment.",
+      "type": "line"
+    },
+    {
+      "front": "\"All breathing human passion far above, / That leaves a heart high-sorrowful and cloy'd\"",
+      "back": "'Grecian Urn', Stanza 3: Contrasts frozen artistic love with exhausting, feverish human desire.",
+      "type": "line"
+    },
+    {
+      "front": "\"Who are these coming to the sacrifice? / To what green altar, O mysterious priest...\"",
+      "back": "'Grecian Urn', Stanza 4 (PYQ 4733): Shifts to communal ritual; the emptied town stays 'desolate' forever.",
+      "type": "line"
+    },
+    {
+      "front": "\"Thou, silent form, dost tease us out of thought / As doth eternity: Cold Pastoral!\"",
+      "back": "'Grecian Urn', Stanza 5: Oxymoron 'Cold Pastoral' exposes art's icy detachment from warm life.",
+      "type": "line"
+    },
+    {
+      "front": "\"Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to know.\"",
+      "back": "'Grecian Urn', Stanza 5: The urn's enduring consolation as 'a friend to man.'",
+      "type": "line"
+    },
+    {
+      "front": "\"Season of mists and mellow fruitfulness, / Close bosom-friend of the maturing sun\"",
+      "back": "'To Autumn', Stanza 1 (PYQ 1658): Warm personification; 'mists' quietly hints at winter.",
+      "type": "line"
+    },
+    {
+      "front": "\"Who hath not seen thee oft amid thy store? ... Thee sitting careless on a granary floor\"",
+      "back": "'To Autumn', Stanza 2 (PYQ 6304): Personifies Autumn as a relaxed farm worker amid harvest plenty.",
+      "type": "line"
+    },
+    {
+      "front": "\"And sometimes like a gleaner thou dost keep / Steady thy laden head across a brook\"",
+      "back": "'To Autumn', Stanza 2: Line break between 'keep' and 'Steady' enacts balancing a heavy load.",
+      "type": "line"
+    },
+    {
+      "front": "\"Where are the songs of Spring? Ay, where are they? / Think not of them, thou hast thy music too\"",
+      "back": "'To Autumn', Stanza 3: Rejects nostalgia; affirms that maturity and fading have their own beauty.",
+      "type": "line"
+    },
+    {
+      "front": "\"Then in a wailful choir the small gnats mourn... And gathering swallows twitter in the skies\"",
+      "back": "'To Autumn', Stanza 3: Sound symphony accepting evening, departure, and coming winter.",
+      "type": "line"
+    },
+    {
+      "front": "Theme: Time, Transience & Mortality",
+      "back": "Nightingale flees decay; Grecian Urn freezes time in stone; To Autumn accepts change as natural music.",
+      "type": "theme"
+    },
+    {
+      "front": "Theme: Imagination vs. Reality",
+      "back": "Poetry flies on 'viewless wings', yet 'fancy cannot cheat so well'—Keats never lets illusion hide truth.",
+      "type": "theme"
+    },
+    {
+      "front": "Theme: Art vs. Life",
+      "back": "Art is eternal but cold ('Cold Pastoral'); life is warm and passionate but decays ('burning forehead').",
+      "type": "theme"
+    },
+    {
+      "front": "Theme: Pain & Joy Inseparable",
+      "back": "Happiness aches ('too happy in thine happiness'); autumn's ripeness sits beside 'soft-dying day.'",
+      "type": "theme"
+    },
+    {
+      "front": "Theme: Negative Capability",
+      "back": "Staying in doubts and mysteries without rushing for facts—seen in unanswered questions and no 'I' in 'To Autumn'.",
+      "type": "theme"
+    },
+    {
+      "front": "Theme: Q7 Cross-Poet Link (Keats vs. Shelley on Autumn)",
+      "back": "Shelley's West Wind is violent, political, and ego-driven ('Be thou me'); Keats's 'To Autumn' is calm, sensory, and ego-free.",
+      "type": "theme"
+    },
+    {
+      "front": "Critic: John Keats (Dec 1817 Letter)",
+      "back": "Coined 'Negative Capability' ('uncertainties, mysteries, doubts, without any irritable reaching after fact and reason').",
+      "type": "critic"
+    },
+    {
+      "front": "Critic: John Barnard (1987)",
+      "back": "Key insight: pain is indivisible from joy; 'To Autumn' answers winter's threat by linking death and renewal.",
+      "type": "critic"
+    },
+    {
+      "front": "Critic: Cleanth Brooks (New Criticism)",
+      "back": "'Beauty is truth, truth beauty' is spoken dramatically 'in character' by the urn, not as a flat scientific slogan.",
+      "type": "critic"
+    },
+    {
+      "front": "Critic: Helen Vendler (1983)",
+      "back": "Read the 1819 odes as an unfolding inner drama where each stanza marks a shifting phase of the mind.",
+      "type": "critic"
+    },
+    {
+      "front": "Critic: Matthew Arnold & Brian Stone",
+      "back": "Arnold: Keats is 'abundantly and enchantingly sensuous.' Stone: 'To Autumn' moves from fruit to harvest to 'sound symphonies.'",
+      "type": "critic"
+    }
+  ]
+}

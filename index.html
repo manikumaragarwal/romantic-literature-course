@@ -1,0 +1,2140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Romantic Literature (DSC-7) — Interactive Exam Course</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f2e9;
+      --bg-elevated: #fdfbf6;
+      --bg-subtle: #ebe4d5;
+      --forest: #1b3b2b;
+      --forest-mid: #27533d;
+      --forest-light: #356d50;
+      --accent: #d9531e;
+      --accent-hover: #b84214;
+      --accent-soft: rgba(217, 83, 30, 0.13);
+      --gold: #c98a12;
+      --gold-soft: rgba(201, 138, 18, 0.16);
+      --green: #2c7a4b;
+      --green-soft: rgba(44, 122, 75, 0.14);
+      --red: #b92b27;
+      --red-soft: rgba(185, 43, 39, 0.13);
+      --ink: #1a241e;
+      --ink-muted: #526158;
+      --border: #d5ccb9;
+      --shadow: 0 4px 18px rgba(27, 59, 43, 0.08);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0e1a14;
+      --bg-elevated: #15261d;
+      --bg-subtle: #1d3327;
+      --forest: #12291e;
+      --forest-mid: #224a36;
+      --forest-light: #3c825e;
+      --accent: #ef6c35;
+      --accent-hover: #ff824d;
+      --accent-soft: rgba(239, 108, 53, 0.18);
+      --gold: #e6ab32;
+      --gold-soft: rgba(230, 171, 50, 0.18);
+      --green: #4fb377;
+      --green-soft: rgba(79, 179, 119, 0.18);
+      --red: #e35d59;
+      --red-soft: rgba(227, 93, 89, 0.18);
+      --ink: #efeae0;
+      --ink-muted: #a7b8ae;
+      --border: #2a4536;
+      --shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.62;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .display-font {
+      font-family: var(--font-display);
+      line-height: 1.22;
+      margin-top: 0;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      min-height: 44px;
+      min-width: 44px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      padding: 0 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-weight: 700;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    button:hover {
+      border-color: var(--accent);
+    }
+
+    button:active {
+      transform: translateY(1px);
+    }
+
+    button.btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    button.btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    button.btn-forest {
+      background: var(--forest-mid);
+      color: #fff;
+      border-color: var(--forest-mid);
+    }
+
+    button.btn-ghost {
+      background: transparent;
+      border-color: transparent;
+    }
+
+    button.btn-ghost:hover {
+      background: var(--bg-subtle);
+    }
+
+    button.active {
+      background: var(--forest-mid);
+      color: #fff;
+      border-color: var(--forest-mid);
+    }
+
+    /* Top Header */
+    .topbar {
+      background: var(--forest);
+      color: #f6f2e9;
+      padding: 12px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+    }
+
+    .topbar-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      min-height: 44px;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      opacity: 0.82;
+    }
+
+    .topbar-stats {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.11);
+      font-size: 0.85rem;
+      font-weight: 700;
+      min-height: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #fdfbf6;
+    }
+
+    .pill-accent {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .xp-bar-mini {
+      width: 48px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      overflow: hidden;
+    }
+
+    .xp-bar-mini > span {
+      display: block;
+      height: 100%;
+      background: #ffd166;
+      transition: width 0.3s ease;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 18px 14px 64px;
+    }
+
+    /* Hero + Winding Path Map */
+    .hero-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .hero-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .hero-head h1 {
+      font-size: clamp(1.35rem, 3.5vw, 2rem);
+      margin-bottom: 4px;
+      color: var(--ink);
+    }
+
+    .hero-sub {
+      color: var(--ink-muted);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .map-wrap {
+      width: 100%;
+      background: linear-gradient(180deg, #1b3b2b 0%, #244b37 55%, #2f5e45 100%);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid var(--border);
+    }
+
+    .map-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      min-height: 170px;
+    }
+
+    .map-stop {
+      cursor: pointer;
+    }
+
+    .map-stop:hover .stop-core {
+      fill: var(--accent);
+    }
+
+    /* Mixed Practice Strip */
+    .mixed-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .mixed-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Module Cards Grid */
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    .mod-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .mod-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--bg-subtle);
+      color: var(--ink);
+    }
+
+    .badge-orange { background: var(--accent-soft); color: var(--accent); }
+    .badge-gold { background: var(--gold-soft); color: var(--gold); }
+    .badge-green { background: var(--green-soft); color: var(--green); }
+    .badge-red { background: var(--red-soft); color: var(--red); }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Module View & Tabs */
+    .mod-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .tab-bar {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 6px;
+      padding: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-btn {
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-size: 0.88rem;
+      padding: 0 13px;
+    }
+
+    .panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .card-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    /* Formatted Text */
+    .fmt-p { margin: 0 0 10px; }
+    .fmt-p:last-child { margin-bottom: 0; }
+    .fmt-label {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-right: 6px;
+      vertical-align: baseline;
+    }
+    .fmt-ol, .fmt-ul {
+      margin: 6px 0 10px;
+      padding-left: 22px;
+    }
+    .fmt-ol li, .fmt-ul li { margin-bottom: 5px; }
+
+    /* Poem & KeyLine Highlights */
+    .poem-box {
+      font-family: var(--font-display);
+      font-size: 1.04rem;
+      line-height: 1.85;
+      white-space: pre-wrap;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      overflow-wrap: break-word;
+    }
+
+    mark.kl-hl {
+      border-radius: 4px;
+      padding: 1px 3px;
+      cursor: pointer;
+      color: inherit;
+      transition: filter 0.15s ease;
+    }
+    mark.kl-hl:hover { filter: brightness(0.92); }
+    mark.prio-3 { background: var(--accent-soft); border-bottom: 2px solid var(--accent); }
+    mark.prio-2 { background: var(--gold-soft); border-bottom: 2px solid var(--gold); }
+    mark.prio-1 { background: var(--green-soft); border-bottom: 2px solid var(--green); }
+
+    /* Blur Self-Test */
+    .blurred-meaning {
+      filter: blur(6px);
+      user-select: none;
+      transition: filter 0.2s ease;
+      cursor: pointer;
+    }
+    .blurred-meaning.revealed, .blurred-meaning:hover {
+      filter: none;
+    }
+
+    /* Quiz */
+    .quiz-options {
+      display: grid;
+      gap: 9px;
+      margin: 14px 0;
+    }
+
+    .quiz-opt {
+      justify-content: flex-start;
+      text-align: left;
+      padding: 11px 14px;
+      height: auto;
+      line-height: 1.4;
+      font-weight: 400;
+    }
+
+    .quiz-opt.correct {
+      background: var(--green-soft);
+      border-color: var(--green);
+      font-weight: 700;
+    }
+
+    .quiz-opt.wrong {
+      background: var(--red-soft);
+      border-color: var(--red);
+    }
+
+    /* Flashcards */
+    .flashcard {
+      min-height: 220px;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      user-select: none;
+      margin: 14px 0;
+      transition: border-color 0.2s ease;
+    }
+
+    .flashcard:hover { border-color: var(--accent); }
+
+    .leitner-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    /* Textareas & Inputs */
+    textarea.practice-area {
+      width: 100%;
+      min-height: 180px;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      resize: vertical;
+      line-height: 1.55;
+    }
+
+    select.ctrl, input.ctrl {
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      max-width: 100%;
+    }
+
+    /* Modal / Popover */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 20, 15, 0.62);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 80;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      max-width: 680px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 18px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    /* Toasts */
+    .toast-stack {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 100;
+      pointer-events: none;
+      max-width: calc(100vw - 32px);
+    }
+
+    .toast {
+      background: var(--forest);
+      color: #fdfbf6;
+      border-left: 4px solid var(--accent);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      font-weight: 700;
+      font-size: 0.9rem;
+      animation: slideIn 0.2s ease;
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .row-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .muted { color: var(--ink-muted); font-size: 0.9rem; }
+
+    details summary {
+      cursor: pointer;
+      font-weight: 700;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 12px 10px 56px; }
+      .panel, .hero-card { padding: 13px; }
+      .topbar { padding: 10px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHome" role="button" tabindex="0" aria-label="Go to Home">
+        <div class="brand-mark">R</div>
+        <div>
+          <div class="brand-title">Romantic Literature (DSC-7)</div>
+          <div class="brand-sub">DU B.A. (Hons) English · Sem 3</div>
+        </div>
+      </div>
+      <div class="topbar-stats">
+        <div class="pill" id="countdownPill" title="Exam: 8 Dec 2026, 9:30 AM IST">⏳ --d --h</div>
+        <div class="pill" id="xpPill" title="Level = XP // 250">
+          <span id="xpText">Lv 0 · 0 XP</span>
+          <span class="xp-bar-mini"><span id="xpBarFill" style="width:0%"></span></span>
+        </div>
+        <button class="pill pill-accent" id="weakSpotsBtn" type="button">Weak spots (0)</button>
+        <button class="pill" id="aiSettingsBtn" type="button" aria-label="AI Settings">⚙️</button>
+        <button class="pill" id="themeToggleBtn" type="button" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="appMain"></main>
+
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle" style="margin:0;">Details</h3>
+        <button id="modalCloseBtn" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const EXAM_ISO = '2026-12-08T09:30:00+05:30';
+      const STORAGE_KEY = 'romantic_dsc7_state_v1';
+
+      const MODULES = [
+        { id: 'blake', stop: 1, unit: 'Unit I', shortTitle: 'Blake', title: 'William Blake: Songs of Innocence & Experience', subtitle: 'The Lamb · The Tyger · Chimney Sweeper (I & E)' },
+        { id: 'wordsworth', stop: 2, unit: 'Unit I', shortTitle: 'Wordsworth', title: 'William Wordsworth: Tintern Abbey & London, 1802', subtitle: 'Tintern Abbey · London, 1802 · Immortality Ode V' },
+        { id: 'coleridge', stop: 3, unit: 'Unit I', shortTitle: 'Coleridge', title: 'S. T. Coleridge: Kubla Khan & Dejection', subtitle: 'Kubla Khan (+ Preface) · Dejection: An Ode' },
+        { id: 'shelley', stop: 4, unit: 'Unit II', shortTitle: 'Shelley', title: 'P. B. Shelley: Ode to the West Wind & Ozymandias', subtitle: 'Ode to the West Wind · Ozymandias' },
+        { id: 'keats', stop: 5, unit: 'Unit II', shortTitle: 'Keats', title: 'John Keats: The Great Odes', subtitle: 'Nightingale · Grecian Urn · To Autumn' },
+        { id: 'frankenstein', stop: 6, unit: 'Unit III', shortTitle: 'Frankenstein', title: 'Mary Shelley: Frankenstein (1818)', subtitle: '1818 Text · 1831 Revisions · Gothic & Science' },
+        { id: 'romanticism', stop: 7, unit: 'Q7 Synthesis', shortTitle: 'Romanticism', title: 'Big Picture: Cross-Course Romanticism', subtitle: 'Nature · Imagination · Sublime · Revolution (Q7)' }
+      ];
+
+      const TABS = [
+        { id: 'warmup', label: 'Warm-up' },
+        { id: 'learn', label: 'Learn' },
+        { id: 'keylines', label: 'Key lines' },
+        { id: 'themes', label: 'Themes & critics' },
+        { id: 'pyqs', label: 'Past papers' },
+        { id: 'models', label: 'Model answers' },
+        { id: 'quiz', label: 'Quiz' },
+        { id: 'flashcards', label: 'Flashcards' },
+        { id: 'rtc', label: 'RTC drill' },
+        { id: 'essay', label: 'Essay practice' }
+      ];
+
+      const defaultState = () => ({
+        theme: 'light',
+        xp: 0,
+        quizStats: {},
+        flashcards: {},
+        rtcScores: {},
+        essayDrafts: {},
+        weakSpots: [],
+        aiConfig: { provider: 'gemini', apiKey: '', model: 'gemini-2.5-flash' }
+      });
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return defaultState();
+          const parsed = JSON.parse(raw);
+          return { ...defaultState(), ...parsed };
+        } catch {
+          return defaultState();
+        }
+      }
+
+      let state = loadState();
+      const cache = {}; // loaded module JSONs keyed by id
+      const view = {
+        page: 'home', // 'home' | 'module' | 'mixedQuiz' | 'mixedFlashcards' | 'weakQuiz'
+        modId: null,
+        tab: 'warmup',
+        klFilter: 'all',
+        coverMeanings: false,
+        quizLevel: 'all',
+        quizSession: null,
+        fcSession: null,
+        essayIdx: 0,
+        essayTimerSec: 35 * 60,
+        essayTimerRunning: false,
+        essayTimerHandle: null
+      };
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          console.warn('localStorage save failed', e);
+        }
+      }
+
+      /* ---------- Utilities ---------- */
+      function escHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // Text formatter:
+      // 1. Escape HTML first
+      // 2. \n\n -> paragraphs
+      // 3. UPPERCASE LABEL: -> small coloured heading
+      // 4. (1) (2) (3) -> numbered list
+      // 5. 3+ sentences > 220 chars -> bullet list
+      function formatText(raw) {
+        if (!raw) return '';
+        const escaped = escHtml(raw);
+        // Split RTC-style inline labels onto new blocks if multiple appear in one string
+        const normalized = escaped.replace(/\s+(?=(?:IDENTIFY|CONTEXT|MEANING|COMMENT|CONCLUSION|INTRO|BODY|NOTE|TIP|WARNING):)/g, '\n\n');
+        const blocks = normalized.split(/\n\n+/).map(b => b.trim()).filter(Boolean);
+
+        return blocks.map(block => {
+          let labelHtml = '';
+          let body = block;
+          const labelMatch = body.match(/^([A-Z][A-Z0-9 /_-]{1,24}:)\s*(.*)$/s);
+          if (labelMatch) {
+            labelHtml = `<span class="fmt-label">${labelMatch[1]}</span>`;
+            body = labelMatch[2].trim();
+          }
+
+          // Check for (1) ... (2) ... (3) ...
+          if (/\(1\)\s+/.test(body) && /\(2\)\s+/.test(body)) {
+            const parts = body.split(/\(\d+\)\s+/).map(s => s.trim()).filter(Boolean);
+            const items = parts.map(p => `<li>${p.replace(/\n/g, '<br>')}</li>`).join('');
+            return `<div class="fmt-p">${labelHtml}<ol class="fmt-ol">${items}</ol></div>`;
+          }
+
+          // Check for 3+ sentences and >220 chars
+          const sentences = body.split(/(?<=[.!?])\s+(?=[A-Z0-9(“"'])/).filter(Boolean);
+          if (body.length > 220 && sentences.length >= 3) {
+            const items = sentences.map(s => `<li>${s.replace(/\n/g, '<br>')}</li>`).join('');
+            return `<div class="fmt-p">${labelHtml}<ul class="fmt-ul">${items}</ul></div>`;
+          }
+
+          return `<p class="fmt-p">${labelHtml}${body.replace(/\n/g, '<br>')}</p>`;
+        }).join('');
+      }
+
+      function toast(msg) {
+        const stack = document.getElementById('toastStack');
+        const el = document.createElement('div');
+        el.className = 'toast';
+        el.textContent = msg;
+        stack.appendChild(el);
+        setTimeout(() => { el.remove(); }, 3200);
+      }
+
+      function awardXP(amount, reason) {
+        const prevLv = Math.floor(state.xp / 250);
+        state.xp += amount;
+        const newLv = Math.floor(state.xp / 250);
+        saveState();
+        updateTopbar();
+        toast(`+${amount} XP${reason ? ' · ' + reason : ''}`);
+        if (newLv > prevLv) {
+          toast(`🎉 Level Up! You reached Level ${newLv}`);
+        }
+      }
+
+      function applyTheme() {
+        document.documentElement.setAttribute('data-theme', state.theme);
+        const btn = document.getElementById('themeToggleBtn');
+        btn.textContent = state.theme === 'dark' ? '☀️' : '🌙';
+      }
+
+      function updateCountdown() {
+        const el = document.getElementById('countdownPill');
+        const target = new Date(EXAM_ISO).getTime();
+        const diff = target - Date.now();
+        if (diff <= 0) {
+          el.textContent = '📝 Exam Day!';
+          return;
+        }
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        el.textContent = `⏳ ${d}d ${h}h ${m}m`;
+      }
+
+      function activeWeakSpots() {
+        return (state.weakSpots || []).filter(w => !w.fixed);
+      }
+
+      function updateTopbar() {
+        const lv = Math.floor(state.xp / 250);
+        const rem = state.xp % 250;
+        document.getElementById('xpText').textContent = `Lv ${lv} · ${state.xp} XP`;
+        document.getElementById('xpBarFill').style.width = `${Math.round((rem / 250) * 100)}%`;
+        document.getElementById('weakSpotsBtn').textContent = `Weak spots (${activeWeakSpots().length})`;
+      }
+
+      /* ---------- Modal ---------- */
+      function openModal(title, html) {
+        document.getElementById('modalTitle').textContent = title;
+        document.getElementById('modalBody').innerHTML = html;
+        document.getElementById('modalBackdrop').classList.add('open');
+      }
+
+      function closeModal() {
+        document.getElementById('modalBackdrop').classList.remove('open');
+      }
+
+      /* ---------- Weak Spots Logic ---------- */
+      function logWeakSpot(item) {
+        const existing = state.weakSpots.find(w => w.id === item.id);
+        if (existing) {
+          existing.fixed = false;
+          existing.detail = item.detail;
+          existing.updatedAt = Date.now();
+        } else {
+          state.weakSpots.push({ ...item, fixed: false, createdAt: Date.now() });
+        }
+        saveState();
+        updateTopbar();
+      }
+
+      function markWeakSpotFixed(id) {
+        const found = state.weakSpots.find(w => w.id === id && !w.fixed);
+        if (found) {
+          found.fixed = true;
+          found.fixedAt = Date.now();
+          saveState();
+          updateTopbar();
+        }
+      }
+
+      function openWeakSpotsModal() {
+        const active = activeWeakSpots();
+        const fixedCount = state.weakSpots.filter(w => w.fixed).length;
+        const hasQuiz = active.some(w => w.type === 'quiz');
+
+        let html = `
+          <div class="row-flex" style="justify-content:space-between;margin-bottom:12px;">
+            <span class="badge badge-orange">${active.length} active</span>
+            <span class="badge badge-green">${fixedCount} fixed</span>
+          </div>
+          <div class="row-flex" style="margin-bottom:14px;">
+            <button class="btn-primary" id="wsRetestQuizBtn" ${hasQuiz ? '' : 'disabled'}>Re-test my wrong quiz questions</button>
+            <button id="wsCopyBtn" ${active.length ? '' : 'disabled'}>Copy my weak spots</button>
+            <button id="wsNoteBtn" ${active.length ? '' : 'disabled'}>Write me a re-study note</button>
+          </div>
+          <div id="wsAiOutput"></div>
+        `;
+
+        if (!active.length) {
+          html += `<div class="card-item">No active weak spots right now. Keep practising quizzes, flashcards, and RTCs!</div>`;
+        } else {
+          html += active.map(w => `
+            <div class="card-item">
+              <div class="row-flex" style="justify-content:space-between;">
+                <span class="badge badge-gold">${escHtml(w.modId)} · ${escHtml(w.type)}</span>
+                <button class="btn-ghost" data-fix-ws="${escHtml(w.id)}" style="min-height:36px;padding:0 10px;">Mark fixed</button>
+              </div>
+              <div style="font-weight:700;margin-top:6px;">${escHtml(w.label)}</div>
+              ${w.detail ? `<div class="muted" style="margin-top:4px;">${escHtml(w.detail)}</div>` : ''}
+            </div>
+          `).join('');
+        }
+
+        openModal('Weak Spots & Revision Loop', html);
+
+        document.querySelectorAll('[data-fix-ws]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            markWeakSpotFixed(btn.getAttribute('data-fix-ws'));
+            openWeakSpotsModal();
+          });
+        });
+
+        const copyBtn = document.getElementById('wsCopyBtn');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', () => {
+            const text = active.map((w, i) => `${i + 1}. [${w.modId} / ${w.type}] ${w.label}${w.detail ? ' — ' + w.detail : ''}`).join('\n');
+            navigator.clipboard?.writeText(text).then(() => toast('Weak spots copied!'));
+          });
+        }
+
+        const noteBtn = document.getElementById('wsNoteBtn');
+        if (noteBtn) {
+          noteBtn.addEventListener('click', async () => {
+            const list = active.map((w, i) => `${i + 1}. [${w.modId} / ${w.type}] ${w.label}${w.detail ? ' (' + w.detail + ')' : ''}`).join('\n');
+            const prompt = `I am a 2nd-year DU B.A. (Hons) English student preparing for Romantic Literature (DSC-7). Write a concise, easy-English 11pm re-study note with memory hooks fixing these weak spots:\n\n${list}`;
+            if (state.aiConfig?.apiKey) {
+              const out = document.getElementById('wsAiOutput');
+              out.innerHTML = `<div class="card-item">Generating re-study note...</div>`;
+              const reply = await callAiHelper(prompt);
+              out.innerHTML = `<div class="card-item">${formatText(reply)}</div>`;
+            } else {
+              navigator.clipboard?.writeText(prompt).then(() => toast('Re-study prompt copied! Paste into your AI chat (or add API key in ⚙️).'));
+            }
+          });
+        }
+
+        const retestBtn = document.getElementById('wsRetestQuizBtn');
+        if (retestBtn) {
+          retestBtn.addEventListener('click', async () => {
+            closeModal();
+            await startWeakQuiz();
+          });
+        }
+      }
+
+      /* ---------- Optional AI Helper ---------- */
+      async function callAiHelper(prompt) {
+        const cfg = state.aiConfig || {};
+        if (!cfg.apiKey) return 'No API key configured.';
+        try {
+          if (cfg.provider === 'openai') {
+            const res = await fetch('https://api.openai.com/v1/chat/completions', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${cfg.apiKey}` },
+              body: JSON.stringify({ model: cfg.model || 'gpt-4o-mini', messages: [{ role: 'user', content: prompt }] })
+            });
+            const data = await res.json();
+            return data.choices?.[0]?.message?.content || JSON.stringify(data);
+          } else {
+            const model = cfg.model || 'gemini-2.5-flash';
+            const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(cfg.apiKey)}`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+            });
+            const data = await res.json();
+            return data.candidates?.[0]?.content?.parts?.[0]?.text || JSON.stringify(data);
+          }
+        } catch (err) {
+          return `AI request failed: ${err.message}`;
+        }
+      }
+
+      function openAiSettingsModal() {
+        const cfg = state.aiConfig || {};
+        openModal('Optional AI Marking Settings', `
+          <p class="muted">Optional: add an API key (stored only in your browser's localStorage) to enable one-click AI marking on RTCs, Essays, and Weak Spot re-study notes. Without a key, you can always copy the ready-made prompt.</p>
+          <div style="display:grid;gap:10px;">
+            <label>Provider
+              <select id="aiProv" class="ctrl" style="width:100%;margin-top:4px;">
+                <option value="gemini" ${cfg.provider === 'gemini' ? 'selected' : ''}>Google Gemini</option>
+                <option value="openai" ${cfg.provider === 'openai' ? 'selected' : ''}>OpenAI</option>
+              </select>
+            </label>
+            <label>Model
+              <input id="aiModel" class="ctrl" style="width:100%;margin-top:4px;" value="${escHtml(cfg.model || 'gemini-2.5-flash')}" />
+            </label>
+            <label>API Key
+              <input id="aiKey" type="password" class="ctrl" style="width:100%;margin-top:4px;" value="${escHtml(cfg.apiKey || '')}" placeholder="Paste key or leave blank" />
+            </label>
+            <div class="row-flex">
+              <button class="btn-primary" id="saveAiBtn" type="button">Save Settings</button>
+              <button id="clearAiBtn" type="button">Clear Key</button>
+            </div>
+          </div>
+        `);
+        document.getElementById('saveAiBtn').addEventListener('click', () => {
+          state.aiConfig = {
+            provider: document.getElementById('aiProv').value,
+            model: document.getElementById('aiModel').value.trim(),
+            apiKey: document.getElementById('aiKey').value.trim()
+          };
+          saveState();
+          toast('AI settings saved');
+          closeModal();
+        });
+        document.getElementById('clearAiBtn').addEventListener('click', () => {
+          state.aiConfig.apiKey = '';
+          saveState();
+          toast('API key cleared');
+          closeModal();
+        });
+      }
+
+      /* ---------- Data Loading & Mastery ---------- */
+      async function loadModule(id) {
+        if (cache[id]) return cache[id];
+        const res = await fetch(`data/${id}.json`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const json = await res.json();
+        cache[id] = json;
+        return json;
+      }
+
+      async function preloadAllModules() {
+        await Promise.allSettled(MODULES.map(m => loadModule(m.id)));
+      }
+
+      function computeMastery(modId) {
+        const mod = cache[modId];
+        const qStats = state.quizStats[modId] || {};
+        const fcStats = state.flashcards[modId] || {};
+        const rtcStats = state.rtcScores[modId] || {};
+
+        const qTotal = mod?.quiz?.length || Object.keys(qStats).length || 0;
+        const fcTotal = mod?.flashcards?.length || Object.keys(fcStats).length || 0;
+        const rtcTotal = mod?.keyLines?.length || Object.keys(rtcStats).length || 0;
+
+        let score = 0;
+        let parts = 0;
+
+        if (qTotal > 0) {
+          const masteredQ = Object.values(qStats).filter(s => s.right > 0).length;
+          score += Math.min(1, masteredQ / qTotal);
+          parts++;
+        }
+        if (fcTotal > 0) {
+          const boxSum = Object.values(fcStats).reduce((a, s) => a + (s.box || 0), 0);
+          score += Math.min(1, boxSum / (fcTotal * 3));
+          parts++;
+        }
+        if (rtcTotal > 0) {
+          const goodRtc = Object.values(rtcStats).filter(s => s >= 7).length;
+          score += Math.min(1, goodRtc / Math.min(rtcTotal, 10));
+          parts++;
+        }
+
+        if (!parts) return 0;
+        return Math.round((score / parts) * 100);
+      }
+
+      /* ---------- Home Page ---------- */
+      function renderHome() {
+        const main = document.getElementById('appMain');
+
+        // SVG Winding Path coordinates for 7 stops
+        const stops = [
+          { x: 75, y: 145 },
+          { x: 195, y: 72 },
+          { x: 325, y: 150 },
+          { x: 465, y: 68 },
+          { x: 605, y: 148 },
+          { x: 740, y: 74 },
+          { x: 875, y: 125 }
+        ];
+        const pathD = `M ${stops[0].x} ${stops[0].y} C 130 145, 140 72, ${stops[1].x} ${stops[1].y} C 250 72, 270 150, ${stops[2].x} ${stops[2].y} C 390 150, 405 68, ${stops[3].x} ${stops[3].y} C 530 68, 545 148, ${stops[4].x} ${stops[4].y} C 670 148, 685 74, ${stops[5].x} ${stops[5].y} C 805 74, 825 125, ${stops[6].x} ${stops[6].y}`;
+
+        const r = 24;
+        const circ = 2 * Math.PI * r;
+
+        const stopNodes = MODULES.map((m, idx) => {
+          const pt = stops[idx];
+          const pct = computeMastery(m.id);
+          const dashOffset = circ * (1 - pct / 100);
+          return `
+            <g class="map-stop" data-open-mod="${m.id}" role="button" tabindex="0" aria-label="Open ${m.shortTitle}, ${pct}% mastery">
+              <circle cx="${pt.x}" cy="${pt.y}" r="${r}" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)" stroke-width="5" />
+              <circle cx="${pt.x}" cy="${pt.y}" r="${r}" fill="none" stroke="#ef6c35" stroke-width="5"
+                stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${dashOffset.toFixed(1)}"
+                stroke-linecap="round" transform="rotate(-90 ${pt.x} ${pt.y})" />
+              <circle class="stop-core" cx="${pt.x}" cy="${pt.y}" r="18" fill="#fdfbf6" />
+              <text x="${pt.x}" y="${pt.y + 5}" text-anchor="middle" fill="#1b3b2b" font-family="Fraunces, serif" font-weight="700" font-size="14">${m.stop}</text>
+              <text x="${pt.x}" y="${pt.y + 42}" text-anchor="middle" fill="#fdfbf6" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="12">${escHtml(m.shortTitle)}</text>
+              <text x="${pt.x}" y="${pt.y + 56}" text-anchor="middle" fill="#ffd166" font-family="Atkinson Hyperlegible, sans-serif" font-size="10">${pct}%</text>
+            </g>
+          `;
+        }).join('');
+
+        const cardsHtml = MODULES.map(m => {
+          const pct = computeMastery(m.id);
+          const data = cache[m.id];
+          const qCount = data ? (data.quiz?.length || 0) : '—';
+          const fcCount = data ? (data.flashcards?.length || 0) : '—';
+          const pyqCount = data ? (data.pyqs?.length || 0) : '—';
+          return `
+            <article class="mod-card">
+              <div>
+                <div class="row-flex" style="justify-content:space-between;margin-bottom:8px;">
+                  <span class="badge badge-orange">Stop ${m.stop} · ${escHtml(m.unit)}</span>
+                  <span class="badge">${pct}% mastery</span>
+                </div>
+                <h3 style="margin-bottom:6px;font-size:1.15rem;">${escHtml(m.title)}</h3>
+                <p class="muted" style="margin:0 0 10px;">${escHtml(m.subtitle)}</p>
+                <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+              </div>
+              <div>
+                <div class="row-flex muted" style="font-size:0.82rem;margin-bottom:10px;">
+                  <span>Quiz: ${qCount}</span> · <span>Cards: ${fcCount}</span> · <span>PYQs: ${pyqCount}</span>
+                </div>
+                <button class="btn-forest" data-open-mod="${m.id}" style="width:100%;">Open ${escHtml(m.shortTitle)} →</button>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        main.innerHTML = `
+          <section class="hero-card">
+            <div class="hero-head">
+              <div>
+                <h1>Your 7-Stop Romanticism Trail</h1>
+                <p class="hero-sub">Built from DU PYQs + SOL notes in plain English. Tap any stop to study, drill RTCs, and earn XP.</p>
+              </div>
+              <span class="badge badge-gold">Exam: 8 Dec 2026 · 9:30 AM IST</span>
+            </div>
+            <div class="map-wrap">
+              <svg class="map-svg" viewBox="0 0 950 220" aria-label="Course progress map">
+                <path d="M0 190 Q 220 120 460 175 T 950 155 L 950 220 L 0 220 Z" fill="rgba(0,0,0,0.16)" />
+                <circle cx="885" cy="42" r="18" fill="rgba(255, 224, 130, 0.25)" />
+                <path d="${pathD}" fill="none" stroke="rgba(253,251,246,0.38)" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round" />
+                ${stopNodes}
+              </svg>
+            </div>
+          </section>
+
+          <section class="mixed-strip">
+            <div>
+              <strong class="display-font" style="font-size:1.08rem;">Mixed Course Practice</strong>
+              <div class="muted">Test yourself across all 7 modules at once (great for Part B Q7 &amp; final revision).</div>
+            </div>
+            <div class="mixed-actions">
+              <button class="btn-primary" id="mixedQuizBtn" type="button">20-Q Mixed Quiz</button>
+              <button id="mixedFcBtn" type="button">Mixed Flashcards</button>
+            </div>
+          </section>
+
+          <section class="module-grid">${cardsHtml}</section>
+        `;
+
+        main.querySelectorAll('[data-open-mod]').forEach(el => {
+          el.addEventListener('click', () => openModule(el.getAttribute('data-open-mod')));
+        });
+        document.getElementById('mixedQuizBtn').addEventListener('click', startMixedQuiz);
+        document.getElementById('mixedFcBtn').addEventListener('click', startMixedFlashcards);
+      }
+
+      /* ---------- Module View ---------- */
+      async function openModule(modId, tab = 'warmup') {
+        view.page = 'module';
+        view.modId = modId;
+        view.tab = tab;
+        view.quizSession = null;
+        view.fcSession = null;
+        stopEssayTimer();
+
+        const main = document.getElementById('appMain');
+        main.innerHTML = `<div class="panel">Loading <strong>${escHtml(modId)}</strong>...</div>`;
+
+        try {
+          await loadModule(modId);
+          renderModule();
+        } catch (err) {
+          main.innerHTML = `
+            <div class="panel">
+              <h3>Could not load <code>data/${escHtml(modId)}.json</code></h3>
+              <p class="muted">Error: ${escHtml(err.message)}. Make sure the module JSON is in <code>site/data/${escHtml(modId)}.json</code> and you are serving over HTTP.</p>
+              <div class="row-flex">
+                <button class="btn-primary" id="retryModBtn">Retry</button>
+                <button id="backHomeBtn">← Back to Map</button>
+              </div>
+            </div>
+          `;
+          document.getElementById('retryModBtn').addEventListener('click', () => openModule(modId, tab));
+          document.getElementById('backHomeBtn').addEventListener('click', goHome);
+        }
+      }
+
+      function goHome() {
+        view.page = 'home';
+        view.modId = null;
+        stopEssayTimer();
+        renderHome();
+      }
+
+      function renderModule() {
+        const mod = cache[view.modId];
+        const meta = MODULES.find(m => m.id === view.modId);
+        const pct = computeMastery(view.modId);
+
+        const tabsHtml = TABS.map(t => `
+          <button class="tab-btn ${view.tab === t.id ? 'active' : ''}" data-tab="${t.id}" type="button">${t.label}</button>
+        `).join('');
+
+        const main = document.getElementById('appMain');
+        main.innerHTML = `
+          <div class="mod-header">
+            <div class="row-flex">
+              <button id="backHomeBtn" type="button">← Map</button>
+              <div>
+                <div class="badge badge-orange">Stop ${meta?.stop || ''} · ${escHtml(mod.unit || meta?.unit || '')}</div>
+                <h2 style="margin:4px 0 0;">${escHtml(mod.title || meta?.title)}</h2>
+              </div>
+            </div>
+            <div class="badge badge-green">${pct}% mastery</div>
+          </div>
+          <nav class="tab-bar" aria-label="Module sections">${tabsHtml}</nav>
+          <div id="tabContent"></div>
+        `;
+
+        document.getElementById('backHomeBtn').addEventListener('click', goHome);
+        main.querySelectorAll('[data-tab]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            view.tab = btn.getAttribute('data-tab');
+            stopEssayTimer();
+            renderModule();
+          });
+        });
+
+        renderTabContent(mod);
+      }
+
+      function renderTabContent(mod) {
+        const el = document.getElementById('tabContent');
+        switch (view.tab) {
+          case 'warmup': renderWarmup(el, mod); break;
+          case 'learn': renderLearn(el, mod); break;
+          case 'keylines': renderKeyLines(el, mod); break;
+          case 'themes': renderThemesCritics(el, mod); break;
+          case 'pyqs': renderPyqs(el, mod); break;
+          case 'models': renderModelAnswers(el, mod); break;
+          case 'quiz': renderQuizTab(el, mod); break;
+          case 'flashcards': renderFlashcardsTab(el, mod); break;
+          case 'rtc': renderRtcTab(el, mod); break;
+          case 'essay': renderEssayTab(el, mod); break;
+        }
+      }
+
+      /* ---------- Tab 1: Warm-up ---------- */
+      function renderWarmup(el, mod) {
+        const list = arr => (arr && arr.length) ? `<ul>${arr.map(x => `<li>${formatText(x)}</li>`).join('')}</ul>` : '<p class="muted">None listed.</p>';
+        el.innerHTML = `
+          <div class="panel" style="border-left:4px solid var(--accent);">
+            <h3>The Hook</h3>
+            ${formatText(mod.hook || '')}
+          </div>
+          ${mod.warmup?.watch ? `<div class="panel"><h3>Watch / Listen First</h3>${formatText(mod.warmup.watch)}</div>` : ''}
+          <div class="panel"><h3>In One Minute</h3>${list(mod.warmup?.inOneMinute)}</div>
+          <div class="panel"><h3>Author Life (Exam Facts)</h3>${list(mod.author?.life)}</div>
+          <div class="panel"><h3>Historical &amp; Literary Context</h3>${list(mod.author?.context)}</div>
+          <div class="panel"><h3>Big Ideas</h3>${list(mod.author?.bigIdeas)}</div>
+          <div class="panel"><h3>Exam Tips &amp; Traps</h3>${list(mod.examTips)}</div>
+        `;
+      }
+
+      /* ---------- Tab 2: Learn ---------- */
+      function highlightFullText(fullText, workName, keyLines) {
+        if (!fullText) return '';
+        const matches = [];
+        (keyLines || []).forEach((kl, idx) => {
+          if (kl.work !== workName || !kl.lines) return;
+          const pos = fullText.indexOf(kl.lines);
+          if (pos !== -1) {
+            matches.push({ start: pos, end: pos + kl.lines.length, idx, priority: kl.priority || 1 });
+          }
+        });
+        matches.sort((a, b) => a.start - b.start || b.priority - a.priority);
+
+        // Remove overlaps
+        const clean = [];
+        let cursor = 0;
+        for (const m of matches) {
+          if (m.start >= cursor) {
+            clean.push(m);
+            cursor = m.end;
+          }
+        }
+
+        let out = '';
+        let pos = 0;
+        for (const m of clean) {
+          out += escHtml(fullText.slice(pos, m.start));
+          out += `<mark class="kl-hl prio-${m.priority}" data-kl-idx="${m.idx}" tabindex="0" role="button">${escHtml(fullText.slice(m.start, m.end))}</mark>`;
+          pos = m.end;
+        }
+        out += escHtml(fullText.slice(pos));
+        return out;
+      }
+
+      function renderLearn(el, mod) {
+        const worksHtml = (mod.works || []).map(w => {
+          const basics = (w.basics || []).map(b => `<li>${formatText(b)}</li>`).join('');
+          const summary = (w.summary || []).map(s => formatText(s)).join('');
+          const parts = (w.partByPart || []).map(p => `
+            <div class="card-item">
+              <strong>${escHtml(p.part)}</strong>
+              <div style="margin-top:6px;">${formatText(p.explain)}</div>
+            </div>
+          `).join('');
+          const devices = (w.devices || []).map(d => `
+            <div class="card-item">
+              <strong>${escHtml(d.device)}</strong> ${d.example ? `— <em>“${escHtml(d.example)}”</em>` : ''}
+              <div style="margin-top:4px;">${formatText(d.effect)}</div>
+            </div>
+          `).join('');
+          const sol = (w.solSays || []).map(s => `<li>${formatText(s)}</li>`).join('');
+
+          return `
+            <div class="panel">
+              <h3>${escHtml(w.name)}</h3>
+              ${basics ? `<details open><summary>Basics &amp; Form</summary><ul>${basics}</ul></details>` : ''}
+              ${w.fullText ? `
+                <div style="margin:12px 0;">
+                  <div class="row-flex" style="margin-bottom:8px;">
+                    <span class="muted">Tap highlighted lines for meaning &amp; analysis:</span>
+                    <span class="badge badge-orange">Priority 3</span>
+                    <span class="badge badge-gold">Priority 2</span>
+                    <span class="badge badge-green">Priority 1</span>
+                  </div>
+                  <div class="poem-box">${highlightFullText(w.fullText, w.name, mod.keyLines)}</div>
+                </div>
+              ` : ''}
+              ${summary ? `<details open><summary>Plain-English Summary</summary>${summary}</details>` : ''}
+              ${parts ? `<details><summary>Part-by-Part Breakdown</summary>${parts}</details>` : ''}
+              ${devices ? `<details><summary>Poetic / Literary Devices</summary>${devices}</details>` : ''}
+              ${sol ? `<details><summary>What SOL Notes Say</summary><ul>${sol}</ul></details>` : ''}
+            </div>
+          `;
+        }).join('');
+
+        const charsHtml = (mod.characters && mod.characters.length) ? `
+          <div class="panel">
+            <h3>Characters</h3>
+            ${mod.characters.map(c => `
+              <div class="card-item">
+                <strong>${escHtml(c.name)}</strong> <span class="badge">${escHtml(c.role)}</span>
+                ${c.keyQuote ? `<div class="muted" style="margin:6px 0;"><em>“${escHtml(c.keyQuote)}”</em></div>` : ''}
+                <ul>${(c.details || []).map(d => `<li>${formatText(d)}</li>`).join('')}</ul>
+              </div>
+            `).join('')}
+          </div>
+        ` : '';
+
+        el.innerHTML = worksHtml + charsHtml;
+
+        el.querySelectorAll('.kl-hl').forEach(mark => {
+          mark.addEventListener('click', () => {
+            const idx = Number(mark.getAttribute('data-kl-idx'));
+            const kl = mod.keyLines[idx];
+            if (!kl) return;
+            openModal(`${kl.work} · ${kl.where || 'Key Line'}`, `
+              <div class="row-flex" style="margin-bottom:10px;">
+                <span class="badge badge-orange">Priority ${kl.priority}</span>
+                ${kl.askedInPYQ ? '<span class="badge badge-red">Asked in PYQ</span>' : ''}
+              </div>
+              <div class="poem-box" style="margin-bottom:12px;">${escHtml(kl.lines)}</div>
+              <h4>Plain Meaning</h4>
+              ${formatText(kl.meaning)}
+              <h4 style="margin-top:12px;">Critical Analysis</h4>
+              ${formatText(kl.analysis)}
+              ${kl.rtcTemplate ? `<details style="margin-top:12px;"><summary>Full RTC Guide</summary><div class="card-item">${formatText(kl.rtcTemplate)}</div></details>` : ''}
+            `);
+          });
+        });
+      }
+
+      /* ---------- Tab 3: Key Lines ---------- */
+      function renderKeyLines(el, mod) {
+        const all = mod.keyLines || [];
+        const filtered = all.filter(kl => {
+          if (view.klFilter === 'pyq') return !!kl.askedInPYQ;
+          if (view.klFilter === '3' || view.klFilter === '2' || view.klFilter === '1') return String(kl.priority) === view.klFilter;
+          return true;
+        });
+
+        el.innerHTML = `
+          <div class="panel">
+            <div class="row-flex" style="justify-content:space-between;">
+              <div class="row-flex">
+                <button class="${view.klFilter === 'all' ? 'active' : ''}" data-klf="all">All (${all.length})</button>
+                <button class="${view.klFilter === '3' ? 'active' : ''}" data-klf="3">P3 Must</button>
+                <button class="${view.klFilter === '2' ? 'active' : ''}" data-klf="2">P2 Should</button>
+                <button class="${view.klFilter === '1' ? 'active' : ''}" data-klf="1">P1 Good</button>
+                <button class="${view.klFilter === 'pyq' ? 'active' : ''}" data-klf="pyq">PYQ</button>
+              </div>
+              <button id="toggleCoverBtn" class="${view.coverMeanings ? 'active' : ''}">${view.coverMeanings ? '🙈 Meanings Covered' : '👁 Cover Meanings'}</button>
+            </div>
+          </div>
+          ${filtered.map(kl => `
+            <div class="panel">
+              <div class="row-flex" style="justify-content:space-between;margin-bottom:8px;">
+                <div class="row-flex">
+                  <span class="badge ${kl.priority === 3 ? 'badge-orange' : kl.priority === 2 ? 'badge-gold' : 'badge-green'}">Priority ${kl.priority}</span>
+                  <span class="badge">${escHtml(kl.work)} · ${escHtml(kl.where)}</span>
+                </div>
+                ${kl.askedInPYQ ? '<span class="badge badge-red">Asked in PYQ</span>' : ''}
+              </div>
+              <div class="poem-box" style="margin-bottom:10px;">${escHtml(kl.lines)}</div>
+              <div class="${view.coverMeanings ? 'blurred-meaning' : ''}" title="Tap to reveal">
+                <strong>Meaning:</strong> ${formatText(kl.meaning)}
+                <div style="margin-top:6px;"><strong>Analysis:</strong> ${formatText(kl.analysis)}</div>
+              </div>
+              ${kl.themes?.length ? `<div class="row-flex" style="margin-top:8px;">${kl.themes.map(t => `<span class="badge">${escHtml(t)}</span>`).join('')}</div>` : ''}
+              ${kl.rtcTemplate ? `<details style="margin-top:8px;"><summary>RTC Answer Guide</summary><div class="card-item">${formatText(kl.rtcTemplate)}</div></details>` : ''}
+            </div>
+          `).join('') || '<div class="panel">No key lines match this filter.</div>'}
+        `;
+
+        el.querySelectorAll('[data-klf]').forEach(b => {
+          b.addEventListener('click', () => { view.klFilter = b.getAttribute('data-klf'); renderKeyLines(el, mod); });
+        });
+        document.getElementById('toggleCoverBtn').addEventListener('click', () => {
+          view.coverMeanings = !view.coverMeanings;
+          renderKeyLines(el, mod);
+        });
+        el.querySelectorAll('.blurred-meaning').forEach(box => {
+          box.addEventListener('click', () => box.classList.toggle('revealed'));
+        });
+      }
+
+      /* ---------- Tab 4: Themes & Critics ---------- */
+      function renderThemesCritics(el, mod) {
+        const themes = (mod.themes || []).map(t => `
+          <div class="panel">
+            <h3>${escHtml(t.name)}</h3>
+            ${formatText(t.explain)}
+            ${t.evidence?.length ? `<h4>Evidence</h4><ul>${t.evidence.map(e => `<li>${formatText(e)}</li>`).join('')}</ul>` : ''}
+            ${t.connects ? `<div class="card-item"><strong>Cross-Course Link (Q7):</strong> ${formatText(t.connects)}</div>` : ''}
+          </div>
+        `).join('');
+
+        const critics = (mod.critics || []).length ? `
+          <div class="panel">
+            <h3>Critics &amp; Thinkers</h3>
+            ${mod.critics.map(c => `
+              <div class="card-item">
+                <strong>${escHtml(c.critic)}</strong>
+                <div style="margin-top:4px;">${formatText(c.idea)}</div>
+                ${c.useFor ? `<div class="muted" style="margin-top:4px;">Use for: ${escHtml(c.useFor)}</div>` : ''}
+              </div>
+            `).join('')}
+          </div>
+        ` : '';
+
+        el.innerHTML = themes + critics;
+      }
+
+      /* ---------- Tab 5: Past Papers ---------- */
+      function renderPyqs(el, mod) {
+        const pyqs = (mod.pyqs || []).map(p => `
+          <div class="panel">
+            <div class="row-flex" style="justify-content:space-between;margin-bottom:8px;">
+              <span class="badge badge-orange">${escHtml(p.type)}</span>
+              <span class="badge badge-red">Asked ${p.timesAsked || 1}×</span>
+            </div>
+            <h4 style="margin-bottom:8px;">${escHtml(p.question)}</h4>
+            ${p.openingLine ? `<div class="card-item"><strong>Opening Line:</strong> ${formatText(p.openingLine)}</div>` : ''}
+            ${p.plan?.length ? `<strong>Answer Plan:</strong><ol>${p.plan.map(step => `<li>${formatText(step)}</li>`).join('')}</ol>` : ''}
+            ${p.mustQuote?.length ? `<div class="row-flex"><strong>Must Quote:</strong> ${p.mustQuote.map(q => `<span class="badge">${escHtml(q)}</span>`).join('')}</div>` : ''}
+          </div>
+        `).join('');
+
+        const likely = (mod.likelyQuestions || []).length ? `
+          <div class="panel">
+            <h3>Likely New DU Questions</h3>
+            ${mod.likelyQuestions.map(l => `
+              <div class="card-item">
+                <strong>${escHtml(l.question)}</strong>
+                ${l.why ? `<div class="muted" style="margin:4px 0;">Why: ${escHtml(l.why)}</div>` : ''}
+                ${l.plan?.length ? `<ol>${l.plan.map(s => `<li>${formatText(s)}</li>`).join('')}</ol>` : ''}
+              </div>
+            `).join('')}
+          </div>
+        ` : '';
+
+        el.innerHTML = pyqs + likely;
+      }
+
+      /* ---------- Tab 6: Model Answers ---------- */
+      function renderModelAnswers(el, mod) {
+        el.innerHTML = (mod.modelAnswers || []).map((ma, i) => `
+          <div class="panel">
+            <div class="row-flex" style="justify-content:space-between;margin-bottom:8px;">
+              <span class="badge badge-orange">${escHtml(ma.type)}</span>
+              <span class="badge">~${ma.wordCount || '?'} words</span>
+            </div>
+            <h4>${escHtml(ma.question)}</h4>
+            <details ${i === 0 ? 'open' : ''}>
+              <summary>Read Full Model Answer</summary>
+              <div class="card-item">${formatText(ma.answer)}</div>
+              <button class="copy-ma-btn" data-ma-idx="${i}" type="button">Copy Model Answer</button>
+            </details>
+          </div>
+        `).join('') || '<div class="panel">No model answers in this module yet.</div>';
+
+        el.querySelectorAll('.copy-ma-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const ma = mod.modelAnswers[Number(btn.getAttribute('data-ma-idx'))];
+            navigator.clipboard?.writeText(`${ma.question}\n\n${ma.answer}`).then(() => toast('Model answer copied!'));
+          });
+        });
+      }
+
+      /* ---------- Tab 7: Quiz (Module, Mixed, & Weak-Spot Retest) ---------- */
+      function buildQuizPool(modId, level) {
+        const mod = cache[modId];
+        if (!mod?.quiz) return [];
+        const stats = state.quizStats[modId] || {};
+        return mod.quiz
+          .map((q, idx) => ({ ...q, modId, idx, wsId: `quiz:${modId}:${idx}` }))
+          .filter(q => level === 'all' || q.level === level)
+          .sort((a, b) => {
+            const sa = stats[a.idx] || { seen: 0, wrong: 0, right: 0 };
+            const sb = stats[b.idx] || { seen: 0, wrong: 0, right: 0 };
+            const scoreA = (sa.wrong - sa.right) * 10 + (sa.seen === 0 ? 5 : 0) + Math.random();
+            const scoreB = (sb.wrong - sb.right) * 10 + (sb.seen === 0 ? 5 : 0) + Math.random();
+            return scoreB - scoreA;
+          });
+      }
+
+      function initQuizSession(items, title) {
+        view.quizSession = {
+          title,
+          items,
+          pos: 0,
+          correct: 0,
+          missed: [],
+          answered: false,
+          selected: null
+        };
+      }
+
+      function renderQuizTab(el, mod) {
+        if (!view.quizSession) {
+          const pool = buildQuizPool(mod.id, view.quizLevel).slice(0, 15);
+          initQuizSession(pool, `${mod.shortTitle || mod.id} Smart Quiz`);
+        }
+        renderActiveQuiz(el, mod);
+      }
+
+      function renderActiveQuiz(el, mod = null) {
+        const sess = view.quizSession;
+        const levelBar = mod ? `
+          <div class="row-flex" style="margin-bottom:12px;">
+            <span class="muted">Difficulty:</span>
+            ${['all', 'easy', 'medium', 'hard'].map(lv => `
+              <button class="${view.quizLevel === lv ? 'active' : ''}" data-qlv="${lv}" type="button">${lv[0].toUpperCase() + lv.slice(1)}</button>
+            `).join('')}
+            <button id="newQuizRoundBtn" type="button">New 15-Q Round</button>
+          </div>
+        ` : '';
+
+        if (!sess.items.length) {
+          el.innerHTML = `${levelBar}<div class="panel">No questions available for this filter.</div>`;
+          bindQuizLevelButtons(el, mod);
+          return;
+        }
+
+        if (sess.pos >= sess.items.length) {
+          const pct = Math.round((sess.correct / sess.items.length) * 100);
+          el.innerHTML = `
+            ${levelBar}
+            <div class="panel">
+              <h3>Quiz Complete: ${escHtml(sess.title)}</h3>
+              <p>Score: <strong>${sess.correct} / ${sess.items.length}</strong> (${pct}%)</p>
+              <div class="row-flex">
+                ${sess.missed.length ? `<button class="btn-primary" id="retryMissedBtn" type="button">Retry the ones I missed (${sess.missed.length})</button>` : ''}
+                <button id="restartQuizBtn" type="button">Play Again</button>
+                ${!mod ? `<button id="quizBackHomeBtn" type="button">← Back to Map</button>` : ''}
+              </div>
+            </div>
+          `;
+          bindQuizLevelButtons(el, mod);
+          document.getElementById('retryMissedBtn')?.addEventListener('click', () => {
+            initQuizSession([...sess.missed], `${sess.title} (Missed Retry)`);
+            renderActiveQuiz(el, mod);
+          });
+          document.getElementById('restartQuizBtn')?.addEventListener('click', () => {
+            if (mod) {
+              initQuizSession(buildQuizPool(mod.id, view.quizLevel).slice(0, 15), `${mod.shortTitle || mod.id} Smart Quiz`);
+              renderActiveQuiz(el, mod);
+            } else {
+              startMixedQuiz();
+            }
+          });
+          document.getElementById('quizBackHomeBtn')?.addEventListener('click', goHome);
+          return;
+        }
+
+        const q = sess.items[sess.pos];
+        el.innerHTML = `
+          ${levelBar}
+          <div class="panel">
+            <div class="row-flex" style="justify-content:space-between;margin-bottom:8px;">
+              <span class="badge badge-orange">Q ${sess.pos + 1} / ${sess.items.length}</span>
+              <div class="row-flex">
+                <span class="badge">${escHtml(q.modId)}</span>
+                ${q.level ? `<span class="badge badge-gold">${escHtml(q.level)}</span>` : ''}
+                ${q.topic ? `<span class="badge">${escHtml(q.topic)}</span>` : ''}
+              </div>
+            </div>
+            <h3 style="margin-bottom:10px;">${escHtml(q.q)}</h3>
+            <div class="quiz-options">
+              ${q.options.map((opt, oi) => {
+                let cls = 'quiz-opt';
+                if (sess.answered) {
+                  if (oi === q.answer) cls += ' correct';
+                  else if (oi === sess.selected) cls += ' wrong';
+                }
+                return `<button class="${cls}" data-qopt="${oi}" ${sess.answered ? 'disabled' : ''} type="button"><strong>${String.fromCharCode(65 + oi)}.</strong>&nbsp; ${escHtml(opt)}</button>`;
+              }).join('')}
+            </div>
+            ${sess.answered ? `
+              <div class="card-item" style="border-left:4px solid ${sess.selected === q.answer ? 'var(--green)' : 'var(--red)'};">
+                <strong>${sess.selected === q.answer ? '✓ Correct!' : '✕ Not quite.'}</strong>
+                <div style="margin-top:6px;">${formatText(q.explain || '')}</div>
+              </div>
+              <button class="btn-primary" id="nextQBtn" type="button">${sess.pos + 1 < sess.items.length ? 'Next Question →' : 'See Results →'}</button>
+            ` : ''}
+          </div>
+        `;
+
+        bindQuizLevelButtons(el, mod);
+        el.querySelectorAll('[data-qopt]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (sess.answered) return;
+            const choice = Number(btn.getAttribute('data-qopt'));
+            sess.answered = true;
+            sess.selected = choice;
+
+            state.quizStats[q.modId] = state.quizStats[q.modId] || {};
+            const st = state.quizStats[q.modId][q.idx] || { seen: 0, right: 0, wrong: 0 };
+            st.seen++;
+            if (choice === q.answer) {
+              st.right++;
+              sess.correct++;
+              markWeakSpotFixed(q.wsId);
+              awardXP(10, 'Quiz');
+            } else {
+              st.wrong++;
+              sess.missed.push(q);
+              logWeakSpot({
+                id: q.wsId,
+                modId: q.modId,
+                type: 'quiz',
+                label: q.q,
+                detail: `Correct: ${q.options[q.answer]}`,
+                qIndex: q.idx
+              });
+            }
+            state.quizStats[q.modId][q.idx] = st;
+            saveState();
+            renderActiveQuiz(el, mod);
+          });
+        });
+
+        document.getElementById('nextQBtn')?.addEventListener('click', () => {
+          sess.pos++;
+          sess.answered = false;
+          sess.selected = null;
+          renderActiveQuiz(el, mod);
+        });
+      }
+
+      function bindQuizLevelButtons(el, mod) {
+        if (!mod) return;
+        el.querySelectorAll('[data-qlv]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            view.quizLevel = btn.getAttribute('data-qlv');
+            initQuizSession(buildQuizPool(mod.id, view.quizLevel).slice(0, 15), `${mod.shortTitle || mod.id} Smart Quiz`);
+            renderActiveQuiz(el, mod);
+          });
+        });
+        document.getElementById('newQuizRoundBtn')?.addEventListener('click', () => {
+          initQuizSession(buildQuizPool(mod.id, view.quizLevel).slice(0, 15), `${mod.shortTitle || mod.id} Smart Quiz`);
+          renderActiveQuiz(el, mod);
+        });
+      }
+
+      async function startMixedQuiz() {
+        view.page = 'mixedQuiz';
+        const main = document.getElementById('appMain');
+        main.innerHTML = `<div class="panel">Loading all modules for 20-question Mixed Quiz...</div>`;
+        await preloadAllModules();
+        let pool = [];
+        MODULES.forEach(m => { pool = pool.concat(buildQuizPool(m.id, 'all')); });
+        pool.sort(() => Math.random() - 0.5);
+        initQuizSession(pool.slice(0, 20), '20-Question Mixed Course Quiz');
+        main.innerHTML = `<div class="mod-header"><button id="mqHomeBtn" type="button">← Map</button><h2>20-Question Mixed Quiz</h2></div><div id="mqWrap"></div>`;
+        document.getElementById('mqHomeBtn').addEventListener('click', goHome);
+        renderActiveQuiz(document.getElementById('mqWrap'), null);
+      }
+
+      async function startWeakQuiz() {
+        const weakQs = activeWeakSpots().filter(w => w.type === 'quiz');
+        if (!weakQs.length) return;
+        view.page = 'weakQuiz';
+        const main = document.getElementById('appMain');
+        main.innerHTML = `<div class="panel">Loading your wrong quiz questions...</div>`;
+        await Promise.allSettled([...new Set(weakQs.map(w => w.modId))].map(id => loadModule(id)));
+        const items = [];
+        for (const w of weakQs) {
+          const mod = cache[w.modId];
+          const q = mod?.quiz?.[w.qIndex];
+          if (q) items.push({ ...q, modId: w.modId, idx: w.qIndex, wsId: w.id });
+        }
+        initQuizSession(items, 'Weak Spots Re-Test');
+        main.innerHTML = `<div class="mod-header"><button id="wqHomeBtn" type="button">← Map</button><h2>Re-test Wrong Quiz Questions</h2></div><div id="wqWrap"></div>`;
+        document.getElementById('wqHomeBtn').addEventListener('click', goHome);
+        renderActiveQuiz(document.getElementById('wqWrap'), null);
+      }
+
+      /* ---------- Tab 8: Flashcards (Leitner 0-5 + Spacebar) ---------- */
+      function buildFlashcardDeck(modIds) {
+        const cards = [];
+        modIds.forEach(modId => {
+          const mod = cache[modId];
+          if (!mod?.flashcards) return;
+          const fcState = state.flashcards[modId] || {};
+          mod.flashcards.forEach((c, idx) => {
+            const box = fcState[idx]?.box ?? 0;
+            cards.push({ ...c, modId, idx, box, wsId: `fc:${modId}:${idx}` });
+          });
+        });
+        cards.sort((a, b) => a.box - b.box || Math.random() - 0.5);
+        return cards;
+      }
+
+      function renderFlashcardsTab(el, mod) {
+        if (!view.fcSession) {
+          view.fcSession = { deck: buildFlashcardDeck([mod.id]), pos: 0, flipped: false };
+        }
+        renderActiveFlashcards(el, [mod.id]);
+      }
+
+      function renderActiveFlashcards(el, modIds) {
+        const sess = view.fcSession;
+        const counts = [0, 0, 0, 0, 0, 0];
+        modIds.forEach(id => {
+          const mod = cache[id];
+          const fcState = state.flashcards[id] || {};
+          (mod?.flashcards || []).forEach((_, idx) => {
+            const b = Math.min(5, Math.max(0, fcState[idx]?.box ?? 0));
+            counts[b]++;
+          });
+        });
+
+        const leitnerHtml = `<div class="leitner-bar">${counts.map((c, b) => `<span class="badge ${b >= 4 ? 'badge-green' : b === 0 ? 'badge-orange' : ''}">Box ${b}: ${c}</span>`).join('')}</div>`;
+
+        if (!sess.deck.length) {
+          el.innerHTML = `<div class="panel">${leitnerHtml}No flashcards available.</div>`;
+          return;
+        }
+        if (sess.pos >= sess.deck.length) {
+          el.innerHTML = `
+            <div class="panel">
+              ${leitnerHtml}
+              <h3>Deck Complete!</h3>
+              <button class="btn-primary" id="fcRestartBtn" type="button">Study Again</button>
+            </div>
+          `;
+          document.getElementById('fcRestartBtn').addEventListener('click', () => {
+            view.fcSession = { deck: buildFlashcardDeck(modIds), pos: 0, flipped: false };
+            renderActiveFlashcards(el, modIds);
+          });
+          return;
+        }
+
+        const card = sess.deck[sess.pos];
+        el.innerHTML = `
+          <div class="panel">
+            ${leitnerHtml}
+            <div class="row-flex" style="justify-content:space-between;">
+              <span class="badge badge-orange">Card ${sess.pos + 1} / ${sess.deck.length}</span>
+              <div class="row-flex">
+                <span class="badge">${escHtml(card.modId)}</span>
+                <span class="badge badge-gold">Box ${card.box}</span>
+                ${card.type ? `<span class="badge">${escHtml(card.type)}</span>` : ''}
+              </div>
+            </div>
+            <div class="flashcard" id="fcCard" tabindex="0" role="button" aria-label="Flip flashcard">
+              <div class="muted" style="font-size:0.8rem;margin-bottom:8px;">${sess.flipped ? 'BACK (Tap or Spacebar to flip)' : 'FRONT (Tap or Spacebar to flip)'}</div>
+              <div style="font-size:1.12rem;max-width:560px;">${sess.flipped ? formatText(card.back) : formatText(card.front)}</div>
+            </div>
+            <div class="row-flex" style="justify-content:center;">
+              <button id="fcDidntBtn" style="border-color:var(--red);color:var(--red);" type="button">✕ Didn't know (Box 0)</button>
+              <button id="fcFlipBtn" type="button">↻ Flip (Space)</button>
+              <button class="btn-primary" id="fcKnewBtn" type="button">✓ Knew it (Box ${Math.min(5, card.box + 1)})</button>
+            </div>
+          </div>
+        `;
+
+        const flip = () => { sess.flipped = !sess.flipped; renderActiveFlashcards(el, modIds); };
+        document.getElementById('fcCard').addEventListener('click', flip);
+        document.getElementById('fcFlipBtn').addEventListener('click', flip);
+
+        document.getElementById('fcKnewBtn').addEventListener('click', () => {
+          state.flashcards[card.modId] = state.flashcards[card.modId] || {};
+          state.flashcards[card.modId][card.idx] = { box: Math.min(5, card.box + 1), lastReviewed: Date.now() };
+          markWeakSpotFixed(card.wsId);
+          saveState();
+          awardXP(5, 'Flashcard');
+          sess.pos++;
+          sess.flipped = false;
+          renderActiveFlashcards(el, modIds);
+        });
+
+        document.getElementById('fcDidntBtn').addEventListener('click', () => {
+          state.flashcards[card.modId] = state.flashcards[card.modId] || {};
+          state.flashcards[card.modId][card.idx] = { box: 0, lastReviewed: Date.now() };
+          logWeakSpot({
+            id: card.wsId,
+            modId: card.modId,
+            type: 'flashcard',
+            label: card.front,
+            detail: card.back,
+            cardIndex: card.idx
+          });
+          saveState();
+          sess.pos++;
+          sess.flipped = false;
+          renderActiveFlashcards(el, modIds);
+        });
+      }
+
+      async function startMixedFlashcards() {
+        view.page = 'mixedFlashcards';
+        const main = document.getElementById('appMain');
+        main.innerHTML = `<div class="panel">Loading all modules for Mixed Flashcards...</div>`;
+        await preloadAllModules();
+        const ids = MODULES.map(m => m.id).filter(id => cache[id]?.flashcards?.length);
+        view.fcSession = { deck: buildFlashcardDeck(ids), pos: 0, flipped: false };
+        main.innerHTML = `<div class="mod-header"><button id="mfcHomeBtn" type="button">← Map</button><h2>Mixed Course Flashcards</h2></div><div id="mfcWrap"></div>`;
+        document.getElementById('mfcHomeBtn').addEventListener('click', goHome);
+        renderActiveFlashcards(document.getElementById('mfcWrap'), ids);
+      }
+
+      /* ---------- Tab 9: RTC Drill ---------- */
+      function renderRtcTab(el, mod) {
+        const ordered = [...(mod.keyLines || [])]
+          .map((kl, idx) => ({ ...kl, idx }))
+          .sort((a, b) => (b.askedInPYQ ? 1 : 0) - (a.askedInPYQ ? 1 : 0) || (b.priority || 0) - (a.priority || 0));
+
+        if (!ordered.length) {
+          el.innerHTML = `<div class="panel">No RTC extracts in this module.</div>`;
+          return;
+        }
+
+        const selIdx = view.rtcSelIdx ?? 0;
+        const item = ordered[Math.min(selIdx, ordered.length - 1)];
+        const prevScore = state.rtcScores[mod.id]?.[item.idx] ?? 7;
+
+        el.innerHTML = `
+          <div class="panel">
+            <div class="row-flex" style="justify-content:space-between;margin-bottom:10px;">
+              <select id="rtcSelect" class="ctrl" style="flex:1;">
+                ${ordered.map((k, i) => `<option value="${i}" ${i === selIdx ? 'selected' : ''}>${k.askedInPYQ ? '[PYQ] ' : ''}${escHtml(k.work)} · ${escHtml(k.where || '')}</option>`).join('')}
+              </select>
+            </div>
+            <div class="poem-box" style="margin-bottom:12px;">${escHtml(item.lines)}</div>
+            <textarea id="rtcInput" class="practice-area" placeholder="Write your RTC: IDENTIFY, CONTEXT, MEANING, COMMENT (1)-(4), CONCLUSION..."></textarea>
+            <div class="row-flex" style="margin-top:10px;">
+              <button class="btn-primary" id="rtcShowModelBtn" type="button">Show Model Points</button>
+              <button id="rtcCopyPromptBtn" type="button">Copy AI Mark Prompt</button>
+              ${state.aiConfig?.apiKey ? `<button class="btn-forest" id="rtcAiMarkBtn" type="button">AI Mark (10 marks)</button>` : ''}
+            </div>
+            <div class="row-flex" style="margin-top:12px;">
+              <label>Self-Score (out of 10): <strong id="rtcScoreVal">${prevScore}</strong>/10</label>
+              <input id="rtcScoreRange" type="range" min="1" max="10" value="${prevScore}" />
+              <button id="rtcSaveScoreBtn" type="button">Save Score</button>
+            </div>
+            <div id="rtcModelBox" style="display:none;margin-top:14px;">
+              <div class="card-item">
+                <strong>Meaning:</strong> ${formatText(item.meaning)}
+                <div style="margin-top:8px;"><strong>Analysis:</strong> ${formatText(item.analysis)}</div>
+                ${item.rtcTemplate ? `<div style="margin-top:8px;"><strong>Model RTC Guide:</strong>${formatText(item.rtcTemplate)}</div>` : ''}
+              </div>
+            </div>
+            <div id="rtcAiOut" style="margin-top:12px;"></div>
+          </div>
+        `;
+
+        document.getElementById('rtcSelect').addEventListener('change', e => {
+          view.rtcSelIdx = Number(e.target.value);
+          renderRtcTab(el, mod);
+        });
+        document.getElementById('rtcShowModelBtn').addEventListener('click', () => {
+          const box = document.getElementById('rtcModelBox');
+          box.style.display = box.style.display === 'none' ? 'block' : 'none';
+        });
+        document.getElementById('rtcScoreRange').addEventListener('input', e => {
+          document.getElementById('rtcScoreVal').textContent = e.target.value;
+        });
+        document.getElementById('rtcSaveScoreBtn').addEventListener('click', () => {
+          const sc = Number(document.getElementById('rtcScoreRange').value);
+          state.rtcScores[mod.id] = state.rtcScores[mod.id] || {};
+          state.rtcScores[mod.id][item.idx] = sc;
+          const wsId = `rtc:${mod.id}:${item.idx}`;
+          if (sc < 7) {
+            logWeakSpot({ id: wsId, modId: mod.id, type: 'rtc', label: `${item.work} (${item.where})`, detail: `Scored ${sc}/10`, klIndex: item.idx });
+            toast(`Saved ${sc}/10 — added to Weak Spots`);
+          } else {
+            markWeakSpotFixed(wsId);
+            awardXP(15, 'RTC Drill');
+          }
+          saveState();
+        });
+
+        const buildPrompt = () => {
+          const ans = document.getElementById('rtcInput').value.trim();
+          return `You are a Delhi University B.A. (Hons) English examiner marking a 10-mark Part A RTC for Romantic Literature (DSC-7).\n\nEXTRACT (${item.work}, ${item.where}):\n${item.lines}\n\nMODEL POINTS:\n${item.rtcTemplate || item.analysis}\n\nSTUDENT ANSWER:\n${ans || '(empty)'}\n\nGive a score out of 10, 2 strengths, and 2 specific missing points.`;
+        };
+
+        document.getElementById('rtcCopyPromptBtn').addEventListener('click', () => {
+          navigator.clipboard?.writeText(buildPrompt()).then(() => toast('AI marking prompt copied!'));
+        });
+        document.getElementById('rtcAiMarkBtn')?.addEventListener('click', async () => {
+          const out = document.getElementById('rtcAiOut');
+          out.innerHTML = `<div class="card-item">Marking your RTC...</div>`;
+          const res = await callAiHelper(buildPrompt());
+          out.innerHTML = `<div class="card-item">${formatText(res)}</div>`;
+        });
+      }
+
+      /* ---------- Tab 10: Essay Practice ---------- */
+      function stopEssayTimer() {
+        if (view.essayTimerHandle) {
+          clearInterval(view.essayTimerHandle);
+          view.essayTimerHandle = null;
+        }
+        view.essayTimerRunning = false;
+      }
+
+      function formatTimer(sec) {
+        const m = String(Math.floor(sec / 60)).padStart(2, '0');
+        const s = String(sec % 60).padStart(2, '0');
+        return `${m}:${s}`;
+      }
+
+      function renderEssayTab(el, mod) {
+        const prompts = [
+          ...(mod.pyqs || []).filter(p => p.type !== 'RTC').map(p => ({ ...p, tag: `PYQ (${p.timesAsked || 1}×)` })),
+          ...(mod.likelyQuestions || []).map(l => ({ ...l, tag: 'Likely Question' }))
+        ];
+        if (!prompts.length) {
+          el.innerHTML = `<div class="panel">No essay prompts in this module.</div>`;
+          return;
+        }
+        const idx = Math.min(view.essayIdx, prompts.length - 1);
+        const cur = prompts[idx];
+        const draftKey = `${mod.id}:${idx}`;
+        const savedDraft = state.essayDrafts[draftKey] || '';
+
+        el.innerHTML = `
+          <div class="panel">
+            <div class="row-flex" style="justify-content:space-between;margin-bottom:10px;">
+              <select id="essaySelect" class="ctrl" style="flex:1;">
+                ${prompts.map((p, i) => `<option value="${i}" ${i === idx ? 'selected' : ''}>[${escHtml(p.tag)}] ${escHtml(p.question.slice(0, 90))}</option>`).join('')}
+              </select>
+              <span class="badge badge-orange" id="essayTimerDisplay" style="font-size:1rem;">⏱ ${formatTimer(view.essayTimerSec)}</span>
+            </div>
+            <h4 style="margin-bottom:10px;">${escHtml(cur.question)}</h4>
+            <div class="row-flex" style="margin-bottom:10px;">
+              <button id="essayTimerBtn" class="btn-forest" type="button">${view.essayTimerRunning ? 'Pause Timer' : 'Start 35-min Timer'}</button>
+              <button id="essayResetTimerBtn" type="button">Reset</button>
+              <button id="essayPeekBtn" type="button">Peek at Plan</button>
+              <button id="essayWeakBtn" type="button">Flag as Weak Topic</button>
+            </div>
+            <div id="essayPlanBox" style="display:none;margin-bottom:12px;" class="card-item">
+              ${cur.openingLine ? `<p><strong>Opening Line:</strong> ${escHtml(cur.openingLine)}</p>` : ''}
+              ${cur.plan?.length ? `<strong>Plan:</strong><ol>${cur.plan.map(s => `<li>${formatText(s)}</li>`).join('')}</ol>` : ''}
+              ${cur.mustQuote?.length ? `<div class="row-flex"><strong>Must Quote:</strong> ${cur.mustQuote.map(q => `<span class="badge">${escHtml(q)}</span>`).join('')}</div>` : ''}
+            </div>
+            <textarea id="essayArea" class="practice-area" style="min-height:240px;" placeholder="Draft your 20-mark DU essay here (auto-saved)...">${escHtml(savedDraft)}</textarea>
+            <div class="row-flex" style="justify-content:space-between;margin-top:10px;">
+              <span class="muted" id="essayWordCount">0 words</span>
+              <div class="row-flex">
+                <button id="essayCopyPromptBtn" type="button">Copy AI Mark Prompt</button>
+                ${state.aiConfig?.apiKey ? `<button class="btn-primary" id="essayAiMarkBtn" type="button">AI Mark (20 marks)</button>` : ''}
+              </div>
+            </div>
+            <div id="essayAiOut" style="margin-top:12px;"></div>
+          </div>
+        `;
+
+        const area = document.getElementById('essayArea');
+        const updateWC = () => {
+          const words = area.value.trim() ? area.value.trim().split(/\s+/).length : 0;
+          document.getElementById('essayWordCount').textContent = `${words} words (auto-saved)`;
+        };
+        updateWC();
+
+        area.addEventListener('input', () => {
+          state.essayDrafts[draftKey] = area.value;
+          saveState();
+          updateWC();
+        });
+
+        document.getElementById('essaySelect').addEventListener('change', e => {
+          view.essayIdx = Number(e.target.value);
+          renderEssayTab(el, mod);
+        });
+
+        document.getElementById('essayPeekBtn').addEventListener('click', () => {
+          const box = document.getElementById('essayPlanBox');
+          box.style.display = box.style.display === 'none' ? 'block' : 'none';
+        });
+
+        document.getElementById('essayTimerBtn').addEventListener('click', () => {
+          if (view.essayTimerRunning) {
+            stopEssayTimer();
+          } else {
+            view.essayTimerRunning = true;
+            view.essayTimerHandle = setInterval(() => {
+              if (view.essayTimerSec > 0) {
+                view.essayTimerSec--;
+                const disp = document.getElementById('essayTimerDisplay');
+                if (disp) disp.textContent = `⏱ ${formatTimer(view.essayTimerSec)}`;
+              } else {
+                stopEssayTimer();
+                toast('⏰ 35 minutes up! Time to wrap up your essay.');
+              }
+            }, 1000);
+          }
+          document.getElementById('essayTimerBtn').textContent = view.essayTimerRunning ? 'Pause Timer' : 'Start 35-min Timer';
+        });
+
+        document.getElementById('essayResetTimerBtn').addEventListener('click', () => {
+          stopEssayTimer();
+          view.essayTimerSec = 35 * 60;
+          document.getElementById('essayTimerDisplay').textContent = `⏱ ${formatTimer(view.essayTimerSec)}`;
+          document.getElementById('essayTimerBtn').textContent = 'Start 35-min Timer';
+        });
+
+        document.getElementById('essayWeakBtn').addEventListener('click', () => {
+          logWeakSpot({
+            id: `essay:${mod.id}:${idx}`,
+            modId: mod.id,
+            type: 'essay',
+            label: cur.question,
+            detail: 'Flagged during essay practice'
+          });
+          toast('Essay topic added to Weak Spots');
+        });
+
+        const buildPrompt = () => `You are a Delhi University B.A. (Hons) English examiner marking a 20-mark Part B essay for Romantic Literature (DSC-7).\n\nQUESTION:\n${cur.question}\n\nEXPECTED PLAN:\n${(cur.plan || []).join('\n')}\n\nSTUDENT DRAFT:\n${area.value.trim() || '(empty)'}\n\nScore out of 20, list strengths, missing textual quotes/critics, and how to push this to 16+/20.`;
+
+        document.getElementById('essayCopyPromptBtn').addEventListener('click', () => {
+          navigator.clipboard?.writeText(buildPrompt()).then(() => toast('Essay AI marking prompt copied!'));
+        });
+        document.getElementById('essayAiMarkBtn')?.addEventListener('click', async () => {
+          const out = document.getElementById('essayAiOut');
+          out.innerHTML = `<div class="card-item">Marking your essay...</div>`;
+          const res = await callAiHelper(buildPrompt());
+          out.innerHTML = `<div class="card-item">${formatText(res)}</div>`;
+        });
+      }
+
+      /* ---------- Global Events & Boot ---------- */
+      document.getElementById('brandHome').addEventListener('click', goHome);
+      document.getElementById('weakSpotsBtn').addEventListener('click', openWeakSpotsModal);
+      document.getElementById('aiSettingsBtn').addEventListener('click', openAiSettingsModal);
+      document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
+      document.getElementById('modalBackdrop').addEventListener('click', e => {
+        if (e.target.id === 'modalBackdrop') closeModal();
+      });
+      document.getElementById('themeToggleBtn').addEventListener('click', () => {
+        state.theme = state.theme === 'dark' ? 'light' : 'dark';
+        saveState();
+        applyTheme();
+      });
+
+      document.addEventListener('keydown', e => {
+        if (e.code === 'Space' && (view.tab === 'flashcards' || view.page === 'mixedFlashcards')) {
+          const tag = document.activeElement?.tagName;
+          if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+          e.preventDefault();
+          document.getElementById('fcFlipBtn')?.click();
+        }
+        if (e.key === 'Escape') closeModal();
+      });
+
+      applyTheme();
+      updateCountdown();
+      setInterval(updateCountdown, 30000);
+      updateTopbar();
+      renderHome();
+      preloadAllModules().then(() => {
+        if (view.page === 'home') renderHome();
+      });
+    })();
+  </script>
+</body>
+</html>

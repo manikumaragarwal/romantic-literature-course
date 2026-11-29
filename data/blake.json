@@ -1,0 +1,2189 @@
+{
+  "id": "blake",
+  "unit": "Unit I",
+  "title": "William Blake: Songs of Innocence and of Experience",
+  "shortTitle": "Blake",
+  "texts": [
+    "The Lamb",
+    "The Tyger",
+    "The Chimney Sweeper (Innocence)",
+    "The Chimney Sweeper (Experience)"
+  ],
+  "hook": "Imagine a London engraver who claimed he saw angels in trees. Yet this same visionary wrote the sharpest political protest poems of the 1790s. Blake's poems look like simple nursery rhymes on the surface.\n\nUnderneath, they are a ticking bomb aimed at child labour, corrupt priests, and cold Enlightenment reason. Master these four short poems, and you unlock one-third of Unit I in a single evening.",
+  "warmup": {
+    "watch": "Search YouTube for a dramatic reading of 'The Tyger' (Ian McKellen or Tom O'Bedlam) and 'The Lamb'. Also watch a 5-minute video on 18th-century child chimney sweeps in London.\n\nWarning: many modern readings change Blake's 'Tyger' or 'sieze' to modern spellings. Pop-culture versions also turn 'The Tyger' into a simple 'good vs evil' poem. Avoid that trap in DU exams!",
+    "inOneMinute": [
+      "William Blake (1757-1827) was a London poet, painter, and engraver. He printed his own books by hand using 'Illuminated Printing' (hand-etched copper plates).",
+      "He published Songs of Innocence in 1789, the year of the French Revolution. In 1794, he added Songs of Experience with the subtitle 'Showing the Two Contrary States of the Human Soul.'",
+      "Innocence is not just childhood; it is a state of trust, joy, and unquestioning faith. Experience is a state of disillusionment (waking from a false dream), fear, and awareness of injustice.",
+      "Blake's golden rule comes from The Marriage of Heaven and Hell: 'Without contraries is no progression.' We need both the gentle Lamb and the fierce Tyger to grow.",
+      "'The Lamb' (Innocence) is a child's joyful dialogue with a lamb. It unites the child, the lamb, and Jesus Christ.",
+      "'The Tyger' (Experience) asks 14 unanswered questions about the tiger's terrifying, blacksmith-like creator. It celebrates fierce creative Energy.",
+      "'The Chimney Sweeper' (Innocence) shows a young sweep comforting Tom Dacre with an Angel dream. It ends in bitter dramatic irony ('if all do their duty').",
+      "'The Chimney Sweeper' (Experience) strips away the dream completely. A soot-blackened boy in the snow blames his parents, 'God & his Priest & King' for building heaven on children's pain."
+    ]
+  },
+  "author": {
+    "life": [
+      "Born in London on 28 November 1757 to a hosier (stocking-maker) on Broad Street. Except for three years in Sussex, he lived in London all his life.",
+      "Saw visions from age four—claimed he saw God at the window and angels in a tree on Peckham Rye.",
+      "Never went to regular school; trained from age 14 as an engraver under James Basire, sketching Gothic tombs in Westminster Abbey.",
+      "Invented 'Illuminated Printing' in 1788: etched poems and pictures together in reverse on copper plates, then hand-coloured every copy with his wife, Catherine Boucher.",
+      "Moved in radical 1790s London circles with Thomas Paine, William Godwin, and Mary Wollstonecraft; supported the American and French Revolutions.",
+      "Tried for sedition (treason against the King) in 1803 after arguing with a drunken soldier in Sussex, though he was acquitted (found not guilty).",
+      "Lived in poverty and obscurity. Robert Hunt called him a 'lunatic,' though young artists admired him, and Henry Crabb Robinson asked: 'Artist or Genius, or Mystic or Madman?'",
+      "Died on 12 August 1827 singing hymns of joy; his literary genius was fully recognized only decades later by W. B. Yeats and T. S. Eliot."
+    ],
+    "context": [
+      "Pre-Romantic / Early Romantic Bridge: Writing in the 1780s-90s, Blake broke away from Alexander Pope's polished heroic couplets. He moved poetry away from cold logic toward emotion, vision, and simple song.",
+      "Enlightenment & Scientific Rationalism: Thinkers like John Locke and Isaac Newton viewed the universe as a mechanical clockwork. Blake hated this cold view because it left no room for imagination or mystery.",
+      "Industrial Revolution: London was filling with coal smoke, factories, and slums. Five-year-old 'climbing boys' were sold to sweep narrow 14x9-inch chimneys.",
+      "Age of Revolutions: The American and French Revolutions inspired Blake's hatred of tyranny ('Priest & King'). However, the violent French Terror darkened his mood by 1794 (Songs of Experience).",
+      "Evangelical & Sunday School Hypocrisy: Reformers like Jonas Hanway (1785) suggested teaching chimney sweeps religion to keep them obedient. Blake mocks this exact trick in 'The Chimney Sweeper' (Innocence).",
+      "Rousseau & Reform: Jean-Jacques Rousseau wrote 'Man is born free and everywhere he is in chains,' blaming society for corrupting natural goodness. Rousseau trusted Reason for reform, but Blake insisted only Imagination redeems humanity."
+    ],
+    "bigIdeas": [
+      "Two Contrary States of the Human Soul: Innocence and Experience are not just ages (child vs adult). They are two lenses through which the soul sees the world.",
+      "Memory Hook — 'Traffic Light of the Soul': Green = Innocence (joyful, naive trust). Red = Experience (stopped by pain, anger, and corrupt laws). Gold = Higher Innocence (wisdom plus imagination).",
+      "'Without Contraries is no progression': From The Marriage of Heaven and Hell (1790). Like positive and negative electrical poles, the soul needs both Reason and Energy, Lamb and Tyger.",
+      "Blake's Myth of Man (Albion & the Four Zoas): Albion represents Universal Humanity. He falls from unity when cold Reason (Urizen, 'Nobodaddy') splits from Imagination (Los, linked to Christ), Passion (Luvah), and Instinct (Tharmas). Redemption happens when Imagination wakes Albion into Higher Innocence.",
+      "True vs Institutional Christianity: Blake hated priests and 'Thou shalt not' rules that block human energy. He loved Jesus Christ as the living symbol of Imagination and 'mutual forgiveness of sins.'",
+      "Double Vision: Seeing 'not with, but through the eye.' To the ordinary eye, a tree is just wood and leaves; to the imaginative eye, it is a paradise of angels.",
+      "Symbol First, Nature Second: Wordsworth starts with real landscapes, while Blake starts with a mental symbol and uses nature to express it. Examples: the Sunflower (longing for freedom), the Sick Rose (corrupted love), and the Poison Tree (suppressed anger)."
+    ]
+  },
+  "works": [
+    {
+      "name": "The Lamb",
+      "fullText": "Little Lamb who made thee\nDost thou know who made thee\nGave thee life & bid thee feed,\nBy the stream & o'er the mead;\nGave thee clothing of delight,\nSoftest clothing wooly bright;\nGave thee such a tender voice,\nMaking all the vales rejoice:\nLittle Lamb who made thee\nDost thou know who made thee\n\nLittle Lamb I'll tell thee,\nLittle Lamb I'll tell thee:\nHe is called by thy name,\nFor he calls himself a Lamb.\nHe is meek & he is mild,\nHe became a little child:\nI a child & thou a lamb,\nWe are called by his name.\nLittle Lamb God bless thee.\nLittle Lamb God bless thee.",
+      "basics": [
+        "Published in Songs of Innocence (1789), engraved and hand-coloured by Blake.",
+        "Form: 2 stanzas of 10 lines each (20 lines total). Shaped like a nursery rhyme or children's hymn (similar to Isaac Watts's Divine Songs, without preachy moralizing).",
+        "Metre & Rhyme: Mostly trochaic tetrameter/trimeter (stressed-unstressed beats like 'LIT-tle LAMB who MADE thee'), giving a gentle, musical, rocking-cradle rhythm. Rhyme scheme: AABBCCDDAA (framing couplets).",
+        "Speaker: An innocent child speaking directly to a real lamb in a meadow."
+      ],
+      "summary": [
+        "A young child speaks directly to a gentle lamb in a sunny meadow, asking who made it. The child praises God's soft gifts: life, food by the stream, bright wool ('clothing of delight'), and a tender voice.",
+        "In the second stanza, the child happily answers his own question. He tells the lamb that its creator is also called 'Lamb' (Jesus Christ), who is meek, mild, and became a little child himself.",
+        "The poem ends in a joyful circle of unity. The child, the lamb, and Christ share the same name and gentle nature, closing with a simple blessing."
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (lines 1-10)",
+          "explain": "The child opens with an affectionate question: 'Little Lamb who made thee?' He praises the Creator's gentle gifts: life, pasture ('stream' and 'mead'), and soft wool ('clothing of delight'). Even the lamb's tender voice makes all the valleys ('vales') rejoice. The refrain repeats the question, full of wonder rather than doubt."
+        },
+        {
+          "part": "Stanza 2 (lines 11-20)",
+          "explain": "The child answers joyfully: 'Little Lamb I'll tell thee.' The Creator is Jesus Christ, who calls himself a Lamb and is 'meek & mild.' Christ took human form as a little child (the Incarnation). Thus child, lamb, and God share one name and one gentle spirit, ending in a double blessing."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Anaphora & Refrain (Repetition)",
+          "example": "Little Lamb who made thee / Dost thou know who made thee",
+          "effect": "Mimics a child's sing-song speech and creates a safe, circular, lullaby-like rhythm."
+        },
+        {
+          "device": "Metaphor & Biblical Symbolism",
+          "example": "For he calls himself a Lamb",
+          "effect": "Links the physical animal to Jesus Christ (the Lamb of God in the Gospel of John and the Good Shepherd of Psalm 23)."
+        },
+        {
+          "device": "Transferred Epithet / Metaphor",
+          "example": "clothing of delight",
+          "effect": "Describes the lamb's soft wool through the joy it gives to whoever touches or sees it."
+        },
+        {
+          "device": "Personification",
+          "example": "Making all the vales rejoice",
+          "effect": "Shows nature itself responding happily to the lamb's innocent voice—a harmonious pastoral world."
+        }
+      ],
+      "solSays": [
+        "The SOL notes stress reading 'The Lamb' alongside 'The Tyger.' Innocence and Experience are 'two contrary states of the human soul' that always coexist.",
+        "The child's questions are rhetorical (asked not out of doubt, but to celebrate faith). They affirm a loving, immanent God (a God present inside the world, not a distant judge).",
+        "Blake focuses on Christ as an infant ('He became a little child') rather than the suffering adult. This creates a 'sacramental view of life' (treating everyday things as sacred).",
+        "The lamb is both a real pastoral animal and a symbol of Christ's gentle love. It represents the pure, uncorrupted Imagination of Innocence."
+      ]
+    },
+    {
+      "name": "The Tyger",
+      "fullText": "Tyger Tyger, burning bright,\nIn the forests of the night:\nWhat immortal hand or eye,\nCould frame thy fearful symmetry?\n\nIn what distant deeps or skies.\nBurnt the fire of thine eyes?\nOn what wings dare he aspire?\nWhat the hand dare sieze the fire?\n\nAnd what shoulder, & what art,\nCould twist the sinews of thy heart?\nAnd when thy heart began to beat,\nWhat dread hand? & what dread feet?\n\nWhat the hammer? what the chain,\nIn what furnace was thy brain?\nWhat the anvil? what dread grasp,\nDare its deadly terrors clasp?\n\nWhen the stars threw down their spears\nAnd water'd heaven with their tears:\nDid he smile his work to see?\nDid he who made the Lamb make thee?\n\nTyger, Tyger burning bright,\nIn the forests of the night:\nWhat immortal hand or eye,\nDare frame thy fearful symmetry?",
+      "basics": [
+        "Published in Songs of Experience (1794), acting as the direct counterpart ('companion poem') to 'The Lamb.'",
+        "Form: 6 quatrains (four-line stanzas), 24 lines total, framed by 14 unanswered questions.",
+        "Metre & Rhyme: Driving trochaic tetrameter (catalectic—dropping the last unstressed syllable, e.g., 'TY-ger TY-ger BUR-ning BRIGHT'), sounding like a blacksmith's hammer hitting an anvil. Rhyme scheme: AABB (note the eye-rhyme 'eye' / 'symmetry').",
+        "Speaker: An awestruck, troubled observer in the world of Experience, overwhelmed by the tiger's fierce beauty."
+      ],
+      "summary": [
+        "The speaker sees a glowing tiger burning like fire in the dark 'forests of the night.' He asks what immortal creator could design such terrifying balance ('fearful symmetry').",
+        "He imagines the creator as a daring cosmic blacksmith. This creator uses wings, fire, hammers, chains, furnaces, and anvils to forge the tiger's eyes, heart, and brain.",
+        "In stanza 5, even the stars weep and surrender their weapons ('threw down their spears'). This leads to the poem's central shock: did the same God who made the gentle Lamb also make this fierce Tyger?",
+        "In stanza 6, the opening lines return with one crucial word changed: 'Could frame' becomes 'Dare frame.' This shift turns the question from ability to divine courage, leaving all 14 questions unanswered."
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (lines 1-4)",
+          "explain": "The speaker addresses the 'Tyger' (archaic spelling for poetic weight) glowing like fire in the 'forests of the night' (symbolizing ignorance, superstition, and oppressive Church/State). He asks what immortal 'hand or eye' could shape ('frame') such 'fearful symmetry'—a beauty that is simultaneously terrifying and balanced."
+        },
+        {
+          "part": "Stanza 2 (lines 5-8)",
+          "explain": "The speaker wonders where the fire of the tiger's eyes came from—deep underground ('distant deeps', hell/volcanoes) or high 'skies'. He echoes two Greek myths of daring: Icarus ('On what wings dare he aspire?') and Prometheus ('dare sieze the fire?')."
+        },
+        {
+          "part": "Stanza 3 (lines 9-12)",
+          "explain": "The focus shifts to physical labour and strength: what 'shoulder' and 'art' (craftsmanship) could twist the tiger's heartstrings ('sinews')? Once the heart started beating, what terrifying ('dread') hand and feet could stand near it? The broken syntax ('What dread hand? & what dread feet?') shows the speaker's breathless terror."
+        },
+        {
+          "part": "Stanza 4 (lines 13-16)",
+          "explain": "The creator becomes a cosmic blacksmith in an industrial-style forge: 'hammer', 'chain', 'furnace', 'anvil', 'dread grasp'. The tiger's brain is forged in fire, and its 'deadly terrors' are clasped by bare, fearless hands."
+        },
+        {
+          "part": "Stanza 5 (lines 17-20)",
+          "explain": "Even the 'stars threw down their spears / And water'd heaven with their tears.' Critics read this as rebel angels falling, or cold Urizenic forces (Reason) surrendering to fierce Energy. Did the Creator smile at his finished work? Finally comes the shocking question linking the two books: 'Did he who made the Lamb make thee?'"
+        },
+        {
+          "part": "Stanza 6 (lines 21-24)",
+          "explain": "An exact repeat of Stanza 1, except 'Could frame' becomes 'Dare frame'. The shift from ability ('Could') to courage ('Dare') leaves the poem suspended in awe, with zero easy answers."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Rhetorical / Unanswered Questions",
+          "example": "Did he who made the Lamb make thee?",
+          "effect": "Unlike 'The Lamb', none of the 14 questions are answered, showing that Experience brings doubt, awe, and mystery."
+        },
+        {
+          "device": "Oxymoron / Paradox",
+          "example": "fearful symmetry",
+          "effect": "Captures the central tension of the sublime: the tiger is both horrifying ('fearful') and exquisitely balanced/beautiful ('symmetry')."
+        },
+        {
+          "device": "Extended Metaphor (Blacksmith's Forge)",
+          "example": "What the hammer? what the chain, / In what furnace was thy brain?",
+          "effect": "Turns creation into violent industrial metalwork, evoking both divine power and the fiery furnaces of the Industrial Revolution."
+        },
+        {
+          "device": "Allusion (Mythological & Biblical)",
+          "example": "dare sieze the fire? / When the stars threw down their spears",
+          "effect": "Blends Greek myth (Prometheus stealing fire, Icarus flying) with Christian myth (Milton's fallen angels / Book of Job)."
+        },
+        {
+          "device": "Alliteration & Plosive Rhythm",
+          "example": "burning bright / Dare its deadly terrors clasp",
+          "effect": "Hard 'b', 'd', 't', and 'k' sounds mimic the pounding of a hammer on an anvil."
+        }
+      ],
+      "solSays": [
+        "The SOL notes emphasize D. W. Harding's reading: 'The Tyger' is NOT a simple battle between good and evil. It captures 'awe, terror, admiration, near bafflement and attempted acceptance' at creation's full range.",
+        "In Blake's symbolism, the Tyger represents creative Energy and revolutionary wrath ('The tigers of wrath are wiser than the horses of instruction'). This Energy is needed to burn down the 'forests of the night' (oppressive laws, Church, and State).",
+        "The hammer, furnace, and anvil symbolize the forge of Los (Imagination), and also echo the smoky furnaces of the Industrial Revolution.",
+        "The child in 'The Lamb' answers easily, but the speaker in 'The Tyger' can only imagine God through human limbs ('hand', 'eye', 'shoulder', 'feet'). His baffled silence shows the limits of Experience."
+      ]
+    },
+    {
+      "name": "The Chimney Sweeper (Innocence)",
+      "fullText": "When my mother died I was very young,\nAnd my father sold me while yet my tongue\nCould scarcely cry \"'weep! 'weep! 'weep! 'weep!\"\nSo your chimneys I sweep & in soot I sleep.\n\nThere's little Tom Dacre, who cried when his head,\nThat curled like a lamb's back, was shaved, so I said,\n\"Hush, Tom! never mind it, for when your head's bare,\nYou know that the soot cannot spoil your white hair.\"\n\nAnd so he was quiet, & that very night,\nAs Tom was a-sleeping he had such a sight!\nThat thousands of sweepers, Dick, Joe, Ned, & Jack,\nWere all of them locked up in coffins of black;\n\nAnd by came an Angel who had a bright key,\nAnd he opened the coffins & set them all free;\nThen down a green plain, leaping, laughing they run,\nAnd wash in a river and shine in the Sun.\n\nThen naked & white, all their bags left behind,\nThey rise upon clouds, and sport in the wind.\nAnd the Angel told Tom, if he'd be a good boy,\nHe'd have God for his father & never want joy.\n\nAnd so Tom awoke; and we rose in the dark\nAnd got with our bags & our brushes to work.\nThough the morning was cold, Tom was happy & warm;\nSo if all do their duty, they need not fear harm.",
+      "basics": [
+        "Published in Songs of Innocence (1789).",
+        "Form: 6 quatrains (24 lines), rhyming AABB (couplets), using simple, childlike anapaestic/iambic rhythms.",
+        "Speaker: A young orphan-like chimney sweeper who was sold by his father after his mother died.",
+        "Historical Context: In 18th-century London, boys aged 5 to 8 were sold to master sweeps. They climbed narrow 14x9-inch chimneys, slept on soot bags, and worked from 3 a.m."
+      ],
+      "summary": [
+        "The young speaker calmly explains that his mother died when he was tiny. His father sold him as a chimney sweep before he could even pronounce 'sweep'—so he cries ''weep! 'weep!'",
+        "He comforts a new boy named Tom Dacre. Tom cries when his curly white hair (like a lamb's back) is shaved off so soot will not ruin it.",
+        "That night, Tom dreams that thousands of sweeps (Dick, Joe, Ned, Jack) are locked in 'coffins of black.' An Angel with a bright key frees them. They run on green grass, wash in a river, and rise on clouds.",
+        "Tom wakes up in the cold dark morning feeling happy and warm. The poem ends with an ironic moral: 'So if all do their duty, they need not fear harm.'"
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (lines 1-4)",
+          "explain": "Matter-of-fact tragedy: the boy's mother died, his father sold him, and he couldn't even say 'sweep'—only ''weep!' (a pun on weeping/crying). 'Your chimneys I sweep' directly accuses the reader ('your') of using child labour."
+        },
+        {
+          "part": "Stanza 2 (lines 5-8)",
+          "explain": "Tom Dacre weeps when his curly hair ('like a lamb's back', linking him to Christ the sacrificial lamb) is shaved. The speaker gently comforts him: now soot cannot spoil his white hair (white = purity/innocence)."
+        },
+        {
+          "part": "Stanza 3 (lines 9-12)",
+          "explain": "Tom dreams of thousands of sweeps with real boys' names—Dick, Joe, Ned, Jack—showing how common this tragedy was. They are locked inside 'coffins of black.' This double metaphor stands for both narrow, suffocating chimneys and early death."
+        },
+        {
+          "part": "Stanza 4 (lines 13-16)",
+          "explain": "An Angel arrives with a bright key and sets all the boys free. They run down a green plain, laugh, wash off the soot in a river, and shine in the sun. This turns the sweeps' rare weekly bath into a joyful vision of heaven."
+        },
+        {
+          "part": "Stanza 5 (lines 17-20)",
+          "explain": "Then comes the religious catch. The Angel tells Tom that 'if he'd be a good boy,' God will become his father and he will never lack joy. Notice how religion is used to reward obedience."
+        },
+        {
+          "part": "Stanza 6 (lines 21-24)",
+          "explain": "They wake up in the freezing dark and go back to brutal work, yet Tom feels 'happy & warm.' The final line—'So if all do their duty, they need not fear harm'—is dripping with dramatic irony. The children believe it innocently, while Blake exposes how the Church uses heaven as a bribe to keep poor children obedient."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Pun / Wordplay",
+          "example": "Could scarcely cry \"'weep! 'weep! 'weep! 'weep!\"",
+          "effect": "The child's lisp turns his street-cry 'sweep' into 'weep' (crying), capturing his hidden pain."
+        },
+        {
+          "device": "Simile",
+          "example": "head, / That curled like a lamb's back",
+          "effect": "Identifies Tom Dacre with the innocent Lamb of God being led to sacrifice/shearing."
+        },
+        {
+          "device": "Metaphor",
+          "example": "locked up in coffins of black",
+          "effect": "Equates the narrow, soot-filled chimneys (and the boys' dark work clothes) with actual graves."
+        },
+        {
+          "device": "Dramatic Irony",
+          "example": "So if all do their duty, they need not fear harm.",
+          "effect": "The boy speaks earnestly, but the reader sees the bitter truth. Parents, employers, and the Church are NOT doing their duty, and the boy remains in grave harm."
+        },
+        {
+          "device": "Colour Symbolism (Black vs White/Green)",
+          "example": "in soot I sleep ... wash in a river and shine in the Sun",
+          "effect": "Contrasts the black soot of exploitation with the white/green/bright imagery of lost childhood purity."
+        }
+      ],
+      "solSays": [
+        "The SOL notes link the poem to Jonas Hanway's 1785 pamphlet advocating Sunday schools for sweeps. Hanway wanted to teach boys 'their duty' to stay obedient—and Blake attacks this exact religious conditioning.",
+        "The Angel's promise in Tom's dream is an 'illusory comfort' (a false comfort). The ruling class and Church use this trap to make oppressed children accept their suffering quietly.",
+        "At the same time, the speaker's care for Tom shows genuine Christian Pity, Mercy, and Love—proving the children's inner purity remains unbroken despite horrific conditions.",
+        "Notice the direct address 'your chimneys' in line 4: Blake implicates middle-class readers who enjoy warm fires at the expense of child labourers."
+      ]
+    },
+    {
+      "name": "The Chimney Sweeper (Experience)",
+      "fullText": "A little black thing among the snow,\nCrying \"'weep! 'weep!\" in notes of woe!\n\"Where are thy father and mother? say?\"\n\"They are both gone up to the church to pray.\n\nBecause I was happy upon the heath,\nAnd smil'd among the winter's snow,\nThey clothed me in the clothes of death,\nAnd taught me to sing the notes of woe.\n\nAnd because I am happy & dance & sing,\nThey think they have done me no injury,\nAnd are gone to praise God & his Priest & King,\nWho make up a heaven of our misery.\"",
+      "basics": [
+        "Published in Songs of Experience (1794) as the bitter twin of the 1789 poem.",
+        "Form: 3 quatrains (12 lines)—half the length of the Innocence poem, reflecting a stripped-down, harsh reality.",
+        "Metre & Rhyme: Stanza 1 rhymes AABB; Stanzas 2 and 3 rhyme ABAB (shifting from nursery-rhyme couplets to an adult, protest-like ballad beat).",
+        "Speakers: An adult observer asks one brief question (lines 1 & 3), and the young chimney sweeper delivers the rest in a sharp, clear-eyed indictment."
+      ],
+      "summary": [
+        "An adult observer spots a tiny, soot-blackened child ('a little black thing among the snow') crying ''weep! 'weep!' in 'notes of woe.'",
+        "Asked where his parents are, the child replies that they have gone up to church to pray. Earlier, when he smiled in the snow, they dressed him in black 'clothes of death' and taught him sorrow.",
+        "In the final stanza, the boy says his parents mistake his natural dancing and singing for happiness. Thinking they did no harm, they go off to praise 'God & his Priest & King, / Who make up a heaven of our misery.'"
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (lines 1-4)",
+          "explain": "An adult sees a soot-covered child ('a little black thing') crying in the white snow—a stark visual shock. Asked where his parents are, the boy gives a flat, shocking reply: 'They are both gone up to the church to pray.' They abandon their child while pretending to be pious."
+        },
+        {
+          "part": "Stanza 2 (lines 5-8)",
+          "explain": "The boy diagnoses the hypocrisy of Experience. Because he was naturally happy on the green 'heath' and smiled in the snow, his parents punished his joy. They dressed him in black sweep's rags ('clothes of death') and forced him into 'notes of woe.'"
+        },
+        {
+          "part": "Stanza 3 (lines 9-12)",
+          "explain": "His parents use his resilient dancing and singing as an excuse to feel guilt-free. Meanwhile, the three pillars of oppression—'God & his Priest & King' (capitalized to show institutional power)—rule over him. Together, they build their comfortable 'heaven' directly out of poor children's 'misery.'"
+        }
+      ],
+      "devices": [
+        {
+          "device": "Visual Contrast / Chiaroscuro",
+          "example": "A little black thing among the snow",
+          "effect": "Black soot against white snow visually shocks the reader, symbolizing innocence buried under industrial filth."
+        },
+        {
+          "device": "Metaphor",
+          "example": "clothed me in the clothes of death",
+          "effect": "Calls the black chimney-sweeping uniform a burial shroud, showing that child labour kills childhood."
+        },
+        {
+          "device": "Polysyndeton & Capitalization",
+          "example": "God & his Priest & King",
+          "effect": "Links religion ('God', 'Priest') and the monarchy/state ('King') into one unholy alliance of exploitation."
+        },
+        {
+          "device": "Paradox / Irony",
+          "example": "make up a heaven of our misery",
+          "effect": "Exposes the obscene paradox of a society whose religious 'heaven' and earthly comfort depend on children's suffering."
+        }
+      ],
+      "solSays": [
+        "The SOL notes point out that the Experience sweeper is completely disillusioned (free of false illusions). Unlike Tom Dacre, he cannot invent a comforting heaven; he sees through the hypocrisy of Church and State.",
+        "Notice the capitalization of 'Priest' and 'King'—Blake indicts institutionalized religion and the monarchy for failing their duty to protect the vulnerable.",
+        "Innocence vs Experience here is not about age, since both speakers are children. It is a state of soul: one accepts false comfort, while the other sees the bitter truth of oppression.",
+        "The poem proves Blake is a radical social critic attacking how the ruling classes earn their 'heaven' through fake charity while keeping poverty intact."
+      ]
+    }
+  ],
+  "keyLines": [
+    {
+      "lines": "Little Lamb who made thee\nDost thou know who made thee",
+      "work": "The Lamb",
+      "where": "Stanza 1, lines 1-2",
+      "priority": 3,
+      "meaning": "The child speaker gently asks a real lamb if it knows who created it.",
+      "analysis": "Sets up the central question of divine creation in Innocence. Unlike 'The Tyger's anxious questions, this question is asked playfully and will soon be answered with complete confidence.",
+      "rtcTemplate": "IDENTIFY: These opening lines are from William Blake's 'The Lamb', published in Songs of Innocence (1789). CONTEXT: An innocent child addresses a lamb in a peaceful meadow, wondering about the source of its gentle existence. MEANING: The child asks the lamb if it knows who its Creator is. COMMENT: (1) The repetition ('who made thee') creates a musical, nursery-rhyme tone suited to a child. (2) This is a rhetorical question: the child already knows the answer and asks only to celebrate God's goodness. (3) The trochaic-iambic rhythm ('Lit-tle Lamb') sounds warm, gentle, and reassuring. (4) It stands in direct contrast to the terrified, unanswered questions of 'The Tyger' in Songs of Experience. CONCLUSION: These lines establish the trusting, joyful mood of Blake's state of Innocence.",
+      "themes": [
+        "Innocence and Experience",
+        "Creation and the Creator",
+        "Childhood"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Gave thee clothing of delight,\nSoftest clothing wooly bright;\nGave thee such a tender voice,\nMaking all the vales rejoice:",
+      "work": "The Lamb",
+      "where": "Stanza 1, lines 5-8",
+      "priority": 2,
+      "meaning": "God gave the lamb soft, bright wool to wear and a sweet bleating voice that makes the valleys happy.",
+      "analysis": "Uses sensory warmth ('softest', 'bright', 'tender') and personification ('vales rejoice') to show a harmonious, loving universe where nature and creatures share joy.",
+      "rtcTemplate": "IDENTIFY: These lines are from William Blake's 'The Lamb' in Songs of Innocence (1789). CONTEXT: The child speaker is listing the loving gifts given to the lamb by its Creator. MEANING: The lamb has been blessed with soft, joyful wool and a gentle voice that fills the valleys with happiness. COMMENT: (1) 'Clothing of delight' is a transferred epithet showing how the lamb's wool brings pleasure to all who see it. (2) 'Vales rejoice' personifies nature, uniting landscape and animal in praise. (3) The gentle sensory imagery reflects an unfallen, pastoral world. (4) This contrasts sharply with the harsh, fiery forge imagery of 'The Tyger'. CONCLUSION: Blake depicts a benevolent God whose creation radiates comfort and peace.",
+      "themes": [
+        "Innocence and Experience",
+        "Nature and Pastoral Harmony"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "He is called by thy name,\nFor he calls himself a Lamb.\nHe is meek & he is mild,\nHe became a little child:",
+      "work": "The Lamb",
+      "where": "Stanza 2, lines 13-16",
+      "priority": 3,
+      "meaning": "The Creator is Jesus Christ, who is called the Lamb of God, is gentle and humble, and took human form as a little child.",
+      "analysis": "Reveals the Christian core of the poem. God is not a distant tyrant (Urizen), but an immanent (indwelling), gentle Saviour who shares the nature of both lamb and child.",
+      "rtcTemplate": "IDENTIFY: These lines appear in the second stanza of William Blake's 'The Lamb', from Songs of Innocence (1789). CONTEXT: Having asked who made the lamb in stanza 1, the child speaker now joyfully reveals the Creator's identity. MEANING: The Creator is Jesus Christ, who shares the lamb's name, is gentle and humble, and was born as a human child. COMMENT: (1) 'Calls himself a Lamb' alludes to the New Testament title 'Lamb of God' (John 1:29) and the Good Shepherd. (2) 'Meek & mild' echoes traditional children's hymns while emphasizing Christ's gentleness. (3) 'He became a little child' refers to the Incarnation, uniting the divine with childhood. (4) Blake's God here is immanent and loving, the exact opposite of the cold, distant God of Reason (Urizen). CONCLUSION: These lines fuse child, lamb, and Christ into one sacred symbol of Innocence.",
+      "themes": [
+        "Innocence and Experience",
+        "Religion and Spirituality",
+        "Childhood"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "I a child & thou a lamb,\nWe are called by his name.\nLittle Lamb God bless thee.\nLittle Lamb God bless thee.",
+      "work": "The Lamb",
+      "where": "Stanza 2, lines 17-20",
+      "priority": 2,
+      "meaning": "Both I (the child) and you (the lamb) share Christ's name; may God bless you, little lamb.",
+      "analysis": "Completes the 'sacramental view of life'—human, animal, and divine become one family, ending in a circular blessing.",
+      "rtcTemplate": "IDENTIFY: These closing lines are from William Blake's 'The Lamb' in Songs of Innocence (1789). CONTEXT: After identifying Christ as the meek Creator, the child draws himself and the lamb together into Christ's family. MEANING: Because Christ became a child and is called a Lamb, both the speaker and the lamb share His holy name and receive His blessing. COMMENT: (1) The line 'I a child & thou a lamb' establishes complete equality and brotherhood between human and animal. (2) 'Called by his name' refers to Christians being named after Christ. (3) The repeated blessing 'Little Lamb God bless thee' mirrors the opening refrain, closing the poem in a safe circle. (4) This unshaken faith is what Experience will later test and shatter. CONCLUSION: The ending affirms Innocence as a state of spiritual harmony and trust.",
+      "themes": [
+        "Innocence and Experience",
+        "Religion and Spirituality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Tyger Tyger, burning bright,\nIn the forests of the night:\nWhat immortal hand or eye,\nCould frame thy fearful symmetry?",
+      "work": "The Tyger",
+      "where": "Stanza 1, lines 1-4",
+      "priority": 3,
+      "meaning": "Glowing tiger in the dark forests, what godlike hand or eye could possibly design your terrifying, balanced beauty?",
+      "analysis": "The most famous opening in Romantic poetry. It contrasts orange fire ('burning bright') with dark ignorance ('forests of the night') and introduces the sublime oxymoron 'fearful symmetry.'",
+      "rtcTemplate": "IDENTIFY: This is the opening stanza of William Blake's 'The Tyger', published in Songs of Experience (1794). CONTEXT: The awestruck speaker confronts a magnificent, terrifying tiger and questions the nature of the God who made it. MEANING: The speaker asks what immortal creator had the skill and power to shape a creature so fiercely fiery and yet so perfectly balanced. COMMENT: (1) 'Burning bright' vs 'forests of the night' creates sharp chiaroscuro, symbolizing creative Energy shining against the dark forests of ignorance, superstition, and oppressive institutions. (2) 'Immortal hand or eye' imagines God in physical, human-artisan terms. (3) 'Fearful symmetry' is an oxymoron uniting Burkean terror ('fearful') with classical beauty ('symmetry'). (4) The archaic spelling 'Tyger' and trochaic beat give the lines an incantatory, hammering force. CONCLUSION: The stanza sets up the central mystery of Experience: how divine beauty can coexist with terrifying power.",
+      "themes": [
+        "Innocence and Experience",
+        "The Sublime",
+        "Imagination and Creative Energy"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "In what distant deeps or skies.\nBurnt the fire of thine eyes?\nOn what wings dare he aspire?\nWhat the hand dare sieze the fire?",
+      "work": "The Tyger",
+      "where": "Stanza 2, lines 5-8",
+      "priority": 3,
+      "meaning": "From what faraway abysses or heavens did the fire of your eyes come? On what wings did the creator dare fly, and what hand dared grab that fire?",
+      "analysis": "Alludes to Icarus (wings) and Prometheus (seizing fire), turning the Creator into a daring rebel rather than a cautious rule-maker.",
+      "rtcTemplate": "IDENTIFY: These lines form stanza 2 of William Blake's 'The Tyger' from Songs of Experience (1794). CONTEXT: Following the opening question about who could frame the tiger's 'fearful symmetry,' the speaker wonders where the beast's fiery energy came from. MEANING: The speaker asks if the tiger's glowing eyes came from hellish depths or heavenly skies. He wonders what daring creator risked flying to steal that divine fire. COMMENT: (1) 'Distant deeps or skies' refuses simple heaven-vs-hell labels, keeping the tiger's origin mysterious. (2) 'On what wings' recalls the Greek myth of Icarus, who flew too close to the sun. 'Dare sieze the fire' (Blake's original spelling of 'seize') alludes to Prometheus stealing fire from the gods. (3) Repeating 'dare' shifts the focus from physical strength to heroic courage. (4) Energetic trochaic rhythm ('Burnt the fire') drives the speaker's breathless awe. CONCLUSION: Blake elevates the creator into a fearless mythic rebel, celebrating Energy over cautious Reason.",
+      "themes": [
+        "Imagination and Creative Energy",
+        "Rebellion and Revolution",
+        "The Sublime"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "And what shoulder, & what art,\nCould twist the sinews of thy heart?\nAnd when thy heart began to beat,\nWhat dread hand? & what dread feet?",
+      "work": "The Tyger",
+      "where": "Stanza 3, lines 9-12",
+      "priority": 2,
+      "meaning": "What muscular shoulder and craftsmanship could braid the tendons of your heart? And when it started beating, what terrifying hands and feet stood before you?",
+      "analysis": "Broken syntax in line 12 ('What dread hand? & what dread feet?') mirrors the speaker's speechlessness as the tiger comes alive.",
+      "rtcTemplate": "IDENTIFY: These lines form stanza 3 of William Blake's 'The Tyger' from Songs of Experience (1794). CONTEXT: Moving from the mythic theft of cosmic fire in stanza 2, the speaker now focuses on the physical crafting of the tiger's body. MEANING: The speaker asks what immense strength and artistic skill twisted the tiger's heart muscles. He wonders who dared face the beast once its heart began to beat. COMMENT: (1) 'Twist the sinews' portrays God as a muscular sculptor or blacksmith, very different from the gentle shepherd of 'The Lamb.' (2) Broken syntax in lines 3-4 ('What dread hand? & what dread feet?') mirrors the speaker's rising terror as the creature wakes. (3) 'Dread' captures the 18th-century Sublime—a mix of fear and awe. (4) Alliteration ('heart', 'hand') adds heavy percussive weight. CONCLUSION: Creation is shown as a dangerous, bodily act of power that leaves human reason overwhelmed.",
+      "themes": [
+        "Imagination and Creative Energy",
+        "The Sublime"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "What the hammer? what the chain,\nIn what furnace was thy brain?\nWhat the anvil? what dread grasp,\nDare its deadly terrors clasp?",
+      "work": "The Tyger",
+      "where": "Stanza 4, lines 13-16",
+      "priority": 3,
+      "meaning": "What hammer and chain were used? In what furnace was your brain forged? What anvil held it, and what fearless grip dared hold your deadly terrors?",
+      "analysis": "Extended blacksmith metaphor (Los's forge in Blake's myth) also evokes the fiery furnaces of the Industrial Revolution.",
+      "rtcTemplate": "IDENTIFY: This is the fourth stanza of William Blake's 'The Tyger', published in Songs of Experience (1794). CONTEXT: The speaker's questions grow faster and more frantic as he visualizes the tiger's creation inside a cosmic workshop. MEANING: The speaker asks what blacksmith's tools—hammer, chain, furnace, and anvil—forged the tiger's fierce brain, and whose fearless hand dared grasp such deadly power. COMMENT: (1) The extended metaphor of the blacksmith's forge echoes Los, Blake's mythical figure of Imagination who labours at the furnace. (2) Rapid-fire, fragmented questions ('What the hammer? what the chain') and heavy plosive sounds imitate the clang of metal on an anvil. (3) 'Furnace' and 'chain' also evoke the dark factories of the Industrial Revolution, linking divine energy with human industry. (4) 'Deadly terrors' again highlights the Burkean sublime—beauty mixed with mortal fear. CONCLUSION: The stanza turns divine creation into a fierce, sweat-and-fire act of industrial-scale power.",
+      "themes": [
+        "Imagination and Creative Energy",
+        "Industrialization and Society",
+        "The Sublime"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "When the stars threw down their spears\nAnd water'd heaven with their tears:\nDid he smile his work to see?\nDid he who made the Lamb make thee?",
+      "work": "The Tyger",
+      "where": "Stanza 5, lines 17-20",
+      "priority": 3,
+      "meaning": "When the stars surrendered their spears and wept over heaven, was the Creator pleased with his tiger? Did the same God who made the Lamb create you?",
+      "analysis": "The philosophical climax of the poem: contrasts angelic/starry surrender with the shocking question linking the gentle Lamb and the fierce Tyger to one Creator.",
+      "rtcTemplate": "IDENTIFY: These lines form stanza 5 of William Blake's 'The Tyger' from Songs of Experience (1794). CONTEXT: After imagining the tiger forged on a cosmic anvil in stanza 4, the speaker reaches the poem's emotional and spiritual climax. MEANING: Even the stars threw down their weapons and wept at the sight. The speaker asks if God smiled at His work, and whether the Lamb's maker also made the Tyger. COMMENT: (1) 'Stars threw down their spears' suggests rebel angels surrendering, or cold Urizenic forces (Reason) weeping before fierce Energy. (2) 'Did he smile his work to see?' echoes God seeing creation was 'good' in Genesis, yet adds anxious doubt. (3) 'Did he who made the Lamb make thee?' is the climax of Songs of Innocence and Experience, forcing the two 'contrary states' face to face. (4) Soft sibilance ('stars', 'spears', 'smile') contrasts with the harsh workshop of stanza 4. CONCLUSION: This stanza forces readers to accept that one Creator holds both gentle love and terrifying power.",
+      "themes": [
+        "Innocence and Experience",
+        "Creation and the Creator",
+        "Religion and Spirituality"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Tyger, Tyger burning bright,\nIn the forests of the night:\nWhat immortal hand or eye,\nDare frame thy fearful symmetry?",
+      "work": "The Tyger",
+      "where": "Stanza 6, lines 21-24",
+      "priority": 3,
+      "meaning": "Glowing tiger in the dark forests, what immortal hand or eye dares to shape your terrifying symmetry?",
+      "analysis": "Changing a single word from 'Could' (Stanza 1) to 'Dare' shifts the question from power to courage and leaves all 14 questions unanswered.",
+      "rtcTemplate": "IDENTIFY: These lines form the final stanza (stanza 6) of William Blake's 'The Tyger' from Songs of Experience (1794). CONTEXT: After 13 unanswered questions—culminating in 'Did he who made the Lamb make thee?'—the poem returns to its opening stanza. MEANING: The speaker repeats his awe at the glowing tiger in the dark forest, now asking who had the courage ('Dare') to create it. COMMENT: (1) Circular structure leaves all 14 questions unanswered, proving that Experience offers no easy textbook answers. (2) Replacing 'Could' (stanza 1) with 'Dare' shifts the question from physical ability to bold creative courage. (3) The tiger remains untamed and unexplained, resisting cold Enlightenment logic. (4) As critic D. W. Harding notes, the poem ends in 'awe, terror, admiration, near bafflement.' CONCLUSION: That single word-change cements the tiger as an eternal emblem of fearless creative Energy.",
+      "themes": [
+        "Innocence and Experience",
+        "The Sublime",
+        "Imagination and Creative Energy"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "When my mother died I was very young,\nAnd my father sold me while yet my tongue\nCould scarcely cry \"'weep! 'weep! 'weep! 'weep!\"\nSo your chimneys I sweep & in soot I sleep.",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 1, lines 1-4",
+      "priority": 3,
+      "meaning": "My mother died when I was tiny, and my father sold me before I could even speak clearly. Now I sweep your chimneys and sleep in soot.",
+      "analysis": "Shocking understatement in a child's calm voice. The pun ''weep!' (sweep/cry) and direct accusation 'your chimneys' expose society's cruelty.",
+      "rtcTemplate": "IDENTIFY: These opening lines are from William Blake's 'The Chimney Sweeper' in Songs of Innocence (1789). CONTEXT: A young child labourer introduces himself directly to the reader, explaining how he entered his brutal trade. MEANING: After his mother died, his father sold him to a master sweep while he was still a toddler. Unable to pronounce 'sweep,' he cries ''weep!' and spends his days cleaning chimneys and sleeping on soot bags. COMMENT: (1) Repeating ''weep!' is a tragic pun: it mimics the street-cry 'sweep!' while literally meaning 'weep' (cry). (2) Direct address ('your chimneys') implicates comfortable middle-class readers in child exploitation. (3) The child's calm, matter-of-fact tone makes the cruelty even more shocking. (4) Rhyming couplets (AABB) mimic a nursery rhyme, sharpening the contrast between childlike form and dark reality. CONCLUSION: Blake immediately exposes the breakdown of family love and society's betrayal of helpless children.",
+      "themes": [
+        "Social Critique and Child Labour",
+        "Innocence and Experience",
+        "Childhood"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "There's little Tom Dacre, who cried when his head,\nThat curled like a lamb's back, was shaved, so I said,\n\"Hush, Tom! never mind it, for when your head's bare,\nYou know that the soot cannot spoil your white hair.\"",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 2, lines 5-8",
+      "priority": 2,
+      "meaning": "Little Tom Dacre cried when his curly blonde hair (like a lamb's wool) was shaved off. I comforted him by saying soot cannot dirty his white hair now.",
+      "analysis": "The simile 'like a lamb's back' links Tom to Christ the sacrificial lamb. The speaker acts as a gentle guardian using innocent optimism to soften trauma.",
+      "rtcTemplate": "IDENTIFY: These lines form stanza 2 of William Blake's 'The Chimney Sweeper' in Songs of Innocence (1789). CONTEXT: Having introduced his own orphaned life in stanza 1, the speaker tells the story of a newly arrived boy, Tom Dacre. MEANING: Tom weeps at losing his curly hair. The speaker cheers him up by saying a shaved head keeps his white hair safe from black soot. COMMENT: (1) The simile 'curled like a lamb's back' links Tom to Christ, the innocent victim. (2) Shaving his head marks the violent loss of childhood identity. (3) The speaker's comforting logic ('soot cannot spoil your white hair') shows touching, naive optimism. (4) Naming a real boy ('Tom Dacre') turns a social statistic into a human tragedy. CONCLUSION: This stanza reveals both the cruelty of child labour and the fragile kindness that survives inside Innocence.",
+      "themes": [
+        "Social Critique and Child Labour",
+        "Childhood",
+        "Religion and Spirituality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "That thousands of sweepers, Dick, Joe, Ned, & Jack,\nWere all of them locked up in coffins of black;\n\nAnd by came an Angel who had a bright key,\nAnd he opened the coffins & set them all free;",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanzas 3-4, lines 11-14",
+      "priority": 3,
+      "meaning": "In his dream, Tom saw thousands of sweeps locked inside black coffins until an Angel with a shining key unlocked them and freed everyone.",
+      "analysis": "'Coffins of black' symbolizes both narrow chimneys and early death. The Angel's 'bright key' offers religious release, though it hints that freedom comes only through death.",
+      "rtcTemplate": "IDENTIFY: These lines form stanzas 3 and 4 of William Blake's 'The Chimney Sweeper' in Songs of Innocence (1789). CONTEXT: After falling asleep with a shaved head, Tom Dacre has a vivid dream about his fellow sweeps. MEANING: Tom dreams that thousands of real-sounding chimney sweeps are trapped in black coffins. Then a glowing Angel arrives with a bright key and unlocks them all. COMMENT: (1) Ordinary names ('Dick, Joe, Ned, & Jack') emphasize that thousands of real London boys share this fate. (2) 'Coffins of black' is a double metaphor for suffocating chimneys and early death. (3) Black coffins contrast sharply with the Angel's 'bright key,' signaling spiritual escape. (4) Notice the tragic irony: the Angel unlocks coffins, suggesting true freedom comes only in death. CONCLUSION: The dream exposes a society where children must dream of death just to imagine freedom.",
+      "themes": [
+        "Social Critique and Child Labour",
+        "Dreams and Vision",
+        "Religion and Spirituality"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Then down a green plain, leaping, laughing they run,\nAnd wash in a river and shine in the Sun.",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 4, lines 15-16",
+      "priority": 1,
+      "meaning": "Freed from the coffins, the boys run laughing across a green field, wash off the soot in a river, and shine in the sunlight.",
+      "analysis": "Turns the sweeps' rare weekly river-bath into a pastoral paradise of baptism and rebirth.",
+      "rtcTemplate": "IDENTIFY: These lines conclude the fourth stanza of William Blake's 'The Chimney Sweeper' in Songs of Innocence (1789). CONTEXT: Inside Tom Dacre's dream, an Angel has just unlocked thousands of chimney sweeps from their black coffins. MEANING: Once freed, the boys sprint joyfully across a green meadow, bathe in a river, and glow in the sunlight. COMMENT: (1) The verbs 'leaping, laughing' restore the natural energy of childhood stolen by labour. (2) Washing in a river echoes the boys' real-world rare weekly bath while also symbolizing spiritual baptism and rebirth. (3) Bright green and sunlight contrast sharply with the 'soot' and 'coffins of black' earlier in the poem. (4) Notice how freedom exists only in a dream, never in waking London. CONCLUSION: Blake uses pastoral imagery to show what childhood should be, sharpening our anger at what it actually is.",
+      "themes": [
+        "Childhood",
+        "Nature and Pastoral Harmony",
+        "Dreams and Vision"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And the Angel told Tom, if he'd be a good boy,\nHe'd have God for his father & never want joy.",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 5, lines 19-20",
+      "priority": 3,
+      "meaning": "The Angel promised Tom that if he behaved obediently, God would become his father and he would always have joy.",
+      "analysis": "Exposes the poem's political sting: organized religion (like Jonas Hanway's Sunday schools) bribes poor children with heaven so they obey their earthly masters.",
+      "rtcTemplate": "IDENTIFY: These lines form stanza 5 of William Blake's 'The Chimney Sweeper' in Songs of Innocence (1789). CONTEXT: Inside Tom Dacre's dream, the sweeps have washed off their soot and are rising into the sky on clouds. MEANING: The Angel tells Tom that if he obeys and acts like a 'good boy,' God will replace his neglectful earthly father. He promises Tom eternal happiness. COMMENT: (1) 'If he'd be a good boy' exposes conditional morality—heaven is offered as a reward for passive obedience. (2) Blake mocks Jonas Hanway's Sunday school ideology, which used religion to keep child workers quiet. (3) 'Have God for his father' highlights how badly Tom's real earthly father failed him. (4) Gentle nursery rhythm hides a sharp critique of institutional religion. CONCLUSION: The Angel's promise acts as an 'illusory comfort' (false comfort), soothing Tom's pain without changing his chains.",
+      "themes": [
+        "Religion and Spirituality",
+        "Social Critique and Child Labour",
+        "Politics and Radicalism"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Though the morning was cold, Tom was happy & warm;\nSo if all do their duty, they need not fear harm.",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 6, lines 23-24",
+      "priority": 3,
+      "meaning": "Even in the freezing dawn, Tom felt warm inside; therefore, if everyone does their duty, nobody needs to fear getting hurt.",
+      "analysis": "Masterpiece of dramatic irony: the child believes the Angel's lie, while Blake forces the reader to see that the adults are NOT doing their duty.",
+      "rtcTemplate": "IDENTIFY: These closing lines form stanza 6 of William Blake's 'The Chimney Sweeper' in Songs of Innocence (1789). CONTEXT: Tom Dacre wakes from his dream of the Angel and gets up in the freezing pre-dawn dark to work. MEANING: Warmed by his dream, Tom feels happy despite the cold. The speaker concludes that anyone who does their duty will stay safe from harm. COMMENT: (1) Sharp contrast between 'dark' / 'cold' reality and Tom's inner feeling of being 'happy & warm.' (2) 'Bags & their brushes' brings us crashing back from heavenly clouds to brutal labour. (3) The final line is sharp dramatic irony: the child trusts the moral, while readers know the boys face soot, burns, and lung disease. (4) Critics note how Blake turns a preachy Sunday-school maxim upside down. CONCLUSION: The poem ends with a double sting—we admire Tom's resilience while hating the system that deceives him.",
+      "themes": [
+        "Social Critique and Child Labour",
+        "Innocence and Experience",
+        "Politics and Radicalism"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "A little black thing among the snow,\nCrying \"'weep! 'weep!\" in notes of woe!\n\"Where are thy father and mother? say?\"\n\"They are both gone up to the church to pray.",
+      "work": "The Chimney Sweeper (Experience)",
+      "where": "Stanza 1, lines 1-4",
+      "priority": 3,
+      "meaning": "A tiny soot-covered figure stands in the snow crying ''weep! 'weep!' in misery; asked where his parents are, he says they went to church to pray.",
+      "analysis": "Stark black-on-white imagery dehumanizes the child into a 'thing', while the parents' churchgoing exposes religious hypocrisy.",
+      "rtcTemplate": "IDENTIFY: These opening lines form stanza 1 of William Blake's 'The Chimney Sweeper' in Songs of Experience (1794). CONTEXT: Unlike the 1789 poem told by a sweep himself, this poem opens with an adult questioning a crying child in winter. MEANING: The speaker spots a soot-blackened child crying in the snow and asks where his parents are. The boy replies that both have gone to church to pray. COMMENT: (1) 'Little black thing among the snow' uses stark chiaroscuro (black vs white contrast). Calling the boy a 'thing' shows how child labour strips away his humanity. (2) The punning cry ''weep! 'weep!' is openly called 'notes of woe.' (3) The dialogue exposes the parents' hypocrisy: they pray in church while leaving their child to freeze. (4) Compressed AABB rhyme creates a sudden, stinging shock. CONCLUSION: Blake immediately indicts false piety that worships God while abusing His children.",
+      "themes": [
+        "Social Critique and Child Labour",
+        "Religion and Spirituality",
+        "Innocence and Experience"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Because I was happy upon the heath,\nAnd smil'd among the winter's snow,\nThey clothed me in the clothes of death,\nAnd taught me to sing the notes of woe.",
+      "work": "The Chimney Sweeper (Experience)",
+      "where": "Stanza 2, lines 5-8",
+      "priority": 2,
+      "meaning": "Because I used to be joyful in nature and smiled in the snow, my parents dressed me in black work-clothes (like burial shrouds). They also taught me to sing in sorrow.",
+      "analysis": "Shifts from AABB to ABAB rhyme. 'Clothes of death' turns the sweep's black uniform into a metaphor for the death of childhood.",
+      "rtcTemplate": "IDENTIFY: These lines form stanza 2 of William Blake's 'The Chimney Sweeper' in Songs of Experience (1794). CONTEXT: Having told the adult that his parents are in church, the young sweep explains how they destroyed his childhood joy. MEANING: Because he once played happily on the heath and smiled in the snow, his parents put him in black sweep's rags. They forced him into a life of sorrow. COMMENT: (1) 'Heath' and 'winter's snow' symbolize natural Innocence—happiness that needs no church to exist. (2) 'Clothes of death' is a grim metaphor comparing soot-stained rags to burial shrouds. (3) 'Taught me to sing the notes of woe' inverts music into grief, mocking the joyful songs of Innocence. (4) Shift from AABB to ABAB rhyme reflects growing bitterness and order breaking down. CONCLUSION: Adult Experience punishes natural joy, turning a living child into a walking symbol of mourning.",
+      "themes": [
+        "Childhood",
+        "Social Critique and Child Labour",
+        "Innocence and Experience"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And because I am happy & dance & sing,\nThey think they have done me no injury,\nAnd are gone to praise God & his Priest & King,\nWho make up a heaven of our misery.",
+      "work": "The Chimney Sweeper (Experience)",
+      "where": "Stanza 3, lines 9-12",
+      "priority": 3,
+      "meaning": "Because I still dance and sing, my parents think they have not harmed me. They go off to praise God, the Priest, and the King—who build their heaven out of our suffering.",
+      "analysis": "Asked TWICE in DU PYQs! Unmasks the triple alliance of institutional oppression ('God & his Priest & King') and exposes how the ruling class profits from the poor.",
+      "rtcTemplate": "IDENTIFY: These closing lines form stanza 3 of William Blake's 'The Chimney Sweeper' in Songs of Experience (1794). CONTEXT: After explaining how his parents put him in 'clothes of death,' the boy delivers his final verdict on society. MEANING: Because the boy's natural resilience makes him dance and sing, his parents convince themselves he is fine. They go off to worship God, the Church, and the Monarchy—all of whom build comfort on poor children's pain. COMMENT: (1) Unlike Tom Dacre in 1789, this boy has no Angel dream and no illusions left. (2) Capitalized 'God & his Priest & King' indicts the unholy alliance of religion and political power. (3) 'Make up a heaven of our misery' is a devastating paradox: the rich enjoy comfort only by crushing the poor. (4) Crisp ABAB rhyme lands like a courtroom verdict. CONCLUSION: This stanza stands as Blake's fiercest radical protest against child labour and religious hypocrisy.",
+      "themes": [
+        "Politics and Radicalism",
+        "Social Critique and Child Labour",
+        "Religion and Spirituality"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Little Lamb I'll tell thee,\nLittle Lamb I'll tell thee:",
+      "work": "The Lamb",
+      "where": "Stanza 2, lines 11-12",
+      "priority": 1,
+      "meaning": "Little lamb, I will happily tell you who made you.",
+      "analysis": "Marks the shift from questioning (Stanza 1) to confident, joyful revelation (Stanza 2)—the exact opposite of 'The Tyger', where no answer ever comes.",
+      "rtcTemplate": "IDENTIFY: These lines open the second stanza of William Blake's 'The Lamb' (Songs of Innocence, 1789). CONTEXT: After asking the lamb who created it, the child speaker eagerly steps forward to answer his own question. MEANING: The child promises the lamb that he will reveal the name of its loving Creator. COMMENT: (1) The immediate repetition mimics a child's excitement at sharing a wonderful secret. (2) This confident 'I'll tell thee' defines the state of Innocence, which possesses intuitive certainty. (3) In 'The Tyger' (Experience), no speaker can say 'I'll tell thee'—all questions remain unanswered. (4) The direct address maintains the intimate bond between child and animal. CONCLUSION: These lines mark the joyful turning point of the poem from wonder to faith.",
+      "themes": [
+        "Innocence and Experience",
+        "Childhood"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And so Tom awoke; and we rose in the dark\nAnd got with our bags & our brushes to work.",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 6, lines 21-22",
+      "priority": 2,
+      "meaning": "Then Tom woke up from his dream, and we got up in the dark morning with our soot bags and brushes to go to work.",
+      "analysis": "Jumps abruptly from bright heaven ('clouds', 'Sun') back to 'the dark' of 3 a.m. London, exposing the gap between dream and reality.",
+      "rtcTemplate": "IDENTIFY: These lines open the final stanza of William Blake's 'The Chimney Sweeper' in Songs of Innocence (1789). CONTEXT: Tom Dacre has just dreamed of an Angel freeing all chimney sweeps to play in sunlit fields. MEANING: Tom wakes up before dawn, and both boys pick up their soot bags and brushes to start another gruelling workday. COMMENT: (1) The sudden jump from 'shine in the Sun' to 'rose in the dark' creates a jarring contrast between dream and waking reality. (2) 'Bags & our brushes' are concrete emblems of child labour, contrasting with 'all their bags left behind' in the dream. (3) Rising in the dark reflects the historical fact that London sweeps began work around 3 a.m. (4) This return to darkness proves the Angel's promise did not actually free the children. CONCLUSION: Blake forces readers to feel the cruelty of a society that steals children's sleep and daylight.",
+      "themes": [
+        "Social Critique and Child Labour",
+        "Dreams and Vision"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Gave thee life & bid thee feed,\nBy the stream & o'er the mead;",
+      "work": "The Lamb",
+      "where": "Stanza 1, lines 3-4",
+      "priority": 2,
+      "meaning": "God gave the lamb life and provided it with food, fresh streams, and green meadows.",
+      "analysis": "Pastoral imagery ('stream', 'mead') presents nature as a nurturing, harmonious gift from a loving Creator, contrasting sharply with the industrial soot of 'The Chimney Sweeper'.",
+      "rtcTemplate": "IDENTIFY: These lines are from Stanza 1 of William Blake's 'The Lamb', published in Songs of Innocence (1789). CONTEXT: An innocent child addresses a lamb in a peaceful pastoral setting, listing the gifts its Creator has given it. MEANING: The speaker reminds the lamb that God gave it life and placed it beside streams and green meadows to feed. COMMENT: (1) Traditional pastoral diction ('stream', 'mead') evokes the biblical Good Shepherd (Psalm 23). (2) The gentle rhythm and rhyming couplet ('feed / mead') mirror the harmony of the natural world. (3) Nature here is benevolent and nurturing, unlike the dark 'forests of the night' in 'The Tyger'. (4) Blake uses simple, monosyllabic words to reflect the child speaker's pure, uncorrupted vision. CONCLUSION: The couplet builds a vision of Innocence where Creator, creature, and nature live in effortless harmony.",
+      "themes": [
+        "Innocence vs Experience",
+        "Nature & Imagination"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And so he was quiet, & that very night,\nAs Tom was a-sleeping he had such a sight!",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 3, lines 9-10",
+      "priority": 2,
+      "meaning": "Calmed by the narrator's comforting words, Tom falls asleep and has a vivid dream.",
+      "analysis": "Marks the turning point from Tom's real-world misery (having his head shaved) into his dream vision of liberation, highlighting how oppressed children escape reality through dreams.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 3 of William Blake's 'The Chimney Sweeper', from Songs of Innocence (1789). CONTEXT: After his curly hair is shaved off, young sweep Tom Dacre is comforted by the narrator and falls asleep. MEANING: Reassured, Tom stops crying and experiences an extraordinary dream that very night. COMMENT: (1) The colloquial phrasing ('a-sleeping', 'such a sight') captures the authentic voice of a young child. (2) The couplet pivots the poem from harsh physical reality to visionary dream-space. (3) Sleep is the only refuge where exploited climbing boys can find freedom from soot and labour. (4) The internal rhyme and steady rhythm lull the reader into Tom's dream before the shocking image of 'coffins of black'. CONCLUSION: These lines introduce the dream vision that exposes both Tom's longing for freedom and the tragedy of his waking life.",
+      "themes": [
+        "Childhood & Exploitation",
+        "Innocence vs Experience"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Then naked & white, all their bags left behind,\nThey rise upon clouds, and sport in the wind.",
+      "work": "The Chimney Sweeper (Innocence)",
+      "where": "Stanza 5, lines 17-18",
+      "priority": 3,
+      "meaning": "Washed clean of soot and freed from their heavy work bags, the boys float up onto the clouds and play joyfully in the wind.",
+      "analysis": "Powerfully contrasts 'naked & white' (pure childhood joy) with their soot-blackened reality, while leaving 'bags' behind symbolizes casting off economic oppression—though only in a dream.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza 5 of William Blake's 'The Chimney Sweeper', published in Songs of Innocence (1789). CONTEXT: In Tom Dacre's dream, an Angel unlocks the black coffins and the sweeps wash in a green river before ascending to the sky. MEANING: Clean, white, and free of their heavy soot-bags, the children rise onto clouds and play in the wind. COMMENT: (1) Colour symbolism shifts from 'coffins of black' to 'white', representing restored innocence and spiritual purity. (2) 'All their bags left behind' literally refers to soot-sacks, while metaphorically signifying freedom from child labour. (3) The verbs 'rise' and 'sport' contrast with the cramped, suffocating chimneys of their waking lives. (4) Blake's irony is sharp: true freedom and play are granted to these boys only in dreams or death. CONCLUSION: The couplet captures the joyous height of Tom's dream while sharpening Blake's critique of a society that denies children real play.",
+      "themes": [
+        "Childhood & Exploitation",
+        "Innocence vs Experience",
+        "Critique of Religion & State"
+      ],
+      "askedInPYQ": false
+    }
+  ],
+  "themes": [
+    {
+      "name": "Innocence and Experience (Contrary States of the Soul)",
+      "explain": "Blake's master idea: Innocence and Experience are not just childhood vs adulthood. They are two opposing ways the human soul sees the world. Innocence ('The Lamb', 'Chimney Sweeper' 1789) is full of trust and joy, but can be naive. Experience ('The Tyger', 'Chimney Sweeper' 1794) sees cruelty and power, losing blind faith but gaining awareness.\n\nAs Blake wrote in The Marriage of Heaven and Hell: 'Without contraries is no progression.' The soul must pass through Experience to reach 'Higher Innocence' (wisdom plus imagination).",
+      "evidence": [
+        "'The Lamb' vs 'The Tyger': 'He is meek & he is mild' vs 'Did he who made the Lamb make thee?'—innocent certainty vs awestruck questioning.",
+        "The two 'Chimney Sweeper' poems: Tom Dacre trusts a comforting dream ('happy & warm'). The Experience boy sees through the lie ('make up a heaven of our misery')."
+      ],
+      "connects": "Wordsworth ('Tintern Abbey'—moving from 'dizzy raptures' of youth to 'still, sad music of humanity') and Coleridge ('Dejection: An Ode'—loss of inner joy)."
+    },
+    {
+      "name": "Social Critique, Child Labour & Radical Politics",
+      "explain": "Writing during the Industrial Revolution and the French Revolution, Blake was a fierce political radical. He attacked how 18th-century England exploited poor children as chimney sweeps while middle-class parents and churchgoers pretended everything was fine. He hated the alliance of 'God & his Priest & King' that kept the poor obedient through false promises of heaven.",
+      "evidence": [
+        "'So your chimneys I sweep & in soot I sleep' ('Chimney Sweeper', Innocence) — directly blames the reader ('your chimneys').",
+        "'They are both gone up to the church to pray' / 'make up a heaven of our misery' ('Chimney Sweeper', Experience). This exposes religious and royal hypocrisy."
+      ],
+      "connects": "Connects to Wordsworth's 'London, 1802' (moral decay of England) and Shelley's 'Ozymandias' and 'Ode to the West Wind' (tyranny and revolution). Also links to Mary Shelley's Frankenstein (social rejection of the Creature)."
+    },
+    {
+      "name": "Imagination & Energy vs Cold Enlightenment Reason",
+      "explain": "Blake hated 18th-century rationalism (Newton, Locke, Voltaire), which reduced the universe to a mechanical clockwork ruled by cold Reason (symbolized by Urizen). For Blake, Imagination (Los / Jesus Christ) and Energy (the Tyger) are the true divine powers that break 'mind-forg'd manacles' and create art and freedom.",
+      "evidence": [
+        "'The Tyger': 'What the hammer? what the chain, / In what furnace was thy brain?' — celebrates fierce, fiery creative Energy.",
+        "'The Lamb': uses childlike intuitive imagination rather than logical proof to see Christ in nature."
+      ],
+      "connects": "Connects to Coleridge's 'Kubla Khan' and 'Dejection' (the 'shaping spirit of Imagination') and Keats's 'Negative Capability' (living in mysteries without cold logic). Also links to Frankenstein (dangers of cold scientific reason without empathy)."
+    },
+    {
+      "name": "Religion: True Christianity vs Institutional Church",
+      "explain": "Blake was deeply spiritual but anti-clerical (against priests and organized churches). He separated the loving Jesus Christ (who represents Imagination, kindness, and mutual forgiveness) from the tyrannical Old Testament lawgiver Urizen ('Thou shalt not'). In the Chimney Sweeper poems, he mocks how priests use 'heaven' as a bribe to keep poor workers quiet.",
+      "evidence": [
+        "'The Lamb': 'He became a little child' — celebrates a loving, immanent Christ.",
+        "'The Chimney Sweeper' (Innocence): 'if he'd be a good boy, / He'd have God for his father' — critiques Sunday-school obedience.",
+        "'The Chimney Sweeper' (Experience): 'God & his Priest & King' — attacks state-backed religion."
+      ],
+      "connects": "Wordsworth's spiritual pantheism in 'Tintern Abbey' and Shelley's radical rejection of religious/political tyranny."
+    },
+    {
+      "name": "Childhood & Vision",
+      "explain": "Before Wordsworth made childhood famous, Blake gave childhood a mystical aura. For Blake, the child's eye sees the divine in everyday things ('a World in a Grain of Sand'). Yet childhood is also fragile—cruel adults and institutions ('clothes of death') constantly threaten to crush it.",
+      "evidence": [
+        "'I a child & thou a lamb' ('The Lamb') — child as the model of spiritual purity.",
+        "'Because I was happy upon the heath... They clothed me in the clothes of death' ('Chimney Sweeper', Experience) — society murdering childhood joy."
+      ],
+      "connects": "Wordsworth's 'Tintern Abbey' and 'Immortality Ode' ('Heaven lies about us in our infancy!'), and Frankenstein (how childhood/early nurture shapes the Creature)."
+    },
+    {
+      "name": "The Sublime vs The Beautiful",
+      "explain": "In 18th-century aesthetics (Edmund Burke), the 'Beautiful' is small, soft, smooth, and comforting, while the 'Sublime' is vast, dark, terrifying, and awe-inspiring. Blake's paired poems are a textbook demonstration: 'The Lamb' embodies the Beautiful, while 'The Tyger' embodies the Sublime.",
+      "evidence": [
+        "'The Lamb': 'Softest clothing wooly bright', 'tender voice' — gentle, comforting Beauty.",
+        "'The Tyger': 'fearful symmetry', 'deadly terrors', 'distant deeps' — awe mixed with terror (the Sublime)."
+      ],
+      "connects": "Wordsworth's 'steep and lofty cliffs' ('Tintern Abbey'), Coleridge's 'caves of ice' ('Kubla Khan'), Shelley's 'Ode to the West Wind', and the Alpine/Arctic landscapes in Frankenstein."
+    }
+  ],
+  "characters": [
+    {
+      "name": "The Child Speaker ('The Lamb')",
+      "role": "Voice of pure Innocence",
+      "details": [
+        "Speaks directly to a real lamb in a meadow with joyful confidence.",
+        "Asks rhetorical questions and answers them himself ('I'll tell thee').",
+        "Represents Blake's 'sacramental view of life'—seeing Christ in both himself and nature."
+      ],
+      "keyQuote": "I a child & thou a lamb, / We are called by his name."
+    },
+    {
+      "name": "The Awestruck Questioner ('The Tyger')",
+      "role": "Voice of Experience confronting the Sublime",
+      "details": [
+        "Overwhelmed by the tiger's fiery power and beauty.",
+        "Asks 14 unanswered questions, imagining God as a daring blacksmith.",
+        "Cannot reconcile the gentle Creator of 'The Lamb' with the fierce Creator of 'The Tyger'."
+      ],
+      "keyQuote": "Did he who made the Lamb make thee?"
+    },
+    {
+      "name": "Tom Dacre & The Innocent Sweeper ('Chimney Sweeper', 1789)",
+      "role": "Child victims using faith as a coping mechanism",
+      "details": [
+        "The speaker was sold by his father after his mother died; he comforts newcomer Tom Dacre.",
+        "Tom weeps when his curly white hair ('like a lamb's back') is shaved.",
+        "Tom's dream of an Angel gives him false comfort, leading to the ironic final line on 'duty'."
+      ],
+      "keyQuote": "Though the morning was cold, Tom was happy & warm;"
+    },
+    {
+      "name": "The Experienced Sweeper ('Chimney Sweeper', 1794)",
+      "role": "Disillusioned child prophet / social critic",
+      "details": [
+        "Seen as 'a little black thing among the snow' by an adult passerby.",
+        "Feels no comfort from religion; openly blames his parents, Priest, and King.",
+        "Represents Experience stripping away the comforting illusions of Innocence."
+      ],
+      "keyQuote": "And are gone to praise God & his Priest & King, / Who make up a heaven of our misery."
+    },
+    {
+      "name": "Urizen & Los (Blake's Mythic Figures)",
+      "role": "Background symbolic forces in Blake's worldview",
+      "details": [
+        "Urizen = cold Reason, 'Thou shalt not' laws, jealous Old Testament-style tyrant ('Nobodaddy').",
+        "Los = Imagination, the divine blacksmith, linked to Jesus Christ and the Poet-Prophet.",
+        "Understanding Urizen vs Los explains why Blake celebrates the Tyger's fiery forge."
+      ],
+      "keyQuote": "Without contraries is no progression. (The Marriage of Heaven and Hell)"
+    }
+  ],
+  "critics": [
+    {
+      "critic": "Northrop Frye",
+      "idea": "Blake's 'vision' is not daydreaming; it is seeing the world as it truly is when human consciousness is at its highest intensity.",
+      "useFor": "Essays on Blake's poetic vision, imagination, and symbolism."
+    },
+    {
+      "critic": "C. M. Bowra",
+      "idea": "Innocence and Experience are 'contrasted elements in a single design.' Innocence shows a joyful, trusting vision; Experience shows how harsh life corrupts it, turning Blake into an angry rebel. To transform Experience, Imagination needs violent, awful powers like the Tyger.",
+      "useFor": "Any essay comparing 'The Lamb' and 'The Tyger' or Innocence vs Experience."
+    },
+    {
+      "critic": "D. W. Harding",
+      "idea": "Rejects reading 'The Tyger' as a simple good-vs-evil battle. The poem lets us feel 'awe, terror, admiration, near bafflement and attempted acceptance' at a world that holds both gentle lambs and fierce tigers.",
+      "useFor": "Essays and RTCs on 'The Tyger' (great for scoring extra marks!)."
+    },
+    {
+      "critic": "Martin K. Nurmi",
+      "idea": "'The Tyger' is a dialectical struggle uniting two contraries—deadly terror and divine creation—into 'fearful symmetry,' making it a positive affirmation of the tiger's divinity.",
+      "useFor": "'The Tyger' essays on contraries and creation."
+    },
+    {
+      "critic": "Robert F. Gleckner",
+      "idea": "Blake's method uses three linked symbols—the child (Innocence), the father (Experience/authority), and Christ (Higher Innocence)—to map the soul's journey.",
+      "useFor": "Essays on childhood symbolism and the structure of Songs of Innocence and Experience."
+    },
+    {
+      "critic": "Joseph Wicksteed",
+      "idea": "Blake possessed 'double vision.' Just as the soul has contrary states, every word and image in the Songs has both a surface meaning and a deeper symbolic meaning.",
+      "useFor": "Essays on Blake's symbolism and double vision."
+    },
+    {
+      "critic": "Kathleen Raine",
+      "idea": "Blake loved rural fields yet felt the suffering of industrial London. He saw human spirit at work in both 'the furnaces of hell and the fountains of paradise,' hoping Experience would return to a higher Eden.",
+      "useFor": "Essays on Blake's view of nature, city vs country, and industrial England."
+    },
+    {
+      "critic": "H. J. C. Grierson",
+      "idea": "Blake's poetry tries to harmonize life's painful opposites—the joy and trust of childhood against the irrational guilt, sorrow, and rigid rules of adulthood.",
+      "useFor": "Essays on Innocence vs Experience and how Blake reconciles contraries."
+    },
+    {
+      "critic": "Raymond Lister",
+      "idea": "Describes Songs of Innocence as 'happy evocations of the innocence and joys of childhood.' Notes Blake's deeper concern with how human suffering clashes with a loving God.",
+      "useFor": "Essays on childhood symbolism and the tone of Songs of Innocence."
+    }
+  ],
+  "pyqs": [
+    {
+      "question": "Examine Blake's 'The Lamb' and 'The Tyger' as portraying 'contrary states of the human soul.' How do these contrary states shape the narrator's perception of the creator? (Also asked as: 'contrasting representations of innocence and experience' and '\"Without contraries is no progression\". Discuss with reference to \"The Tyger\" and \"The Lamb\".')",
+      "type": "Essay",
+      "timesAsked": 3,
+      "openingLine": "In Songs of Innocence and of Experience (1794), William Blake pairs 'The Lamb' and 'The Tyger' as 'two contrary states of the human soul.' Rather than a simple battle between good and evil, these states produce radically different visions of God.",
+      "mustQuote": [
+        "Little Lamb who made thee",
+        "He is meek & he is mild, / He became a little child:",
+        "What immortal hand or eye, / Could frame thy fearful symmetry?",
+        "Did he who made the Lamb make thee?"
+      ],
+      "plan": [
+        "Intro: Define Blake's 'Two Contrary States' and 'Without contraries is no progression' (The Marriage of Heaven and Hell).",
+        "Innocence ('The Lamb'): Child speaker asks rhetorical questions and answers confidently ('I'll tell thee'). Sees an immanent, gentle Creator (Christ as infant and Lamb).",
+        "Form & Tone of 'The Lamb': Musical nursery-rhyme rhythm, soft pastoral imagery ('stream', 'mead', 'clothing of delight').",
+        "Experience ('The Tyger'): Awestruck speaker asks 14 unanswered questions. Sees God as a daring, muscular blacksmith ('hammer', 'furnace', 'anvil', 'dare sieze the fire').",
+        "Synthesis & Critics: Cite D. W. Harding (awe and bafflement, not good vs evil) and C. M. Bowra (violent energy needed to break Experience). Conclude that both Lamb and Tyger are essential to one divine creation."
+      ]
+    },
+    {
+      "question": "And because I am happy & dance & sing, / They think they have done me no injury, / And are gone to praise God & his Priest & King, / Who make up a heaven of our misery. (Identify, contextualise and critically comment)",
+      "type": "RTC",
+      "timesAsked": 2,
+      "openingLine": "These closing lines are from William Blake's 'The Chimney Sweeper' in Songs of Experience (1794). Here, a disillusioned (clear-eyed) child labourer exposes the hypocrisy of his parents, the Church, and the State.",
+      "mustQuote": [
+        "happy & dance & sing",
+        "God & his Priest & King",
+        "make up a heaven of our misery"
+      ],
+      "plan": [
+        "IDENTIFY: 'The Chimney Sweeper' (Songs of Experience, 1794) by William Blake.",
+        "CONTEXT: Spoken by a soot-covered boy in the snow answering an adult who asked where his parents are.",
+        "MEANING: His parents mistake his resilience ('dance & sing') for happiness. They go to praise God, Priest, and King—whose 'heaven' is built on children's pain.",
+        "COMMENT: (1) Contrast with Tom Dacre's dream in 1789; (2) Capitalized 'Priest & King' indicting Church-State power. (3) Paradox of 'heaven of our misery'; (4) ABAB rhyme and bitter clarity."
+      ]
+    },
+    {
+      "question": "Tyger! Tyger! Burning bright / In the forests of the night / What immortal hand or eye / Could frame thy fearful symmetry? / In what distant deeps or skies / Burnt the fire of thine eyes? / On what wings dare he aspire? / What the hand dare seize the fire?",
+      "type": "RTC",
+      "timesAsked": 1,
+      "openingLine": "These opening two stanzas of William Blake's 'The Tyger' (Songs of Experience, 1794) capture an awestruck speaker confronting the terrifying energy of divine creation.",
+      "mustQuote": [
+        "burning bright",
+        "forests of the night",
+        "fearful symmetry",
+        "dare sieze the fire"
+      ],
+      "plan": [
+        "IDENTIFY: Stanzas 1-2 of 'The Tyger' (Songs of Experience, 1794).",
+        "CONTEXT: Speaker stares at a glowing tiger in dark woods and questions its maker.",
+        "MEANING: Asks what immortal creator had the power and courage to forge such terrifying balance and fiery eyes.",
+        "COMMENT: (1) Chiaroscuro (light-dark contrast: 'burning bright' vs 'forests of the night'); (2) Oxymoron 'fearful symmetry' (the Sublime). (3) Allusions to Icarus ('wings') and Prometheus ('sieze the fire'). (4) Trochaic beat and note on PYQ spelling 'seize' vs Blake's 'sieze'."
+      ]
+    },
+    {
+      "question": "In what distant deeps or skies / Burnt the fire of thine eyes? / On what wings dare he aspire? / What the hand dare sieze the fire?",
+      "type": "RTC",
+      "timesAsked": 1,
+      "openingLine": "This second stanza of William Blake's 'The Tyger' (Songs of Experience, 1794) elevates the Creator into a daring mythological rebel who steals cosmic fire.",
+      "mustQuote": [
+        "distant deeps or skies",
+        "wings dare he aspire",
+        "dare sieze the fire"
+      ],
+      "plan": [
+        "IDENTIFY: Stanza 2 of 'The Tyger' (Songs of Experience, 1794).",
+        "CONTEXT: Follows the opening question about 'fearful symmetry'.",
+        "MEANING: Wonders whether the tiger's fierce eyes came from hellish depths or heaven, and who dared fly and seize that fire.",
+        "COMMENT: (1) 'Deeps or skies' refuses simple good/evil labels; (2) Icarus and Prometheus allusions; (3) Repetition of 'dare' emphasizes creative courage; (4) Represents Energy breaking Urizen's cautious Reason."
+      ]
+    },
+    {
+      "question": "What the hammer? what the chain, / In what furnace was thy brain? / What the anvil? what dread grasp. / Dare its deadly terrors clasp? / When the stars threw down their spears / And water'd heaven with their tears: / Did he smile his work to see? / Did he who made the Lamb make thee?",
+      "type": "RTC",
+      "timesAsked": 1,
+      "openingLine": "These fourth and fifth stanzas of William Blake's 'The Tyger' (Songs of Experience, 1794) shift from a blacksmith's cosmic forge to a deep theological shock.",
+      "mustQuote": [
+        "furnace was thy brain",
+        "stars threw down their spears",
+        "Did he who made the Lamb make thee?"
+      ],
+      "plan": [
+        "IDENTIFY: Stanzas 4-5 of 'The Tyger' (Songs of Experience, 1794).",
+        "CONTEXT: Climax of the speaker's interrogation of the tiger's maker.",
+        "MEANING: Imagines the tiger forged with hammer, anvil, and furnace while stars weep and surrender. Ends by asking if the Lamb's maker also made the Tyger.",
+        "COMMENT: (1) Blacksmith imagery (Los's forge / Industrial Revolution); (2) Plosive sounds and fragmented questions. (3) Stars throwing down spears (fallen angels / Urizen surrendering); (4) Central link to 'The Lamb'."
+      ]
+    },
+    {
+      "question": "He is called by thy name, / For he calls himself a Lamb. / He is meek, & he is mild; / He became a little child.",
+      "type": "RTC",
+      "timesAsked": 1,
+      "openingLine": "These lines from the second stanza of William Blake's 'The Lamb' (Songs of Innocence, 1789) reveal the gentle Christian identity of the Creator.",
+      "mustQuote": [
+        "calls himself a Lamb",
+        "meek & he is mild",
+        "became a little child"
+      ],
+      "plan": [
+        "IDENTIFY: Lines 13-16 of 'The Lamb' (Songs of Innocence, 1789).",
+        "CONTEXT: The child speaker answers his own question from stanza 1.",
+        "MEANING: The Creator is Jesus Christ, called the Lamb of God, who is gentle and took human form as a child.",
+        "COMMENT: (1) New Testament 'Lamb of God' symbolism; (2) Incarnation ('became a little child'); (3) Immanent, loving God vs Urizen; (4) Nursery-rhyme simplicity and contrast with 'The Tyger'."
+      ]
+    },
+    {
+      "question": "Attempt a comparative analysis of 'The Chimney Sweeper' (Songs of Innocence) and 'The Chimney Sweeper' (Songs of Experience) by William Blake.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "openingLine": "Blake's two 'Chimney Sweeper' poems tackle the same social horror—18th-century London child labour—through two radically different lenses: naive, comforting Innocence (1789) and bitter, clear-eyed Experience (1794).",
+      "mustQuote": [
+        "Could scarcely cry \"'weep! 'weep! 'weep! 'weep!\"",
+        "locked up in coffins of black",
+        "So if all do their duty, they need not fear harm.",
+        "A little black thing among the snow",
+        "God & his Priest & King, / Who make up a heaven of our misery."
+      ],
+      "plan": [
+        "Intro: Historical context (5-year-old sweeps, 14x9 chimneys) + two contrary states.",
+        "Speakers & Tone: 1789 speaker is matter-of-fact and comforts Tom Dacre; 1794 speaker is angry and answers an observer.",
+        "Role of Religion & Dreams: In 1789, Tom's Angel dream offers false comfort ('if he'd be a good boy'). In 1794, the dream is gone and 'God & his Priest & King' are openly indicted.",
+        "Form & Imagery: 6 AABB stanzas (nursery rhyme) vs 3 AABB/ABAB stanzas (compressed protest). Contrast 'lamb's back' & 'green plain' with 'black thing among the snow' & 'clothes of death'.",
+        "Conclusion: Both poems are radical protests—1789 uses dramatic irony, 1794 uses direct accusation."
+      ]
+    },
+    {
+      "question": "The Chimney Sweeper poems decisively locate Blake within the late eighteenth century tradition of art as radical politics. Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "openingLine": "Far from being harmless nursery rhymes, Blake's two 'Chimney Sweeper' poems are sharp political interventions. They attack child exploitation, class complacency (smug self-satisfaction), and the Church-State alliance in 1790s England.",
+      "mustQuote": [
+        "your chimneys I sweep & in soot I sleep",
+        "if he'd be a good boy",
+        "So if all do their duty, they need not fear harm.",
+        "God & his Priest & King, / Who make up a heaven of our misery."
+      ],
+      "plan": [
+        "Intro: Blake's 1790s radical circle (Thomas Paine, William Godwin, French Revolution) + art as social protest.",
+        "Indicting Middle-Class Complicity: 'your chimneys' forces comfortable readers to face their guilt.",
+        "Attack on Religious Conditioning: Critique of Jonas Hanway's Sunday school ideology ('be a good boy', 'do their duty') in the 1789 poem.",
+        "Direct Political Attack in 1794: 'Priest & King' and 'heaven of our misery' expose how ruling institutions profit from poverty.",
+        "Conclusion: Blake uses simple poetic forms as weapons for human freedom."
+      ]
+    },
+    {
+      "question": "With reference to William Blake's Songs of Innocence and Experience, comment how the poems in your course comment on the social conditions of England of that time.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "openingLine": "Behind the symbolic landscapes of Songs of Innocence and of Experience lies a fiercely realistic portrait of 18th-century England. Blake exposes a society scarred by child labour, urban poverty, and institutional hypocrisy.",
+      "mustQuote": [
+        "my father sold me",
+        "thousands of sweepers, Dick, Joe, Ned, & Jack",
+        "forests of the night",
+        "In what furnace was thy brain?",
+        "make up a heaven of our misery"
+      ],
+      "plan": [
+        "Intro: Industrial Revolution in London (poverty, coal smoke, child labour) + Blake's response.",
+        "Child Labour & Broken Families: Both 'Chimney Sweeper' poems show mothers dying and fathers selling children. Boys sleep in soot and die young ('coffins of black', 'clothes of death').",
+        "Industrial Imagery: 'The Tyger's 'furnace', 'hammer', 'chain', and 'anvil' reflect the fiery industrial age.",
+        "Institutional Neglect: Church ('gone up to the church to pray') and State ('Priest & King') ignore real suffering.",
+        "Conclusion: Blake's Songs link social reform to spiritual awakening."
+      ]
+    },
+    {
+      "question": "Discuss the symbolism of childhood as presented in William Blake's Songs of Innocence and Experience.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "openingLine": "William Blake was the first English Romantic poet to give childhood a mystical aura. He treated it not merely as an age of life, but as a spiritual state of vision threatened by corrupt adults.",
+      "mustQuote": [
+        "He became a little child: / I a child & thou a lamb",
+        "curled like a lamb's back",
+        "leaping, laughing they run",
+        "Because I was happy upon the heath... They clothed me in the clothes of death"
+      ],
+      "plan": [
+        "Intro: Childhood as both actual condition and spiritual state (SOL notes + Gleckner's triad: child, father, Christ).",
+        "Child as Divine Visionary ('The Lamb'): Intuitive faith, unity with Christ and nature.",
+        "Child as Victim & Comforter ('Chimney Sweeper', Innocence): Tom Dacre's lamb-like hair, innocent friendship, and dream-imagination.",
+        "Murdered Childhood ('Chimney Sweeper', Experience): 'clothes of death' and 'notes of woe' show adults crushing natural joy.",
+        "Conclusion: Contrast with Wordsworth (memory of childhood) — Blake writes from present anguish at childhood's betrayal."
+      ]
+    },
+    {
+      "question": "Blake's myth of man is integral to his poetic vision. Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "openingLine": "To escape the narrow limits of 18th-century rationalism (cold logic), William Blake invented a bold private mythology of the human soul. This 'myth of man' traces Albion (Universal Humanity) through contrary forces from Innocence and Experience to regeneration.",
+      "mustQuote": [
+        "He became a little child",
+        "What immortal hand or eye, / Could frame thy fearful symmetry?",
+        "When the stars threw down their spears",
+        "God & his Priest & King"
+      ],
+      "plan": [
+        "Intro: Why Blake created private symbols (dissatisfaction with institutional religion and Enlightenment; precursor to Yeats).",
+        "Albion & The Four Zoas: Albion falls when Urizen (cold Reason) splits from Los (Imagination/Christ), Luvah (Passion), and Tharmas (Instinct).",
+        "Innocence vs Experience as Myth of the Soul: 'The Lamb' (primal unity) vs 'The Tyger' (Energy breaking 'forests of the night').",
+        "Social & Spiritual Fall: In the 'Chimney Sweeper' poems, Urizenic institutions ('Priest & King') trap humanity in 'mind-forg'd' misery.",
+        "Conclusion: Redemption lies in re-integrating the divided human soul through Imagination ('Higher Innocence')."
+      ]
+    },
+    {
+      "question": "William Blake's poetry is a reaction to Enlightenment's privileging of reason over emotion and instinct. Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "openingLine": "Blake wrote against the clockwork universe of Newton, Locke, and Voltaire. His poetry dethrones cold Enlightenment Reason and restores Imagination, emotion, and instinct to the centre of human life.",
+      "mustQuote": [
+        "Little Lamb who made thee",
+        "What the hammer? what the chain, / In what furnace was thy brain?",
+        "Dare frame thy fearful symmetry?",
+        "make up a heaven of our misery"
+      ],
+      "plan": [
+        "Intro: Enlightenment rationalism (Locke, Newton, mechanical universe) vs Blake's 'double vision'.",
+        "Intuition over Logic ('The Lamb'): The child knows God through love and instinct, not philosophical proof.",
+        "Energy over Cold Reason ('The Tyger'): 14 unanswered questions defeat rational explanation; the tiger embodies fierce instinct and creative Energy.",
+        "Reason's Social Failure ('Chimney Sweeper' poems): Calculated charity and 'duty' (Hanway's rational discipline) justify child exploitation.",
+        "Conclusion: For Blake, 'the tigers of wrath are wiser than the horses of instruction'—only Imagination frees the human spirit."
+      ]
+    },
+    {
+      "question": "[Q7 Cross-Course] The tension between the sublime and the beautiful forms the core of Romantic poetry. Analyse with respect to any two poems in the course. (Also Q7: contemporary world, childhood & memory, poet as radical, imagination)",
+      "type": "Essay",
+      "timesAsked": 5,
+      "openingLine": "Across the Romantic syllabus, poets pair comforting beauty with terrifying grandeur. Nowhere is this clearer than in Blake's 'The Lamb' (Beautiful) and 'The Tyger' (Sublime), easily paired with Wordsworth or Shelley.",
+      "mustQuote": [
+        "Softest clothing wooly bright",
+        "fearful symmetry",
+        "make up a heaven of our misery"
+      ],
+      "plan": [
+        "Intro: Define Burke's Beautiful vs Sublime (or whichever Q7 theme is asked: radicalism, childhood, imagination, contemporary England).",
+        "Blake Section: Use 'The Lamb' for the Beautiful, Innocence, and Childhood, and 'The Tyger' for the Sublime, Energy, and Imagination. Use the 'Chimney Sweeper' poems for contemporary England and radical politics.",
+        "Second Poet Section: Pair with Wordsworth ('Tintern Abbey' for childhood/memory/sublime), Coleridge ('Kubla Khan' for imagination/sublime), or Shelley ('Ode to the West Wind' for radicalism/sublime).",
+        "Conclusion: Compare how both poets use Imagination to unite self, society, and nature."
+      ]
+    }
+  ],
+  "likelyQuestions": [
+    {
+      "question": "Explain how Blake uses irony in 'The Chimney Sweeper' (Songs of Innocence) and compare it with the direct protest of the Experience version.",
+      "why": "DU examiners love asking about the final line: 'So if all do their duty, they need not fear harm.' It is also a Check Your Progress question in the SOL notes.",
+      "plan": [
+        "Define dramatic irony: the child believes the moral, while the reader sees the adult betrayal.",
+        "Analyse Tom Dacre's dream and the Angel's conditional promise ('if he'd be a good boy').",
+        "Contrast with the 1794 poem's open anger at 'God & his Priest & King'."
+      ]
+    },
+    {
+      "question": "Discuss Blake's 'double vision' and use of Christian symbolism in 'The Lamb' and 'The Tyger'.",
+      "why": "SOL notes devote two whole sections (4 & 5) to Blake's 'vision' and unorthodox Christianity.",
+      "plan": [
+        "Define 'double vision' (seeing through the eye, not with it).",
+        "Show traditional yet warm Christian symbols in 'The Lamb' (Lamb of God, Good Shepherd, Incarnation).",
+        "Contrast with 'The Tyger' (stars throwing down spears, blacksmith God, challenging Urizen)."
+      ]
+    },
+    {
+      "question": "Why is 'The Tyger' structured as a series of unanswered questions? What does this reveal about the state of Experience?",
+      "why": "Directly asked in SOL Check Your Progress for 'The Tyger' (Q2) and fits DU's form-and-meaning essay style.",
+      "plan": [
+        "Count and group the 14 questions (origin, forge, cosmic reaction, Lamb comparison).",
+        "Compare with 'The Lamb' where questions are immediately answered.",
+        "Cite D. W. Harding: unanswered questions create awe, bafflement, and respect for mystery."
+      ]
+    },
+    {
+      "question": "Comment on the imagery of fire, metal, and the blacksmith's forge in 'The Tyger'.",
+      "why": "Stanzas 2-4 have appeared in RTCs twice; an essay on forge imagery is a natural next step.",
+      "plan": [
+        "Trace the extended metaphor: 'burning bright', 'fire of thine eyes', 'hammer', 'chain', 'furnace', 'anvil'.",
+        "Link to Los (Blake's blacksmith of Imagination) and Prometheus.",
+        "Link to Industrial Revolution furnaces and the terrifying energy of creation."
+      ]
+    },
+    {
+      "question": "In what ways is William Blake a 'Pre-Romantic' poet who anticipates Wordsworth and Coleridge?",
+      "why": "Section 2 of the SOL notes spends 20+ paragraphs on Pre-Romanticism vs Neoclassicism.",
+      "plan": [
+        "Contrast Augustan reason, polished couplets, and city manners with Blake's simple diction and lyricism.",
+        "Highlight Blake's elevation of childhood, imagination, and sympathy for the poor/animals.",
+        "Note how Blake's symbolic nature differs from Wordsworth's nature-worship."
+      ]
+    },
+    {
+      "question": "Analyse the significance of colour imagery (black, white, green, fire) across the four Blake poems in your course.",
+      "why": "SOL study notes repeatedly highlight colour symbolism (black soot, white hair, snow, green plain, burning orange).",
+      "plan": [
+        "White & Green in Innocence: 'wooly bright', 'white hair', 'green plain' = purity and paradise.",
+        "Black in both Sweeper poems: 'coffins of black', 'little black thing', 'clothes of death' = industrial death.",
+        "Orange Fire in 'The Tyger': 'burning bright' against 'forests of the night' = revolutionary Energy."
+      ]
+    },
+    {
+      "question": "RTC Practice: 'When my mother died I was very young, / And my father sold me while yet my tongue / Could scarcely cry \"'weep! 'weep! 'weep! 'weep!\" / So your chimneys I sweep & in soot I sleep.'",
+      "why": "Stanza 1 of 'Chimney Sweeper' (Innocence) has not yet appeared as an RTC in these 8 papers—very high probability!",
+      "plan": [
+        "Identify: 'The Chimney Sweeper' (Songs of Innocence, 1789).",
+        "Explain the pun on ''weep!' and historical child labour.",
+        "Comment on the accusatory 'your chimneys' and matter-of-fact tone."
+      ]
+    },
+    {
+      "question": "RTC Practice: 'Tyger, Tyger burning bright, / In the forests of the night: / What immortal hand or eye, / Dare frame thy fearful symmetry?'",
+      "why": "Stanza 6 of 'The Tyger' tests whether students notice the crucial change from 'Could' to 'Dare'.",
+      "plan": [
+        "Identify: Final stanza of 'The Tyger' (Songs of Experience, 1794).",
+        "Highlight 'Could' (Stanza 1) -> 'Dare' (Stanza 6).",
+        "Comment on circular structure and unanswered awe."
+      ]
+    },
+    {
+      "question": "How does Blake's treatment of Nature differ from that of Wordsworth in Unit I?",
+      "why": "SOL Section 6 ('A Note on Blake and Nature') specifically contrasts Blake and Wordsworth—great for Unit I or Q7.",
+      "plan": [
+        "Wordsworth sees Nature first and finds spiritual meaning in it ('Tintern Abbey').",
+        "Blake sees the mental/spiritual symbol first and uses nature as a mirror of the mind.",
+        "Compare 'The Lamb's pastoral meadow with London's 'dark, satanic mills' and 'forests of the night'."
+      ]
+    },
+    {
+      "question": "Discuss Blake's critique of organized religion in 'The Chimney Sweeper' poems and 'The Tyger'.",
+      "why": "Combines the three most-asked poems around Blake's core theme of anti-clericalism vs true Christianity.",
+      "plan": [
+        "Distinguish true Christianity (Christ's love in 'The Lamb') from Urizenic religion.",
+        "Show how the Angel's promise in 1789 and 'Priest & King' in 1794 exploit the poor.",
+        "Show how 'The Tyger' challenges conventional, tidy ideas of a meek-only God."
+      ]
+    },
+    {
+      "question": "Short Note: Blake's concept of 'Contrary States of the Human Soul' (Innocence, Experience, and Organized Innocence).",
+      "why": "Part A frequently asks for a 10-mark short note on Blake's core philosophy instead of a second RTC.",
+      "plan": [
+        "Define 'contraries' from The Marriage of Heaven and Hell ('Without contraries is no progression'): not good vs evil, but necessary opposing forces.",
+        "Innocence ('The Lamb', 'Sweeper' 1789): spontaneous joy, trust, and closeness to God—but vulnerable and naive.",
+        "Experience ('The Tyger', 'Sweeper' 1794): awareness of power, cruelty, and institutional oppression, marked by fear and unanswered questions.",
+        "Conclude with 'Organized Innocence' (Higher Innocence): wisdom gained through Experience combined with renewed Imagination."
+      ]
+    },
+    {
+      "question": "Short Note: Dramatic irony and the Angel's promise in 'The Chimney Sweeper' (Songs of Innocence).",
+      "why": "Tests whether you notice the gap between the naive child narrator's words and Blake's radical political critique.",
+      "plan": [
+        "Explain dramatic irony: the 1789 speaker repeats 'if all do their duty, they need not fear harm' sincerely, while Blake and the reader see the cruel lie.",
+        "Analyse the Angel's promise ('if he'd be a good boy, / He'd have God for his father'): religion used to keep exploited children obedient.",
+        "Contrast Tom's 'happy & warm' feeling in the cold morning with the reality of 'coffins of black' (chimneys and early death).",
+        "Conclude that this irony anticipates the open anger of the 1794 Experience poem ('God & his Priest & King')."
+      ]
+    },
+    {
+      "question": "Blake's Songs of Innocence and of Experience are not merely about childhood; they are a radical critique of industrial capitalism and institutional religion. Discuss with reference to the poems in your course.",
+      "why": "Combines the PYQ focus on childhood symbolism with Blake's late-18th-century radicalism.",
+      "plan": [
+        "Intro: Blake's dual focus—using child speakers not for sentimental nostalgia, but to expose adult industrial and religious hypocrisy.",
+        "Childhood as Economic Commodity: 'My father sold me' in 'Sweeper' (1789) and 'coffins of black'—industrial London turns children into cheap labour.",
+        "Institutional Religion Exposed: The Angel's pacifying promise in 1789 vs 'God & his Priest & King' in 1794 making a 'heaven of our misery'.",
+        "'The Tyger' & Enlightenment/Authority: 'Forests of the night' (superstition, Church/State) and 'stars threw down their spears' (collapse of tyrannical Urizenic law).",
+        "Conclusion: Childhood in Blake is a lens of truth that judges a corrupt adult world."
+      ]
+    },
+    {
+      "question": "Compare the figure of the Creator in 'The Lamb' and 'The Tyger'. How does Blake use contrasting imagery and poetic form to challenge conventional Christian ideas of God?",
+      "why": "A fresh DU-style wording of the classic Lamb/Tyger comparison focusing specifically on theology and form.",
+      "plan": [
+        "Intro: Both poems ask 'who made thee?', yet they imagine radically different Creators—a gentle Shepherd vs a cosmic Blacksmith.",
+        "'The Lamb': Meek, mild, incarnate in a child; pastoral imagery ('stream', 'mead') and nursery-rhyme trochees/iambs (AABBCCDDAA) reflect certainty.",
+        "'The Tyger': Immortal blacksmith ('hammer', 'chain', 'furnace', 'anvil'); trochaic hammer-beats and 14 unanswered questions express awe and terror.",
+        "The Theological Challenge: Stanza 5 ('Did he who made the Lamb make thee?') forces readers to accept that one Creator made both gentleness and terrifying energy.",
+        "Conclusion: Blake rejects a tame, moralizing God in favour of a Creator who encompasses all contrary energies."
+      ]
+    },
+    {
+      "question": "In what ways do Blake's 'Chimney Sweeper' poems expose the complicity of family, Church, and State in the exploitation of the poor?",
+      "why": "Targets the specific triad of oppression ('father/mother', 'Priest', 'King') in both Sweeper poems.",
+      "plan": [
+        "Intro: Across 1789 and 1794, Blake traces child exploitation from the broken home to the altar and the throne.",
+        "Complicity of Family: 'My father sold me' (1789) and 'They are both gone up to the church to pray' (1794)—parents either sell children out of poverty or abandon them for pious appearances.",
+        "Complicity of the Church: The Angel's 'do their duty' (1789) pacifies the sweeps; 'God & his Priest' (1794) sanctifies their suffering.",
+        "Complicity of the State: 'King' (1794) and 'make a heaven of our misery'—political power profits from child labour while ignoring its victims.",
+        "Conclusion: Blake's paired poems turn private childhood grief into a public indictment of 18th-century Britain."
+      ]
+    }
+  ],
+  "modelAnswers": [
+    {
+      "question": "Examine Blake's 'The Lamb' and 'The Tyger' as portraying 'contrary states of the human soul.' How do these contrary states shape the narrator's perception of the creator?",
+      "type": "Essay",
+      "answer": "In 1794, William Blake combined his earlier Songs of Innocence (1789) with his darker Songs of Experience. He gave the combined book a revealing subtitle: 'Showing the Two Contrary States of the Human Soul.' Among all the paired poems, 'The Lamb' and 'The Tyger' form the clearest and most famous contrast. They do not show a simple fight between good and evil, or between a gentle God and a devil. Instead, they show how Innocence and Experience act as two different lenses.\n\nThrough these lenses, the human speaker imagines two radically different visions of the Creator.\n\nTo understand Blake's pairing, we must remember his famous rule from The Marriage of Heaven and Hell (1790): 'Without contraries is no progression.' Blake believed the human soul cannot grow through passive goodness alone. Like positive and negative poles in electricity, life needs both Reason and Energy, love and wrath, the Lamb and the Tyger. As critic C. M. Bowra notes, Innocence and Experience are 'contrasted elements in a single design.' Innocence is not merely childhood, and Experience is not merely adulthood. They are spiritual states that shape what the speaker notices, asks, and believes about God.\n\nJoseph Wicksteed calls this Blake's 'double vision,' where every image carries both surface beauty and deeper spiritual meaning.\n\nIn 'The Lamb,' the speaker is a young child addressing a real lamb in a sunny meadow. The poem's form mirrors this peaceful state of trust. It uses two ten-line stanzas in simple, musical AABB couplets, sounding like a nursery rhyme or children's hymn. The child opens with an affectionate question: 'Little Lamb who made thee / Dost thou know who made thee.' He then praises God's gentle gifts: life, food by the 'stream' and 'mead,' soft wool ('clothing of delight'), and a sweet voice.\n\nNature here is warm, safe, and welcoming. As Raymond Lister observes, Songs of Innocence offers 'happy evocations of the innocence and joys of childhood,' free from adult fear.\n\nBecause the speaker lives in Innocence, his perception of the Creator is intimate and completely free of doubt. His questions are rhetorical (asked not from uncertainty, but to celebrate faith). In stanza 2, he answers happily: 'Little Lamb I'll tell thee!' He reveals that the Creator is Jesus Christ, who 'calls himself a Lamb' and is 'meek & mild.' Crucially, Blake's Christ is not a distant judge on a high throne. Rather, 'He became a little child,' uniting the child, the lamb, and God in one circle of love.\n\nThe poem closes with a confident blessing: 'Little Lamb God bless thee.' This reflects what Northrop Frye calls Blake's imaginative 'vision,' where everything ordinary becomes sacred. Even the poem's soft 'l' and 'm' sounds create a gentle lullaby of pure trust.\n\n'The Tyger,' placed in Songs of Experience, shatters this peaceful certainty. The sunny meadow vanishes into the dark, terrifying 'forests of the night.' The speaker is no longer a trusting child, but an awestruck observer staring at a creature 'burning bright.' This sharp chiaroscuro (light-dark contrast) signals a world darkened by tyranny, ignorance, and industrial smoke. Even the verse changes completely. Instead of flowing pastoral couplets, 'The Tyger' uses heavy, hammering trochaic beats ('Tyger!\n\nTyger! Burning bright'). It sounds like a blacksmith's hammer striking iron.\n\nWhere 'The Lamb' asks two simple questions and answers them, 'The Tyger' asks fourteen questions and answers none. In Experience, the Creator is no longer a meek child or gentle shepherd. He is a daring cosmic rebel and muscular craftsman. The speaker imagines Him flying on wings like Icarus and seizing fire like Prometheus: 'What the hand, dare sieze the fire?' Stanza 4 turns God's workshop into an industrial forge filled with 'hammer,' 'chain,' 'furnace,' and 'anvil.' The speaker can only picture God through powerful human limbs—'immortal hand or eye,' 'dread grasp,' and 'dread feet.' Facing this sublime (terrifying yet awe-inspiring) energy, cold Enlightenment reason collapses.\n\nAt the poem's climax in stanza 5, the two contrary states collide directly. Even as the 'stars threw down their spears / And water'd heaven with their tears,' the speaker asks: 'Did he smile his work to see? / Did he who made the Lamb make thee?' Students often misread the Tyger as evil or Satanic, but DU critic D. W. Harding warns against this trap. Harding explains that the poem evokes 'awe, terror, admiration, near bafflement and attempted acceptance.' Similarly, Martin K. Nurmi calls the poem a dialectical (opposing-force) triumph uniting terror and divinity into 'fearful symmetry.' C. M. Bowra adds that to break the chains of Experience, Imagination needs fierce, revolutionary powers like the Tyger. In stanza 6, Blake changes only one word from stanza 1: 'Could frame' becomes 'Dare frame.' This shifts the focus from physical ability to bold creative courage, leaving the mystery open.\n\nUltimately, 'The Lamb' and 'The Tyger' prove that neither state alone tells the whole truth about God or humanity. Innocence perceives a loving, immanent (indwelling) Creator who nurtures life with tenderness. Experience perceives a terrifying, energetic Creator who forges revolutionary power in fire. Yet the same divine hand made both.\n\nAs H. J. C. Grierson notes, Blake's poetry strives to harmonize life's painful opposites rather than deny them. Through this bold pairing, Blake urges the reader to move beyond naive trust and fearful doubt toward 'Higher Innocence.' Only by embracing both the Lamb's love and the Tyger's fierce energy can the human soul truly progress.",
+      "wordCount": 898
+    },
+    {
+      "question": "Attempt a comparative analysis of 'The Chimney Sweeper' (Songs of Innocence) and 'The Chimney Sweeper' (Songs of Experience) by William Blake.",
+      "type": "Essay",
+      "answer": "In late eighteenth-century England, chimneys were cleaned by 'climbing boys'—poor children as young as five years old. Sold by desperate parents to master sweeps, they crawled up narrow, soot-choked flues (chimney pipes) and slept on bags of soot. Many suffered stunted growth, burns, and fatal lung disease before reaching adulthood. William Blake wrote two poems titled 'The Chimney Sweeper'—one in Songs of Innocence (1789) and one in Songs of Experience (1794).\n\nTogether, they expose this social horror through two opposite states of the human soul. The 1789 poem relies on naive, comforting Innocence and sharp dramatic irony. The 1794 poem strips away all comfort, speaking with the bitter clarity of Experience.\n\nIn the Songs of Innocence poem, the speaker is a young sweep who tells his tragedy in a calm, matter-of-fact voice. He explains that his mother died and his father sold him before he could even say 'sweep': 'Could scarcely cry \"'weep! 'weep! 'weep!\n\n'weep!\"' That repeated word is a heartbreaking pun. It mimics the street-cry of chimney sweeps while literally meaning 'weep' (cry). When the speaker says, 'So your chimneys I sweep & in soot I sleep,' the word 'your' points straight at middle-class readers. Blake forces comfortable society to admit its own guilt.\n\nThe simple AABB nursery-rhyme rhythm makes this quiet confession even more disturbing.\n\nDespite this cruelty, the 1789 speaker keeps the gentle spirit of Innocence. When a new boy, Tom Dacre, cries because his curly hair is shaved off, the speaker comforts him tenderly. He compares Tom's curls to a 'lamb's back,' linking the boy to Christ, the innocent victim. He tells Tom that a bare head keeps soot from spoiling his white hair.\n\nThat night, Tom dreams that thousands of sweeps—'Dick, Joe, Ned, & Jack'—are locked in 'coffins of black.' Using ordinary English names reminds readers that thousands of real London boys shared this fate. These black coffins symbolize both narrow, suffocating chimneys and early death. Then an Angel arrives with a 'bright key,' unlocks the coffins, and lets the boys run on green plains and shine in the sun.\n\nYet here Blake plants his sharpest political sting. The Angel tells Tom that 'if he'd be a good boy, / He'd have God for his father & never want joy.' In 1785, reformer Jonas Hanway urged teaching chimney sweeps religion so they would stay obedient and accept 'their duty.' Blake mocks this exact religious conditioning. Tom wakes up in the freezing dark feeling 'happy & warm' because of his dream, even though nothing in his brutal life has changed. He picks up his 'bags & their brushes' and goes back to dangerous work.\n\nThe final line—'So if all do their duty, they need not fear harm'—drips with dramatic irony. The children believe this promise innocently, while readers know the boys remain in mortal harm.\n\nFive years later, in Songs of Experience (1794), Blake strips away the dream, the Angel, and every trace of false comfort. The poem shrinks from six flowing AABB stanzas to three tight, stinging stanzas. Instead of a sweep narrating his own story, an adult observer meets 'A little black thing among the snow' crying ''weep! 'weep!' in 'notes of woe.' The stark chiaroscuro (black-and-white contrast) of soot against snow shocks the eye.\n\nCalling the child a 'thing' shows how industrial labour strips away his humanity. When asked where his parents are, the boy replies flatly: 'They are both gone up to the church to pray.' They worship God in warm pews while leaving their child to freeze.\n\nUnlike the Innocence poem, where Tom's weeping turns into dream-joy, this sweep's cries stay 'notes of woe.' In stanza 2, he diagnoses how adults crushed his natural childhood. Because he was once 'happy upon the heath' and smiled in the snow, his parents punished his joy. They dressed him in 'the clothes of death' (black sweep's rags like burial shrouds) and taught him sorrow. As critic Robert F. Gleckner notes, Blake uses the child and the father to map the clash between Innocence and corrupt authority.\n\nBoth speakers are children, proving that Experience is a state of disillusionment (seeing through lies), not simply growing older.\n\nIn the final stanza, the Experience sweep names the exact machinery of oppression. Because his natural spirit still makes him 'dance & sing,' his parents convince themselves they have done 'no injury.' They then march off to praise 'God & his Priest & King, / Who make up a heaven of our misery.' Blake capitalizes 'Priest & King' to indict the unholy alliance of Church and State. The closing paradox—building a 'heaven' out of children's 'misery'—replaces the 1789 poem's quiet irony with open political fury. As C. M. Bowra observes, harsh Experience turns Blake's gentle piper into an angry social rebel.\n\nTaken together, the two 'Chimney Sweeper' poems show Blake's genius as a radical artist of the 1790s. In Innocence, he exposes how false religious promises bribe oppressed children into accepting suffering. In Experience, he lets the child speak the bitter truth directly to Church, State, and family. Using nursery-rhyme simplicity, both poems attack child labour and class hypocrisy.\n\nBoth poems also share a fierce compassion for working-class children robbed of their youth. Blake proves that true Christianity means freeing suffering children on earth, not promising them a distant heaven.",
+      "wordCount": 882
+    },
+    {
+      "question": "Tyger! Tyger! Burning bright / In the forests of the night / What immortal hand or eye / Could frame thy fearful symmetry? / In what distant deeps or skies / Burnt the fire of thine eyes? / On what wings dare he aspire? / What the hand dare seize the fire?",
+      "type": "RTC",
+      "answer": "IDENTIFY: These opening two stanzas are from William Blake's 'The Tyger,' published in Songs of Experience (1794).\n\nCONTEXT: Blake paired Songs of Innocence (1789) with Songs of Experience (1794) to show 'two contrary states of the human soul.' After the gentle, trusting faith of 'The Lamb,' Blake introduces 'The Tyger' to confront the fierce, terrifying side of divine creation. Writing in the revolutionary 1790s, he also uses the tiger to symbolize fiery energy breaking oppressive laws.\n\nMEANING: The speaker addresses a glowing tiger burning like fire inside the dark 'forests of the night.' He asks what immortal creator had the power to shape such terrifying balance ('fearful symmetry'). He then wonders whether the tiger's fiery eyes were forged in hellish depths or heavenly skies. Finally, he asks what daring creator risked flying on wings to seize that cosmic fire.\n\nCOMMENT: (1) Visual Contrast: 'Burning bright' against 'the forests of the night' creates sharp chiaroscuro (light-dark contrast). The glowing tiger stands for creative Energy cutting through dark ignorance, superstition, and oppressive institutions. Blake's fiery colour also recalls the furnaces of Los, his mythic symbol of Imagination. (2) The Sublime: The oxymoron 'fearful symmetry' unites terror and beauty in one phrase.\n\nIt captures Edmund Burke's idea of the Sublime—power so vast that it fills us with awe and wonder.\n\n(3) Mythic Allusions: 'On what wings' recalls the Greek myth of Icarus, who flew too close to the sun. 'Dare seize the fire' alludes to Prometheus stealing fire from the gods for humanity. (Note: Blake's original plate spells it 'sieze,' though DU PYQs modernize it to 'seize.') Repeating 'dare' stresses bold creative courage over cautious Enlightenment reason. (4) Rhythm and Tone: Heavy trochaic beats ('Tyger!\n\nTyger!') mimic a blacksmith's hammer striking iron. As critic D. W. Harding notes, these unanswered questions evoke 'awe, terror, admiration, near bafflement' rather than simple good-vs-evil morality.\n\nCONCLUSION: These stanzas launch the central mystery of Experience. Blake celebrates fearless creative Energy that shatters the limits of cold, timid reason, preparing the way for 'Higher Innocence.'",
+      "wordCount": 337
+    },
+    {
+      "question": "And because I am happy & dance & sing, / They think they have done me no injury, / And are gone to praise God & his Priest & King, / Who make up a heaven of our misery.",
+      "type": "RTC",
+      "answer": "IDENTIFY: These closing lines form the final stanza of William Blake's 'The Chimney Sweeper,' published in Songs of Experience (1794).\n\nCONTEXT: An adult observer has just spotted a soot-covered child ('a little black thing') crying in the winter snow. The boy reveals that his parents have gone up to church to pray. Earlier, they punished his natural joy on the heath by dressing him in 'clothes of death' and forcing him into brutal child labour.\n\nMEANING: The boy explains that because his resilient spirit still makes him 'dance & sing,' his parents fool themselves. They convince themselves they have done him 'no injury.' Freed from guilt, they go off to praise God, the Priest, and the King. Together, these ruling powers build their comfortable 'heaven' directly out of poor children's 'misery.'\n\nCOMMENT: (1) Loss of Illusion: Unlike Tom Dacre in the 1789 Innocence version, this boy has no comforting Angel dream. He sees through the lie that quiet obedience will save poor children from harm. (2) Church and State Indicted: Capitalizing 'God & his Priest & King' targets the unholy alliance of institutional religion and monarchy. Blake shows how both powers profit from the suffering of working-class families.\n\n(3) Devastating Paradox: 'Make up a heaven of our misery' exposes a cruel social truth. The comfort of the rich and pious depends directly on exploiting helpless children. (4) Form and Tone: Tight ABAB rhyme and plain, blunt words ('injury,' 'misery') land like a courtroom verdict. Where the 1789 poem used quiet dramatic irony ('if all do their duty'), this stanza speaks with open political fury.\n\nAs critic C. M. Bowra notes, harsh Experience turns Blake from a gentle piper into an angry rebel.\n\nCONCLUSION: This closing stanza stands as one of Blake's fiercest attacks on child labour and religious hypocrisy. Unlike Wordsworth's nostalgic view of childhood, Blake writes from urgent present-tense anger. This stanza proves how Blake turned simple song forms into sharp weapons of radical social protest.",
+      "wordCount": 327
+    }
+  ],
+  "examTips": [
+    "Memory Hook #1 — 'Traffic Light of the Soul': Green = Innocence (trusting, joyful, naive). Red = Experience (stopped by pain, anger, and laws). Gold = Higher Innocence (wisdom + imagination).",
+    "Memory Hook #2 — 'LAMB vs TYGER = A vs Q': 'The Lamb' gives Answers (child says 'I'll tell thee'). 'The Tyger' gives Questions (14 unanswered questions).",
+    "Memory Hook #3 — 'COFFIN vs SNOW': 1789 Chimney Sweeper = Tom Dacre + Dream + 'coffins of black' + Irony ('do their duty'). 1794 Chimney Sweeper = Black thing in Snow + No dream + Angry truth ('Priest & King').",
+    "Memory Hook #4 — 'URI-ZEN vs LOS': Urizen = 'You Reason' (cold, rigid rules, Old Testament tyrant). Los = 'Loss of limits' / Sun backwards (Sol) = fiery Imagination & the Poet-Prophet.",
+    "Memory Hook #5 — 'B-S-C' for 'The Tyger' Stanza 6: Blake changes only ONE word from Stanza 1—'Could' becomes 'Dare' (Ability -> Courage).",
+    "Spelling & PYQ Trap: Blake's original plates spell 'Tyger', 'sieze' (in PYQ III Paper 1 Q1b), and '&'. SOL notes modernize 'sieze' to 'seize' and '&' to 'and' in 'The Chimney Sweeper' (Experience). Both are accepted in DU exams, but noting Blake's original spelling impresses examiners!",
+    "Biggest Exam Trap: Never write that 'The Tyger' is about 'good vs evil' or that the tiger is the devil. DU examiners expect D. W. Harding & SOL's view: the tiger is awe-inspiring divine Energy, NOT evil.",
+    "Topper's RTC Secret: Always include all 5 steps (IDENTIFY -> CONTEXT -> MEANING -> 4 numbered COMMENT points -> CONCLUSION). Quote 2-3 short phrases back from the extract in your COMMENT."
+  ],
+  "quiz": [
+    {
+      "q": "In what year was the combined edition of Songs of Innocence and of Experience published?",
+      "options": [
+        "1789",
+        "1794",
+        "1798",
+        "1802"
+      ],
+      "answer": 1,
+      "explain": "Songs of Innocence came out in 1789, and the combined Songs of Innocence and of Experience was published in 1794.",
+      "topic": "Basics",
+      "level": "easy"
+    },
+    {
+      "q": "What is the full subtitle of Blake's 1794 collection?",
+      "options": [
+        "Visions of London and Eternity",
+        "Poems of Childhood and Adulthood",
+        "Showing the Two Contrary States of the Human Soul",
+        "Songs of Nature and Reason"
+      ],
+      "answer": 2,
+      "explain": "The subtitle is 'Showing the Two Contrary States of the Human Soul.'",
+      "topic": "Basics",
+      "level": "easy"
+    },
+    {
+      "q": "Which major historical event occurred in 1789, the same year Songs of Innocence was published?",
+      "options": [
+        "The Industrial Act of 1875",
+        "The Battle of Waterloo",
+        "The American Revolution",
+        "The French Revolution"
+      ],
+      "answer": 3,
+      "explain": "The French Revolution broke out in 1789, deeply inspiring Blake.",
+      "topic": "Context",
+      "level": "easy"
+    },
+    {
+      "q": "What printing method did Blake invent (with help he claimed came from his dead brother Robert in a vision)?",
+      "options": [
+        "Illuminated Printing",
+        "Woodblock Stamping",
+        "Movable Type",
+        "Lithography"
+      ],
+      "answer": 0,
+      "explain": "Blake invented Illuminated Printing—relief etching text and illustrations together on copper plates, then hand-colouring them.",
+      "topic": "Author",
+      "level": "medium"
+    },
+    {
+      "q": "In Blake's famous quote from The Marriage of Heaven and Hell, what is necessary for 'progression'?",
+      "options": [
+        "Reason",
+        "Obedience",
+        "Contraries",
+        "Silence"
+      ],
+      "answer": 2,
+      "explain": "'Without contraries is no progression. Attraction and Repulsion, Reason and Energy, Love and Hate are necessary to Human existence.'",
+      "topic": "Big Ideas",
+      "level": "easy"
+    },
+    {
+      "q": "Who is Urizen in Blake's private mythology?",
+      "options": [
+        "The Good Shepherd",
+        "The figure of Imagination",
+        "The false God of cold Reason and tyrannical laws",
+        "The Angel who frees Tom Dacre"
+      ],
+      "answer": 2,
+      "explain": "Urizen represents cold Enlightenment Reason, 'Thou shalt not' prohibitions, and institutional tyranny.",
+      "topic": "Big Ideas",
+      "level": "medium"
+    },
+    {
+      "q": "Which figure in Blake's mythology represents Imagination and is linked to Jesus Christ?",
+      "options": [
+        "Los",
+        "Luvah",
+        "Urizen",
+        "Tharmas"
+      ],
+      "answer": 0,
+      "explain": "Los represents Imagination and the Poet-Prophet, linked to Jesus Christ as Divine Imagination.",
+      "topic": "Big Ideas",
+      "level": "medium"
+    },
+    {
+      "q": "Which 18th-century thinkers did Blake attack for reducing the universe to a mechanical clockwork?",
+      "options": [
+        "Newton, Locke, and Voltaire",
+        "Shakespeare and Spenser",
+        "Paine and Godwin",
+        "Wordsworth and Coleridge"
+      ],
+      "answer": 0,
+      "explain": "Blake denounced Newton's analytics, Locke's empiricism, and Voltaire's skepticism for elevating cold Reason.",
+      "topic": "Context",
+      "level": "medium"
+    },
+    {
+      "q": "What did Blake mean by 'double vision'?",
+      "options": [
+        "Seeing blurry images due to engraving",
+        "Seeing spiritual/symbolic truth through the physical eye",
+        "Writing two poems on the same page",
+        "Supporting both King and Parliament"
+      ],
+      "answer": 1,
+      "explain": "Double vision means seeing 'not with, but through the eye'—perceiving eternal/symbolic meaning behind physical objects.",
+      "topic": "Big Ideas",
+      "level": "medium"
+    },
+    {
+      "q": "Who is the speaker of 'The Lamb'?",
+      "options": [
+        "A priest",
+        "An adult piper",
+        "An innocent child",
+        "A chimney sweeper"
+      ],
+      "answer": 2,
+      "explain": "The speaker is an innocent child ('I a child & thou a lamb') talking to a real lamb.",
+      "topic": "The Lamb",
+      "level": "easy"
+    },
+    {
+      "q": "What does 'mead' mean in 'By the stream & o'er the mead' ('The Lamb')?",
+      "options": [
+        "Mountain",
+        "Middle",
+        "Honey wine",
+        "Meadow"
+      ],
+      "answer": 3,
+      "explain": "'Mead' is poetic shorthand for meadow.",
+      "topic": "The Lamb",
+      "level": "easy"
+    },
+    {
+      "q": "What does 'clothing of delight' refer to in 'The Lamb'?",
+      "options": [
+        "The lamb's soft, bright wool",
+        "Angel wings",
+        "Green grass",
+        "The child's Sunday clothes"
+      ],
+      "answer": 0,
+      "explain": "It is a metaphor/transferred epithet for the lamb's soft, wooly coat.",
+      "topic": "The Lamb",
+      "level": "easy"
+    },
+    {
+      "q": "How does the child answer his own question in Stanza 2 of 'The Lamb'?",
+      "options": [
+        "He says the lamb has no maker",
+        "He identifies the Creator as Jesus Christ, who calls himself a Lamb",
+        "He says a blacksmith made it",
+        "He leaves the question unanswered"
+      ],
+      "answer": 1,
+      "explain": "He joyfully answers 'Little Lamb I'll tell thee,' identifying Christ as the meek Creator who became a little child.",
+      "topic": "The Lamb",
+      "level": "easy"
+    },
+    {
+      "q": "According to the SOL notes, what is Blake's emphasis in 'He became a little child' ('The Lamb')?",
+      "options": [
+        "Christ as an old man",
+        "Christ as a strict judge",
+        "Christ the infant—uniting child, lamb, and God",
+        "Christ as a rebel soldier"
+      ],
+      "answer": 2,
+      "explain": "Blake focuses on the infant Jesus (the Incarnation), uniting child, lamb, and Christ in a sacramental view of life.",
+      "topic": "The Lamb",
+      "level": "medium"
+    },
+    {
+      "q": "How does 'The Lamb' differ from Isaac Watts's 18th-century children's hymns?",
+      "options": [
+        "Blake writes in Latin",
+        "Blake attacks the lamb",
+        "Blake uses no rhyme",
+        "Blake avoids preachy moralizing and fear of sin"
+      ],
+      "answer": 3,
+      "explain": "While borrowing the simple hymn framework, Blake replaces complacent moralizing with pure joy and unity.",
+      "topic": "The Lamb",
+      "level": "hard"
+    },
+    {
+      "q": "How many unanswered questions appear in 'The Tyger'?",
+      "options": [
+        "6",
+        "14",
+        "24",
+        "2"
+      ],
+      "answer": 1,
+      "explain": "The poem is structured as a relentless series of 14 unanswered questions.",
+      "topic": "The Tyger",
+      "level": "medium"
+    },
+    {
+      "q": "What does 'fearful symmetry' mean in 'The Tyger'?",
+      "options": [
+        "An ugly, crooked body",
+        "An oxymoron combining terror and balanced beauty (the Sublime)",
+        "A mathematical equation",
+        "The stripes on a zebra"
+      ],
+      "answer": 1,
+      "explain": "'Fearful symmetry' captures the Burkean sublime: terrifying power combined with exquisite proportion.",
+      "topic": "The Tyger",
+      "level": "easy"
+    },
+    {
+      "q": "In 'The Tyger', what do 'the forests of the night' symbolize?",
+      "options": [
+        "The Garden of Eden",
+        "A pleasant picnic spot",
+        "Ignorance, superstition, and oppressive Church/State institutions",
+        "Wordsworth's Lake District"
+      ],
+      "answer": 2,
+      "explain": "SOL notes identify 'forests of the night' with ignorance, repression, superstition, and Church/State.",
+      "topic": "The Tyger",
+      "level": "medium"
+    },
+    {
+      "q": "Which two Greek myths are alluded to in Stanza 2 of 'The Tyger' ('wings' and 'seize the fire')?",
+      "options": [
+        "Orpheus and Eurydice",
+        "Achilles and Hector",
+        "Apollo and Daphne",
+        "Icarus and Prometheus"
+      ],
+      "answer": 3,
+      "explain": "Icarus dared to fly on wings, and Prometheus dared to steal/seize fire from heaven.",
+      "topic": "The Tyger",
+      "level": "medium"
+    },
+    {
+      "q": "What extended metaphor dominates Stanza 4 of 'The Tyger' ('hammer', 'chain', 'furnace', 'anvil')?",
+      "options": [
+        "A blacksmith's forge",
+        "A sailing ship",
+        "A courtroom trial",
+        "A shepherd tending sheep"
+      ],
+      "answer": 0,
+      "explain": "The creator is imagined as a cosmic blacksmith forging the tiger's brain in fire.",
+      "topic": "The Tyger",
+      "level": "easy"
+    },
+    {
+      "q": "What is the ONLY word changed between Stanza 1 and Stanza 6 of 'The Tyger'?",
+      "options": [
+        "'Tyger' becomes 'Lion'",
+        "'Bright' becomes 'Dark'",
+        "'Could' becomes 'Dare'",
+        "'Immortal' becomes 'Mortal'"
+      ],
+      "answer": 2,
+      "explain": "'Could frame thy fearful symmetry?' (line 4) becomes 'Dare frame thy fearful symmetry?' (line 24).",
+      "topic": "The Tyger",
+      "level": "easy"
+    },
+    {
+      "q": "Why does D. W. Harding reject reading 'The Tyger' as a simple battle between good and evil?",
+      "options": [
+        "Because the poem was written for children",
+        "Because the tiger is actually a lamb",
+        "Because the poem affirms awe, terror, admiration, and mystery at fierce divine power",
+        "Because Blake hated tigers"
+      ],
+      "answer": 2,
+      "explain": "Harding argues the poem lets us feel awe, terror, and admiration at fierce strength as part of creation, not a simple good-vs-evil allegory.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "In Blake's symbolism, what does the Tyger represent?",
+      "options": [
+        "Cold Enlightenment Reason",
+        "Passive obedience",
+        "Evil and sin",
+        "Creative Energy and revolutionary wrath needed to break mental chains"
+      ],
+      "answer": 3,
+      "explain": "The Tyger symbolizes Energy and imaginative power ('tigers of wrath are wiser than the horses of instruction').",
+      "topic": "The Tyger",
+      "level": "medium"
+    },
+    {
+      "q": "What do 'the stars threw down their spears / And water'd heaven with their tears' allude to?",
+      "options": [
+        "Fallen angels / cold rational forces surrendering at the tiger's birth",
+        "Roman soldiers",
+        "Christmas Eve",
+        "A rainstorm in London"
+      ],
+      "answer": 0,
+      "explain": "Critics link it to Lucifer's rebel angels (or Urizenic forces of reason) surrendering and weeping.",
+      "topic": "The Tyger",
+      "level": "hard"
+    },
+    {
+      "q": "What is the dominant metre of 'The Tyger'?",
+      "options": [
+        "Iambic pentameter",
+        "Trochaic tetrameter (catalectic)",
+        "Spenserian stanza",
+        "Blank verse"
+      ],
+      "answer": 1,
+      "explain": "Driving trochaic tetrameter ('TY-ger TY-ger BUR-ning BRIGHT') mimics a hammer hitting an anvil.",
+      "topic": "Form",
+      "level": "medium"
+    },
+    {
+      "q": "In 'The Chimney Sweeper' (Innocence), why does the speaker cry ''weep! 'weep! 'weep! 'weep!'?",
+      "options": [
+        "He is scared of the dark",
+        "He is singing a happy song",
+        "He is too young to pronounce 'sweep', and it puns on weeping",
+        "He is calling his mother"
+      ],
+      "answer": 2,
+      "explain": "His toddler lisp turns 'sweep' into ''weep', creating a heartbreaking pun on crying.",
+      "topic": "Sweeper (Innocence)",
+      "level": "easy"
+    },
+    {
+      "q": "Why was Tom Dacre's hair shaved in 'The Chimney Sweeper' (Innocence)?",
+      "options": [
+        "Because he had a fever",
+        "To look like a soldier",
+        "As a religious vow",
+        "To prevent chimney soot from sticking to his hair"
+      ],
+      "answer": 3,
+      "explain": "Master sweeps shaved boys' heads so soot wouldn't clog or cling to their hair.",
+      "topic": "Sweeper (Innocence)",
+      "level": "easy"
+    },
+    {
+      "q": "What simile is used to describe Tom Dacre's curly hair before it is shaved?",
+      "options": [
+        "Like a lamb's back",
+        "Like winter snow",
+        "Like dark clouds",
+        "Like golden straw"
+      ],
+      "answer": 0,
+      "explain": "'That curled like a lamb's back'—linking Tom to Christ the sacrificial lamb.",
+      "topic": "Sweeper (Innocence)",
+      "level": "easy"
+    },
+    {
+      "q": "What do 'coffins of black' symbolize in Tom Dacre's dream?",
+      "options": [
+        "Treasure chests",
+        "Narrow, soot-filled chimneys and premature death",
+        "Church pews",
+        "School desks"
+      ],
+      "answer": 1,
+      "explain": "The dark, tight chimneys resembled coffins, and many sweeps died young of suffocation or cancer.",
+      "topic": "Sweeper (Innocence)",
+      "level": "easy"
+    },
+    {
+      "q": "What historical event from the sweeps' real lives inspires Tom's dream of washing in a river?",
+      "options": [
+        "Swimming lessons at school",
+        "A summer vacation",
+        "Their rare weekly bath in the river",
+        "A church baptism"
+      ],
+      "answer": 2,
+      "explain": "SOL notes explain that sweeps were taken to the river once a week to wash—their only pleasant moment.",
+      "topic": "Sweeper (Innocence)",
+      "level": "medium"
+    },
+    {
+      "q": "Who is the target of Blake's critique in the Angel's words ('if he'd be a good boy')?",
+      "options": [
+        "William Wordsworth",
+        "The chimney sweeps themselves",
+        "The French Revolutionaries",
+        "18th-century philanthropists/Church (like Jonas Hanway) using religion to keep poor children obedient"
+      ],
+      "answer": 3,
+      "explain": "Hanway's 1785 pamphlet urged Sunday schools to teach sweeps 'duty'; Blake exposes this as religious conditioning.",
+      "topic": "Sweeper (Innocence)",
+      "level": "hard"
+    },
+    {
+      "q": "Why is the final line of 'The Chimney Sweeper' (Innocence)—'So if all do their duty, they need not fear harm'—ironic?",
+      "options": [
+        "Because the boys ARE in grave harm, and parents/Church/society are NOT doing their duty",
+        "Because Tom didn't wake up",
+        "Because the morning was warm",
+        "Because the boys hate working"
+      ],
+      "answer": 0,
+      "explain": "Dramatic irony: the child believes the lie, while the reader sees the adults' betrayal.",
+      "topic": "Sweeper (Innocence)",
+      "level": "medium"
+    },
+    {
+      "q": "In 'The Chimney Sweeper' (Experience), how is the child first described?",
+      "options": [
+        "A happy boy on a hill",
+        "A little black thing among the snow",
+        "A sleeping angel",
+        "A tall young man"
+      ],
+      "answer": 1,
+      "explain": "Stark black-on-white contrast ('little black thing among the snow') shows child labour dehumanizing him.",
+      "topic": "Sweeper (Experience)",
+      "level": "easy"
+    },
+    {
+      "q": "Where are the Experience sweeper's parents when the observer asks about them?",
+      "options": [
+        "Sleeping at home",
+        "Working in a factory",
+        "Gone up to the church to pray",
+        "Dead in a graveyard"
+      ],
+      "answer": 2,
+      "explain": "'They are both gone up to the church to pray'—exposing their hypocritical piety.",
+      "topic": "Sweeper (Experience)",
+      "level": "easy"
+    },
+    {
+      "q": "What are 'the clothes of death' in 'The Chimney Sweeper' (Experience)?",
+      "options": [
+        "Winter coats",
+        "Angel robes",
+        "Fancy party suits",
+        "The black work-clothes of a chimney sweep"
+      ],
+      "answer": 3,
+      "explain": "Sweeps wore black so soot wouldn't show; Blake calls them 'clothes of death' to show the job kills childhood.",
+      "topic": "Sweeper (Experience)",
+      "level": "easy"
+    },
+    {
+      "q": "Who are the three capitalized powers indicted in the final stanza of 'The Chimney Sweeper' (Experience)?",
+      "options": [
+        "God, Priest, and King",
+        "Father, Mother, and Master",
+        "Locke, Newton, and Voltaire",
+        "Sun, Moon, and Stars"
+      ],
+      "answer": 0,
+      "explain": "'God & his Priest & King'—exposing the alliance of Church and State.",
+      "topic": "Sweeper (Experience)",
+      "level": "easy"
+    },
+    {
+      "q": "Why do the Experience sweeper's parents think they have done him 'no injury'?",
+      "options": [
+        "Because they pay him well",
+        "Because his natural resilience still makes him dance and sing",
+        "Because the Angel told them so",
+        "Because he never cries"
+      ],
+      "answer": 1,
+      "explain": "'And because I am happy & dance & sing, / They think they have done me no injury.'",
+      "topic": "Sweeper (Experience)",
+      "level": "medium"
+    },
+    {
+      "q": "How does the rhyme scheme of 'The Chimney Sweeper' (Experience) change after Stanza 1?",
+      "options": [
+        "It uses terza rima",
+        "From AABB to ABAB",
+        "From ABAB to blank verse",
+        "It stays AABB throughout"
+      ],
+      "answer": 1,
+      "explain": "Stanza 1 uses nursery-rhyme AABB; Stanzas 2-3 shift to adult alternating ABAB.",
+      "topic": "Form",
+      "level": "hard"
+    },
+    {
+      "q": "Which critic argued that Blake's poetry tries to harmonize life's painful opposites—childlike joy versus adult guilt and cramping inhibitions?",
+      "options": [
+        "D. W. Harding",
+        "H. J. C. Grierson",
+        "Northrop Frye",
+        "Martin K. Nurmi"
+      ],
+      "answer": 1,
+      "explain": "H. J. C. Grierson (cited in the SOL notes) describes Blake's poetry as harmonizing the painful antinomies between childhood joy and adult guilt/sorrow.",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "According to Robert F. Gleckner, what are the three central linked symbols in Blake's Songs?",
+      "options": [
+        "The child, the father, and Christ",
+        "The wolf, the lion, and the sheep",
+        "The city, the river, and the sea",
+        "Sun, Moon, and Earth"
+      ],
+      "answer": 0,
+      "explain": "Gleckner identifies child (Innocence), father (Experience), and Christ (Higher Innocence).",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "Which critic called Blake's Songs 'contrasted elements in a single design'?",
+      "options": [
+        "C. M. Bowra",
+        "D. W. Harding",
+        "Martin K. Nurmi",
+        "Jonas Hanway"
+      ],
+      "answer": 0,
+      "explain": "C. M. Bowra wrote that Innocence sets out an imaginative vision while Experience shows how life corrupts it.",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "How does Blake's approach to Nature differ from Wordsworth's?",
+      "options": [
+        "Blake never mentions cities",
+        "Blake sees the physical landscape first, then the symbol",
+        "Blake sees the mental/spiritual symbol first, then the natural object",
+        "Blake only writes about oceans"
+      ],
+      "answer": 2,
+      "explain": "SOL notes state Blake sees the symbol first and then the natural object—the reverse of Wordsworth.",
+      "topic": "Themes",
+      "level": "medium"
+    },
+    {
+      "q": "What does 'To see a World in a Grain of Sand' come from?",
+      "options": [
+        "The Lamb",
+        "Jerusalem",
+        "The Tyger",
+        "Auguries of Innocence"
+      ],
+      "answer": 3,
+      "explain": "It is the famous opening of Blake's 'Auguries of Innocence', quoted in SOL notes.",
+      "topic": "Big Ideas",
+      "level": "medium"
+    },
+    {
+      "q": "What was the standard width of a London chimney flue that young boys had to climb?",
+      "options": [
+        "14 by 9 inches",
+        "24 by 18 inches",
+        "5 by 5 feet",
+        "36 by 36 inches"
+      ],
+      "answer": 0,
+      "explain": "SOL notes mention the standard size was just 14x9 inches.",
+      "topic": "Context",
+      "level": "hard"
+    },
+    {
+      "q": "In what year did the British Parliament finally pass a law ending the use of climbing boys?",
+      "options": [
+        "1789",
+        "1794",
+        "1832",
+        "1875"
+      ],
+      "answer": 3,
+      "explain": "It took until 1875—nearly a century after Blake's 1789 poem—for Parliament to ban the practice.",
+      "topic": "Context",
+      "level": "hard"
+    },
+    {
+      "q": "Which radical writer of The Rights of Man (1791) was part of Blake's London circle?",
+      "options": [
+        "Isaac Watts",
+        "Edmund Burke",
+        "Thomas Paine",
+        "Samuel Johnson"
+      ],
+      "answer": 2,
+      "explain": "Blake associated with Thomas Paine, William Godwin, and Joseph Priestley in the 1790s.",
+      "topic": "Context",
+      "level": "medium"
+    },
+    {
+      "q": "What is the 'cardinal sin' in Blake's ethical system?",
+      "options": [
+        "Reading poetry",
+        "Living in London",
+        "Dancing on Sundays",
+        "'Hindering' oneself or another's natural energies and instincts"
+      ],
+      "answer": 3,
+      "explain": "Blake wrote that hindering another (through repression or 'Thou shalt not' laws) is the root of vice.",
+      "topic": "Big Ideas",
+      "level": "hard"
+    },
+    {
+      "q": "In 'The Lamb', what is the rhyme scheme of each 10-line stanza?",
+      "options": [
+        "AABBCCDDAA",
+        "ABBAABBA",
+        "AABBCCDDEE",
+        "ABABCDCDEE"
+      ],
+      "answer": 0,
+      "explain": "Each stanza frames 3 middle couplets (BBCCDD) with the opening/closing refrain couplet (AA).",
+      "topic": "Form",
+      "level": "hard"
+    },
+    {
+      "q": "Which two Blake poems can best be paired to illustrate Edmund Burke's contrast of the Beautiful and the Sublime?",
+      "options": [
+        "The two Chimney Sweeper poems",
+        "'The Lamb' and 'The Tyger'",
+        "'The Sick Rose' and 'London'",
+        "'The Lamb' and 'Chimney Sweeper' (1789)"
+      ],
+      "answer": 1,
+      "explain": "'The Lamb' embodies the soft, comforting Beautiful; 'The Tyger' embodies the terrifying, awe-inspiring Sublime.",
+      "topic": "Themes",
+      "level": "medium"
+    },
+    {
+      "q": "How many times has 'And because I am happy & dance & sing...' appeared as an RTC in the 8 DU PYQ papers?",
+      "options": [
+        "4 times",
+        "0 times",
+        "1 time",
+        "2 times"
+      ],
+      "answer": 3,
+      "explain": "It appeared twice: PYQ II Paper 1 Q1(b) and PYQ II Paper 3 Q1(a).",
+      "topic": "PYQ",
+      "level": "medium"
+    },
+    {
+      "q": "What does 'art' mean in 'And what shoulder, & what art, / Could twist the sinews of thy heart?'",
+      "options": [
+        "Music",
+        "Deception",
+        "Painting on canvas",
+        "Craftsmanship / the skill of the ironsmith"
+      ],
+      "answer": 3,
+      "explain": "SOL Study Notes explain 'art' here means the craft of the ironsmith/artisan.",
+      "topic": "The Tyger",
+      "level": "medium"
+    },
+    {
+      "q": "In 'The Chimney Sweeper' (Innocence), why does Blake use real names like 'Dick, Joe, Ned, & Jack'?",
+      "options": [
+        "To show that thousands of real, ordinary English boys suffered this fate",
+        "They were famous kings",
+        "They were characters from Shakespeare",
+        "They were Blake's brothers"
+      ],
+      "answer": 0,
+      "explain": "Common English names turn a vague statistic ('thousands') into real, recognizable children.",
+      "topic": "Sweeper (Innocence)",
+      "level": "easy"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Songs of Innocence (year) vs Combined Edition (year)",
+      "back": "Innocence: 1789 (French Revolution). Combined Songs of Innocence and of Experience: 1794.",
+      "type": "basic"
+    },
+    {
+      "front": "Full subtitle of Songs of Innocence and of Experience",
+      "back": "Showing the Two Contrary States of the Human Soul.",
+      "type": "basic"
+    },
+    {
+      "front": "Blake's golden rule from The Marriage of Heaven and Hell",
+      "back": "'Without contraries is no progression.' (Reason & Energy, Lamb & Tyger).",
+      "type": "theme"
+    },
+    {
+      "front": "What are Blake's 'Three States' (Traffic Light hook)?",
+      "back": "Innocence (Green: naive trust), Experience (Red: pain & protest), Higher/Organized Innocence (Gold: wisdom + imagination).",
+      "type": "theme"
+    },
+    {
+      "front": "Who is Urizen?",
+      "back": "Blake's mythic figure for cold Enlightenment Reason, 'Thou shalt not' laws, and tyrannical religion.",
+      "type": "basic"
+    },
+    {
+      "front": "Who is Los?",
+      "back": "Blake's mythic figure for Imagination, the cosmic blacksmith, and the Poet-Prophet (linked to Christ).",
+      "type": "basic"
+    },
+    {
+      "front": "What is 'Double Vision'?",
+      "back": "Seeing 'not with, but through the eye'—perceiving spiritual/symbolic truth behind physical things.",
+      "type": "basic"
+    },
+    {
+      "front": "What is 'Illuminated Printing'?",
+      "back": "Blake's hand-engraved relief etching method (text + art on one copper plate, hand-coloured by Blake & Catherine).",
+      "type": "basic"
+    },
+    {
+      "front": "Identify: 'Little Lamb who made thee / Dost thou know who made thee'",
+      "back": "'The Lamb' (Songs of Innocence, 1789), Stanza 1, lines 1-2.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'Gave thee clothing of delight, / Softest clothing wooly bright;'",
+      "back": "'The Lamb' (1789), Stanza 1—metaphor for the lamb's soft wool.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'He is meek & he is mild, / He became a little child:'",
+      "back": "'The Lamb' (1789), Stanza 2—Christ's Incarnation, uniting child, lamb, and God (PYQ RTC!).",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'I a child & thou a lamb, / We are called by his name.'",
+      "back": "'The Lamb' (1789), Stanza 2—Blake's 'sacramental view of life' (unity of all creation).",
+      "type": "line"
+    },
+    {
+      "front": "What does 'mead' and 'vales' mean in 'The Lamb'?",
+      "back": "mead = meadow; vales = valleys.",
+      "type": "basic"
+    },
+    {
+      "front": "Rhyme scheme of 'The Lamb'",
+      "back": "AABBCCDDAA (each 10-line stanza framed by the refrain couplet).",
+      "type": "basic"
+    },
+    {
+      "front": "Identify: 'What immortal hand or eye, / Could frame thy fearful symmetry?'",
+      "back": "'The Tyger' (Songs of Experience, 1794), Stanza 1 (PYQ RTC!).",
+      "type": "line"
+    },
+    {
+      "front": "What is 'fearful symmetry'?",
+      "back": "An oxymoron uniting Burkean terror ('fearful') with balanced beauty ('symmetry')—the Sublime.",
+      "type": "theme"
+    },
+    {
+      "front": "What do 'the forests of the night' symbolize?",
+      "back": "Ignorance, superstition, and oppressive Church/State institutions.",
+      "type": "theme"
+    },
+    {
+      "front": "Identify: 'On what wings dare he aspire? / What the hand dare sieze the fire?'",
+      "back": "'The Tyger' (1794), Stanza 2—allusions to Icarus (wings) and Prometheus (fire) (PYQ RTC!).",
+      "type": "line"
+    },
+    {
+      "front": "Note on Blake's spelling in 'The Tyger' line 8",
+      "back": "Blake's plate & PYQ spell it 'sieze'; modern editions/SOL spell it 'seize'.",
+      "type": "basic"
+    },
+    {
+      "front": "Identify: 'What the hammer? what the chain, / In what furnace was thy brain?'",
+      "back": "'The Tyger' (1794), Stanza 4—blacksmith's forge metaphor (Los / Industrial Revolution) (PYQ RTC!).",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'When the stars threw down their spears / And water'd heaven with their tears:'",
+      "back": "'The Tyger' (1794), Stanza 5—allusion to fallen angels / Urizenic forces surrendering (PYQ RTC!).",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'Did he who made the Lamb make thee?'",
+      "back": "'The Tyger' (1794), Stanza 5—the central paradox linking Innocence and Experience.",
+      "type": "line"
+    },
+    {
+      "front": "Which single word changes in Stanza 6 of 'The Tyger'?",
+      "back": "'Could frame' (line 4) becomes 'Dare frame' (line 24)—ability shifts to courage.",
+      "type": "basic"
+    },
+    {
+      "front": "How many questions are in 'The Tyger', and how many are answered?",
+      "back": "14 questions, 0 answered (contrasting with 'The Lamb's answered questions).",
+      "type": "basic"
+    },
+    {
+      "front": "Identify: 'Could scarcely cry \"'weep! 'weep! 'weep! 'weep!\" / So your chimneys I sweep & in soot I sleep.'",
+      "back": "'The Chimney Sweeper' (Innocence, 1789), Stanza 1—pun on sweep/weep & accusation 'your chimneys'.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'There's little Tom Dacre, who cried when his head, / That curled like a lamb's back, was shaved'",
+      "back": "'The Chimney Sweeper' (Innocence, 1789), Stanza 2—links Tom to the sacrificial Lamb.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'That thousands of sweepers, Dick, Joe, Ned, & Jack, / Were all of them locked up in coffins of black;'",
+      "back": "'The Chimney Sweeper' (Innocence, 1789), Stanza 3—coffins = narrow chimneys & early death.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'And by came an Angel who had a bright key, / And he opened the coffins & set them all free;'",
+      "back": "'The Chimney Sweeper' (Innocence, 1789), Stanza 4—religious release (hinting at death).",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'And the Angel told Tom, if he'd be a good boy, / He'd have God for his father & never want joy.'",
+      "back": "'The Chimney Sweeper' (Innocence, 1789), Stanza 5—critique of religious bribery/obedience.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'So if all do their duty, they need not fear harm.'",
+      "back": "'The Chimney Sweeper' (Innocence, 1789), final line—biting dramatic irony.",
+      "type": "line"
+    },
+    {
+      "front": "Historical detail: Why was Jonas Hanway (1785) relevant to 'The Chimney Sweeper'?",
+      "back": "He urged Sunday schools to teach chimney sweeps religious 'duty' so they wouldn't rebel.",
+      "type": "basic"
+    },
+    {
+      "front": "Historical detail: How big were London chimney flues, and when was climbing-boy labour banned?",
+      "back": "14 x 9 inches wide; not banned by Parliament until 1875.",
+      "type": "basic"
+    },
+    {
+      "front": "Identify: 'A little black thing among the snow, / Crying \"'weep! 'weep!\" in notes of woe!'",
+      "back": "'The Chimney Sweeper' (Experience, 1794), Stanza 1—black-on-white contrast & dehumanization.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'They are both gone up to the church to pray.'",
+      "back": "'The Chimney Sweeper' (Experience, 1794), line 4—exposes parents' religious hypocrisy.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'Because I was happy upon the heath, / And smil'd among the winter's snow, / They clothed me in the clothes of death,'",
+      "back": "'The Chimney Sweeper' (Experience, 1794), Stanza 2—'clothes of death' = black sweep's uniform.",
+      "type": "line"
+    },
+    {
+      "front": "Identify: 'And are gone to praise God & his Priest & King, / Who make up a heaven of our misery.'",
+      "back": "'The Chimney Sweeper' (Experience, 1794), Stanza 3—indicts Church-State alliance (asked TWICE in PYQs!).",
+      "type": "line"
+    },
+    {
+      "front": "Compare the form of the two 'Chimney Sweeper' poems",
+      "back": "Innocence: 6 stanzas, AABB (nursery rhyme). Experience: 3 stanzas, AABB then ABAB (compressed protest).",
+      "type": "theme"
+    },
+    {
+      "front": "Northrop Frye on Blake's 'vision'",
+      "back": "Seeing the world not as it ordinarily appears, but as it really is at the peak of human consciousness.",
+      "type": "critic"
+    },
+    {
+      "front": "C. M. Bowra on Innocence & Experience",
+      "back": "'Contrasted elements in a single design'; Experience turns the gentle piper into an angry rebel.",
+      "type": "critic"
+    },
+    {
+      "front": "C. M. Bowra on 'The Tyger'",
+      "back": "Transforming Experience through Imagination requires violent, awful powers—hence Blake's fierce tiger.",
+      "type": "critic"
+    },
+    {
+      "front": "D. W. Harding on 'The Tyger'",
+      "back": "Not a good-vs-evil battle; evokes 'awe, terror, admiration, near bafflement and attempted acceptance.'",
+      "type": "critic"
+    },
+    {
+      "front": "Martin K. Nurmi on 'The Tyger'",
+      "back": "A dialectical struggle uniting deadly terror and divinity into 'fearful symmetry'—a positive affirmation.",
+      "type": "critic"
+    },
+    {
+      "front": "Robert F. Gleckner on Blake's symbols",
+      "back": "Three linked symbols: Child (Innocence), Father (Experience), and Christ (Higher Innocence).",
+      "type": "critic"
+    },
+    {
+      "front": "Joseph Wicksteed on 'double vision'",
+      "back": "Blake saw all things two-fold: words and images carry both a surface sense and a deeper symbolic meaning.",
+      "type": "critic"
+    },
+    {
+      "front": "Kathleen Raine on Blake's London vs countryside",
+      "back": "Blake felt London's suffering yet loved rural fields, uniting 'furnaces of hell' and 'fountains of paradise.'",
+      "type": "critic"
+    },
+    {
+      "front": "Blake's view of Nature vs Wordsworth's",
+      "back": "Wordsworth sees Nature first and finds spirit in it; Blake sees the mental symbol first and projects it onto Nature.",
+      "type": "theme"
+    },
+    {
+      "front": "True Christianity vs Institutional Church in Blake",
+      "back": "Blake loved Jesus (Imagination, love, mutual forgiveness) and hated Priests/Urizen ('Thou shalt not' laws).",
+      "type": "theme"
+    },
+    {
+      "front": "Radical thinkers in Blake's 1790s circle",
+      "back": "Thomas Paine (The Rights of Man), William Godwin (Political Justice), Joseph Priestley.",
+      "type": "basic"
+    },
+    {
+      "front": "Blake's quote on the 'tygers of wrath'",
+      "back": "'The tigers of wrath are wiser than the horses of instruction' (The Marriage of Heaven and Hell).",
+      "type": "theme"
+    },
+    {
+      "front": "What is Blake's 'cardinal sin'?",
+      "back": "'Hindering' oneself or another—repressing natural energy, joy, or instinct.",
+      "type": "basic"
+    },
+    {
+      "front": "How to use Blake in Q7 (Sublime vs Beautiful)",
+      "back": "Pair 'The Lamb' (Burke's Beautiful) with 'The Tyger' (Burke's Sublime), then connect to Wordsworth or Shelley.",
+      "type": "theme"
+    },
+    {
+      "front": "How to use Blake in Q7 (Poet as Radical / Contemporary World)",
+      "back": "Use both 'Chimney Sweeper' poems to show how Blake attacked industrial child labour and 'Priest & King.'",
+      "type": "theme"
+    }
+  ]
+}

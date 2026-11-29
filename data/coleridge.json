@@ -1,0 +1,2131 @@
+{
+  "id": "coleridge",
+  "unit": "Unit I",
+  "title": "Samuel Taylor Coleridge: 'Kubla Khan' and 'Dejection: An Ode'",
+  "shortTitle": "Coleridge",
+  "texts": [
+    "Kubla Khan",
+    "Dejection: An Ode"
+  ],
+  "hook": "One poet wrote two opposite masterpieces. In 'Kubla Khan', he dreams up a magical Chinese palace in an opium haze. In 'Dejection: An Ode', he stares at a midnight sky and realizes he can no longer feel anything at all.",
+  "warmup": {
+    "watch": "Search YouTube for a dramatic reading of 'Kubla Khan' (such as Benedict Cumberbatch or Richard Burton). Also watch a short explainer on 'Dejection: An Ode'. Hear 'Kubla Khan' out loud first, because its magic comes from its hypnotic rhythm and sound.\n\nWarning: many videos treat the 'person from Porlock' story as literal fact. DU examiners expect you to question the Preface. Argue instead that 'Kubla Khan' is a complete, unified poem about poetry itself.",
+    "inOneMinute": [
+      "Samuel Taylor Coleridge (1772–1834) co-launched English Romanticism with William Wordsworth in Lyrical Ballads (1798).",
+      "Wordsworth made ordinary things look magical. Coleridge made supernatural visions feel real and psychological.",
+      "'Kubla Khan' (written c. 1797–98, published 1816) describes a Mongol emperor's palace in Xanadu. It shows how imagination builds worlds out of opposites.",
+      "Its famous prose Preface blames an opium dream and a 'person from Porlock' for leaving the poem a fragment. Modern critics see this as a clever framing trick.",
+      "'Dejection: An Ode' (1802) began as a 340-line verse letter to Sara Hutchinson, whom Coleridge loved unhappily. He later cut it to a 139-line irregular ode.",
+      "In 'Dejection', Coleridge reverses Wordsworth's creed. Nature does not heal us; 'we receive but what we give'. Without inner 'Joy', Nature looks dead.",
+      "Both poems are meta-poems (poems about writing poetry). 'Kubla Khan' celebrates poetic power at its peak, while 'Dejection' mourns losing 'my shaping spirit of Imagination'."
+    ]
+  },
+  "author": {
+    "life": [
+      "Born 21 October 1772 in Ottery St Mary, Devonshire, the youngest of thirteen children. He was a clergyman's son who loved reading from childhood.",
+      "At age eight, he ran away after a quarrel and slept by a river all night. He blamed this night for his lifelong poor health.",
+      "Educated at Christ's Hospital (with Charles Lamb) and Cambridge. He embraced radical, democratic ideals after the French Revolution (1789).",
+      "In 1793, crushed by debt and failed love, he enlisted in the Light Dragoons. He used the fake name 'Silas Tomkyn Comberbache' to keep his initials S.T.C.",
+      "He married Sara Fricker in 1795, but the marriage was deeply unhappy. This worsened his depression, neuralgia (nerve pain), and opium (laudanum) addiction.",
+      "1797–1798 in Somerset was his golden year with William and Dorothy Wordsworth. Together they produced Lyrical Ballads (1798), 'The Ancient Mariner', 'Frost at Midnight', and 'Kubla Khan'.",
+      "He fell in love with Sara Hutchinson (Wordsworth's sister-in-law, 'Asra'). This unfulfilled love sparked the crisis behind 'Dejection: An Ode' (1802).",
+      "He traveled to Malta (1804–06) for his health and later quarrelled with Wordsworth. From 1816, he lived under Dr James Gillman's care in Highgate until his death on 25 July 1834."
+    ],
+    "context": [
+      "Romantic Revolt (1798–1832): Romantics rebelled against 18th-century Neoclassicism (Pope, Dryden). Neoclassicism prized reason, rules, urban satire, and the heroic couplet.",
+      "Instead, Romantics revived Elizabethan wonder (Spenser, Shakespeare, Milton). They valued emotion, individualism, Nature, the medieval past, and the supernatural.",
+      "French Revolution (1789): Early excitement for liberty turned into shock during the Reign of Terror. Disillusioned poets turned inward toward the mind and imagination.",
+      "German Idealist Philosophy (Kant, Schelling, Schlegel): Coleridge studied in Germany (1798–99). He absorbed the idea that the mind actively shapes reality rather than passively recording it.",
+      "Exoticism and Travel Writing: 18th-century travel books fed Romantic fascination with distant lands like Xanadu and Abyssinia. Samuel Purchas's 'Purchas His Pilgrimage' (1613) inspired 'Kubla Khan'."
+    ],
+    "bigIdeas": [
+      "Primary vs Secondary Imagination (Biographia Literaria, 1817): Primary Imagination is everyday unconscious perception. Secondary Imagination is the poet's conscious creative power—it 'dissolves, diffuses, dissipates, in order to re-create' and unifies opposites.",
+      "Fancy vs Imagination: Fancy is a mechanical cut-and-paste memory trick. Imagination is organic and fuses things into a new whole. Memory trick: Fancy = Lego bricks (rearranging old pieces); Imagination = baking a cake (ingredients transform).",
+      "Reconciliation of Opposites: True poetic genius holds contrasting forces together in harmony. The 'sunny pleasure-dome with caves of ice' in 'Kubla Khan' is the classic example.",
+      "Projection vs Pantheism (belief that God lives in Nature): Wordsworth believed Nature has a divine spirit that heals us. 'Dejection' argues we project our own mood onto Nature ('we receive but what we give'). Memory trick: Nature is a movie screen, and your soul is the projector.",
+      "The Conversation Poem: Intimate blank-verse monologues addressed to a silent loved one, like 'Frost at Midnight'. 'Dejection' blends this personal opening with the grand public Pindaric Ode."
+    ]
+  },
+  "works": [
+    {
+      "name": "Kubla Khan",
+      "fullText": "Of the Fragment of Kubla Khan\n\nThe following fragment is here published at the request of a poet of great and deserved celebrity, and, as far as the Author's own opinions are concerned, rather as a psychological curiosity, than on the ground of any supposed poetic merits.\n\nIn the summer of the year 1797, the Author, then in ill health, had retired to a lonely farm-house between Porlock and Linton, on the Exmoor confines of Somerset and Devonshire. In consequence of a slight indisposition, an anodyne had been prescribed, from the effects of which he fell asleep in his chair at the moment that he was reading the following sentence, or words of the same substance, in Purchas's Pilgrimage: \"Here the Khan Kubla commanded a palace to be built, and a stately garden thereunto. And thus ten miles of fertile ground were inclosed with a wall.\" The Author continued for about three hours in a profound sleep, at least of the external senses, during which time he has the most vivid confidence, that he could not have composed less than from two to three hundred lines; if that indeed can be called composition in which all the images rose up before him as things, with a parallel production of the correspondent expressions, without any sensation or consciousness of effort. On awakening he appeared to himself to have a distinct recollection of the whole, and taking his pen, ink, and paper, instantly and eagerly wrote down the lines that are here preserved. At this moment he was unfortunately called out by a person on business from Porlock, and detained by him above an hour, and on his return to his room, found, to his no small surprise and mortification, that though he still retained some vague and dim recollection of the general purport of the vision, yet, with the exception of some eight or ten scattered lines and images, all the rest had passed away like the images on the surface of a stream into which a stone has been cast, but, alas! without the after restoration of the latter:\n\nThen all the charm\nIs broken—all that phantom-world so fair\nVanishes, and a thousand circlets spread,\nAnd each mis-shape the other. Stay awhile,\nPoor youth! who scarcely dar'st lift up thine eyes—\nThe stream will soon renew its smoothness, soon\nThe visions will return! And lo! he stays,\nAnd soon the fragments dim of lovely forms\nCome trembling back, unite, and now once more\nThe pool becomes a mirror.\n\nYet from the still surviving recollections in his mind, the Author has frequently purposed to finish for himself what had been originally, as it were, given to him. Αὔριον ἅδιον ᾄσω: but the to-morrow is yet to come.\n\nIn Xanadu did Kubla Khan\nA stately pleasure-dome decree:\nWhere Alph, the sacred river, ran\nThrough caverns measureless to man\nDown to a sunless sea.\nSo twice five miles of fertile ground\nWith walls and towers were girdled round:\nAnd there were gardens bright with sinuous rills,\nWhere blossomed many an incense-bearing tree;\nAnd here were forests ancient as the hills,\nEnfolding sunny spots of greenery.\n\nBut oh! that deep romantic chasm which slanted\nDown the green hill athwart a cedarn cover!\nA savage place! as holy and enchanted\nAs e'er beneath a waning moon was haunted\nBy woman wailing for her demon-lover!\nAnd from this chasm, with ceaseless turmoil seething,\nAs if this earth in fast thick pants were breathing,\nA mighty fountain momently was forced:\nAmid whose swift half-intermitted burst\nHuge fragments vaulted like rebounding hail,\nOr chaffy grain beneath the thresher's flail:\nAnd 'mid these dancing rocks at once and ever\nIt flung up momently the sacred river.\nFive miles meandering with a mazy motion\nThrough wood and dale the sacred river ran,\nThen reached the caverns measureless to man,\nAnd sank in tumult to a lifeless ocean:\nAnd 'mid this tumult Kubla heard from far\nAncestral voices prophesying war!\nThe shadow of the dome of pleasure\nFloated midway on the waves;\nWhere was heard the mingled measure\nFrom the fountain and the caves.\nIt was a miracle of rare device,\nA sunny pleasure-dome with caves of ice!\n\nA damsel with a dulcimer\nIn a vision once I saw:\nIt was an Abyssinian maid,\nAnd on her dulcimer she played,\nSinging of Mount Abora.\nCould I revive within me\nHer symphony and song,\nTo such a deep delight 'twould win me,\nThat with music loud and long,\nI would build that dome in air,\nThat sunny dome! those caves of ice!\nAnd all who heard should see them there,\nAnd all should cry, Beware! Beware!\nHis flashing eyes, his floating hair!\nWeave a circle round him thrice,\nAnd close your eyes with holy dread,\nFor he on honey-dew hath fed,\nAnd drunk the milk of Paradise.",
+      "basics": [
+        "Full title: 'Kubla Khan; or, A Vision in a Dream. A Fragment.' Composed c. 1797–98 and published in 1816 with Byron's encouragement.",
+        "Prose Preface: Claims Coleridge fell asleep after taking an anodyne (pain-relieving opium) while reading Samuel Purchas's travel book. He says he dreamed 200–300 lines, then lost the rest when interrupted by 'a person on business from Porlock'.",
+        "Form & Metre: 54 lines in two main movements (lines 1–36 and lines 37–54). Stanza lengths and rhyme schemes shift freely, using mostly iambic tetrameter and iambic pentameter.",
+        "Speaker: Begins in third-person narrative (lines 1–36) about Kubla Khan's palace. Shifts to a first-person visionary poet ('In a vision once I saw') in lines 37–54."
+      ],
+      "summary": [
+        "In the prose Preface, Coleridge calls the poem a 'psychological curiosity' rather than a finished masterpiece. He claims an opium sleep gave him hundreds of effortless lines. Then a visitor from Porlock interrupted him, and the vision vanished like ripples on water.",
+        "Part 1 (lines 1–36) shows the Mongol emperor Kubla Khan ordering a grand 'pleasure-dome' in Xanadu beside the sacred river Alph. At first, the estate looks like a peaceful, walled paradise of gardens, bright streams, and ancient forests.",
+        "Suddenly, the mood turns dark and wild at a 'deep romantic chasm' (gorge). It is a savage, enchanted place where a mighty fountain violently erupts, hurling rocks like hail. From here, the river Alph winds five miles before plunging into 'caverns measureless to man' and a 'lifeless ocean', while Kubla hears 'ancestral voices prophesying war'.",
+        "Part 2 (lines 37–54) jumps to the speaker's memory of a vision. He saw an Abyssinian maid playing a dulcimer (stringed instrument) and singing of Mount Abora. If he could revive her music inside himself, he would rebuild that sunny dome and ice caves 'in air' through poetry. Listeners would circle him in 'holy dread' as a prophet-poet fed on the 'milk of Paradise'."
+      ],
+      "partByPart": [
+        {
+          "part": "Prose Preface ('Of the Fragment of Kubla Khan')",
+          "explain": "Coleridge frames the poem as an accidental fragment lost to an interruption from Porlock. Modern critics (like Humphry House) note that he wrote this Preface nearly twenty years later to protect himself from criticism and to dramatise how fragile poetic inspiration feels."
+        },
+        {
+          "part": "Lines 1–11 (Xanadu and the Walled Garden)",
+          "explain": "Kubla Khan decrees a 'stately pleasure-dome' where the sacred river Alph flows down to a 'sunless sea'. Ten miles ('twice five miles') of fertile land are enclosed with walls and towers, full of bright streams, fragrant incense trees, and ancient forests—an ordered, earthly paradise built by human decree."
+        },
+        {
+          "part": "Lines 12–30 (The Chasm, Fountain, and War Prophecy)",
+          "explain": "'But oh!' marks a sharp shift from sunlit order to Gothic terror. A 'deep romantic chasm'—haunted as a place where a woman wails for her 'demon-lover'—erupts with a violent fountain like an earthquake. It flings up the river Alph, which meanders peacefully for five miles before sinking into dark, measureless caverns. Amid the roar, Kubla hears 'ancestral voices prophesying war', reminding us that paradise is fragile."
+        },
+        {
+          "part": "Lines 31–36 (The Dome's Shadow and Miracle of Opposites)",
+          "explain": "The dome's shadow floats 'midway on the waves', where the sounds of the erupting fountain and the dark caves blend into a 'mingled measure'. It is a 'miracle of rare device, / A sunny pleasure-dome with caves of ice'—Coleridge's central symbol of imagination uniting opposites (sun and ice, order and chaos, art and nature)."
+        },
+        {
+          "part": "Lines 37–47 (The Abyssinian Maid and Building in Air)",
+          "explain": "The poem shifts to 'I': the speaker recalls an Abyssinian maid playing a dulcimer and singing of Mount Abora. He wishes to revive her 'symphony and song' so that, filled with 'deep delight', he could build the dome 'in air' through music and poetry—matching the emperor's stone palace with an immortal poem."
+        },
+        {
+          "part": "Lines 48–54 (The Inspired Poet-Prophet)",
+          "explain": "Listeners would actually see the dome and cry 'Beware! Beware! / His flashing eyes, his floating hair!' Like a shaman or Plato's divinely mad poet, he must be circled three times in 'holy dread' because he has eaten 'honey-dew' and drunk 'the milk of Paradise'. Poetic triumph brings both awe and isolation."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Oxymoron / Juxtaposition",
+          "example": "A sunny pleasure-dome with caves of ice!",
+          "effect": "Fuses extreme heat and cold, light and dark, showing how imagination reconciles opposites into a 'miracle of rare device'."
+        },
+        {
+          "device": "Alliteration & Onomatopoeia",
+          "example": "Five miles meandering with a mazy motion",
+          "effect": "Soft 'm' sounds mimic the slow, winding flow of the river Alph before it crashes into the caverns."
+        },
+        {
+          "device": "Simile",
+          "example": "Huge fragments vaulted like rebounding hail, / Or chaffy grain beneath the thresher's flail",
+          "effect": "Makes the violent eruption of rocks feel physical, sudden, and vividly real."
+        },
+        {
+          "device": "Allusion (Classical & Biblical)",
+          "example": "Alph, the sacred river / honey-dew ... milk of Paradise",
+          "effect": "Echoes Milton's river Alpheus (inspiration), Exodus's heavenly manna, and Plato's divine poetic madness in the Ion."
+        },
+        {
+          "device": "Gothic & Supernatural Imagery",
+          "example": "Beneath a waning moon was haunted / By woman wailing for her demon-lover!",
+          "effect": "Injects mystery, primal passion, and terror into the landscape, contrasting with the sunny garden."
+        }
+      ],
+      "solSays": [
+        "Modern critics (like George Watson and Humphry House) reject the Preface's claim that 'Kubla Khan' is an accidental fragment. Instead, lines 1–36 and 37–54 form a unified meta-poem (poem about poetry).",
+        "River Alph (echoing Milton's Alpheus and the Greek letter Alpha) symbolizes the surge of poetic imagination and life. It rises from mysterious depths, fertilizes the garden, and sinks into the 'lifeless ocean' of death.",
+        "On 'Could I revive within me': Humphry House notes that stressing 'Could' makes it sound hopeless ('If only I could, but I can't'). Reading it lightly as an open condition expresses confident creative power, fitting 1797–98 when Coleridge was at his peak.",
+        "The ending draws on Plato's Ion and Phaedrus. The poet with 'flashing eyes' and 'floating hair' is in a state of divine frenzy, set apart from ordinary society by 'holy dread'."
+      ]
+    },
+    {
+      "name": "Dejection: An Ode",
+      "fullText": "Late, late yestreen I saw the new Moon,\nWith the old Moon in her arms;\nAnd I fear, I fear, my Master dear!\nWe shall have a deadly storm.\n—Ballad of Sir Patrick Spence\n\nI\nWell! If the Bard was weather-wise, who made\nThe grand old ballad of Sir Patrick Spence,\nThis night, so tranquil now, will not go hence\nUnroused by winds, that ply a busier trade\nThan those which mould yon cloud in lazy flakes,\nOr the dull sobbing draft, that moans and rakes\nUpon the strings of this Aeolian lute,\nWhich better far were mute.\nFor lo! the New-moon winter-bright!\nAnd overspread with phantom light,\n(With swimming phantom light o'erspread\nBut rimmed and circled by a silver thread)\nI see the old Moon in her lap, foretelling\nThe coming-on of rain and squally blast.\nAnd oh! that even now the gust were swelling,\nAnd the slant night-shower driving loud and fast!\nThose sounds which oft have raised me, whilst they awed,\nAnd sent my soul abroad,\nMight now perhaps their wonted impulse give,\nMight startle this dull pain, and make it move and live!\n\nII\nA grief without a pang, void, dark, and drear,\nA stifled, drowsy, unimpassioned grief,\nWhich finds no natural outlet, no relief,\nIn word, or sigh, or tear—\nO Lady! in this wan and heartless mood,\nTo other thoughts by yonder throstle woo'd,\nAll this long eve, so balmy and serene,\nHave I been gazing on the western sky,\nAnd its peculiar tint of yellow green:\nAnd still I gaze—and with how blank an eye!\nAnd those thin clouds above, in flakes and bars,\nThat give away their motion to the stars;\nThose stars, that glide behind them or between,\nNow sparkling, now bedimmed, but always seen:\nYon crescent Moon, as fixed as if it grew\nIn its own cloudless, starless lake of blue;\nI see them all so excellently fair,\nI see, not feel, how beautiful they are!\n\nIII\nMy genial spirits fail;\nAnd what can these avail\nTo lift the smothering weight from off my breast?\nIt were a vain endeavour,\nThough I should gaze for ever\nOn that green light that lingers in the west:\nI may not hope from outward forms to win\nThe passion and the life, whose fountains are within.\n\nIV\nO Lady! we receive but what we give,\nAnd in our life alone does Nature live:\nOurs is her wedding garment, ours her shroud!\nAnd would we aught behold, of higher worth,\nThan that inanimate cold world allowed\nTo the poor loveless ever-anxious crowd,\nAh! from the soul itself must issue forth\nA light, a glory, a fair luminous cloud\nEnveloping the Earth—\nAnd from the soul itself must there be sent\nA sweet and potent voice, of its own birth,\nOf all sweet sounds the life and element!\n\nV\nO pure of heart! thou need'st not ask of me\nWhat this strong music in the soul may be!\nWhat, and wherein it doth exist,\nThis light, this glory, this fair luminous mist,\nThis beautiful and beauty-making power.\nJoy, virtuous Lady! Joy that ne'er was given,\nSave to the pure, and in their purest hour,\nLife, and Life's effluence, cloud at once and shower,\nJoy, Lady! is the spirit and the power,\nWhich wedding Nature to us gives in dower\nA new Earth and new Heaven,\nUndreamt of by the sensual and the proud—\nJoy is the sweet voice, Joy the luminous cloud—\nWe in ourselves rejoice!\nAnd thence flows all that charms or ear or sight,\nAll melodies the echoes of that voice,\nAll colours a suffusion from that light.\n\nVI\nThere was a time when, though my path was rough,\nThis joy within me dallied with distress,\nAnd all misfortunes were but as the stuff\nWhence Fancy made me dreams of happiness:\nFor hope grew round me, like the twining vine,\nAnd fruits, and foliage, not my own, seemed mine.\nBut now afflictions bow me down to earth:\nNor care I that they rob me of my mirth;\nBut oh! each visitation\nSuspends what nature gave me at my birth,\nMy shaping spirit of Imagination.\nFor not to think of what I needs must feel,\nBut to be still and patient, all I can;\nAnd haply by abstruse research to steal\nFrom my own nature all the natural man—\nThis was my sole resource, my only plan:\nTill that which suits a part infects the whole,\nAnd now is almost grown the habit of my soul.\n\nVII\nHence, viper thoughts, that coil around my mind,\nReality's dark dream!\nI turn from you, and listen to the wind,\nWhich long has raved unnoticed. What a scream\nOf agony by torture lengthened out\nThat lute sent forth! Thou Wind, that rav'st without,\nBare crag, or mountain-tarn, or blasted tree,\nOr pine-grove whither woodman never clomb,\nOr lonely house, long held the witches' home,\nMethinks were fitter instruments for thee,\nMad Lutanist! who in this month of showers,\nOf dark-brown gardens, and of peeping flowers,\nMak'st Devils' yule, with worse than wintry song,\nThe blossoms, buds, and timorous leaves among.\nThou Actor, perfect in all tragic sounds!\nThou mighty Poet, e'en to frenzy bold!\nWhat tell'st thou now about?\n'Tis of the rushing of an host in rout,\nWith groans, of trampled men, with smarting wounds—\nAt once they groan with pain, and shudder with cold!\nBut hush! there is a pause of deepest silence!\nAnd all that noise, as of a rushing crowd,\nWith groans, and tremulous shudderings—all is over—\nIt tells another tale, with sounds less deep and loud!\nA tale of less affright,\nAnd tempered with delight,\nAs Otway's self had framed the tender lay,—\n'Tis of a little child\nUpon a lonesome wild,\nNot far from home, but she hath lost her way:\nAnd now moans low in bitter grief and fear,\nAnd now screams loud, and hopes to make her mother hear.\n\nVIII\n'Tis midnight, but small thoughts have I of sleep:\nFull seldom may my friend such vigils keep!\nVisit her, gentle Sleep! with wings of healing,\nAnd may this storm be but a mountain-birth,\nMay all the stars hang bright above her dwelling,\nSilent as though they watched the sleeping Earth!\nWith light heart may she rise,\nGay fancy, cheerful eyes,\nJoy lift her spirit, joy attune her voice;\nTo her may all things live, from pole to pole,\nTheir life the eddying of her living soul!\nO simple spirit, guided from above,\nDear Lady! friend devoutest of my choice,\nThus mayest thou ever, evermore rejoice.",
+      "basics": [
+        "Written 4 April 1802 as a 340-line 'Letter to Sara Hutchinson'. Revised for Wordsworth ('Edmund') in The Morning Post (Oct 1802), and finally addressed to 'Lady!' in Sibylline Leaves (1817) at 139 lines.",
+        "Epigraph (opening quote): Four lines from the traditional Scottish 'Ballad of Sir Patrick Spence'. Seeing the 'new Moon / With the old Moon in her arms' foretells a deadly storm.",
+        "Form & Metre: Irregular (Cowleyan) Pindaric Ode in 8 stanzas. Stanza lengths, line lengths, and rhyme schemes vary to match the speaker's shifting emotions.",
+        "Genre: Blends the intimate 'Conversation Poem' (monologue to a silent loved one) with the formal public Ode."
+      ],
+      "summary": [
+        "On a calm April night, the speaker sees the 'new Moon' holding the 'old Moon in her lap'. In folklore, this sign foretells a deadly storm. Numb with depression, he wishes the storm would break violently to shock his deadened feelings back to life.",
+        "He looks at the gorgeous yellow-green sunset, stars, and crescent moon. Then he confesses a terrible truth: 'I see, not feel, how beautiful they are!' His grief has no tears or sharp pain—it is a blank, stifled numbness.",
+        "He realizes that staring at Nature forever cannot heal him because Nature has no life of its own. Instead, 'we receive but what we give'. Our own inner 'Joy' is the light and music that makes Nature seem alive; without it, the world is cold and inanimate (lifeless).",
+        "He recalls his youth when inner joy turned troubles into happiness. Now, heavy afflictions and 'abstruse research' (dry, abstract philosophy) have killed his 'shaping spirit of Imagination'. Finally, as the storm screams outside like a tragic actor and softens into a tale of a lost child, he turns from his 'viper thoughts' to pray that the 'Lady' may always keep her Joy."
+      ],
+      "partByPart": [
+        {
+          "part": "Epigraph & Stanza I (Waiting for the Storm)",
+          "explain": "Opens conversationally ('Well! If the Bard was weather-wise...'). The speaker sees the moon omen from 'Sir Patrick Spence' and hears a dull breeze moaning on his Aeolian lute. He longs for a violent storm to 'startle this dull pain, and make it move and live!'"
+        },
+        {
+          "part": "Stanza II (Seeing Without Feeling)",
+          "explain": "Defines his depression as 'A grief without a pang, void, dark, and drear'—numbness beyond tears. He describes the evening sky, clouds, stars, and moon in exquisite detail, proving his eyes work fine, only to drop the devastating paradox: 'I see, not feel, how beautiful they are!'"
+        },
+        {
+          "part": "Stanza III (Failing Spirits)",
+          "explain": "Admits 'My genial spirits fail' (his creative, life-giving energy). Staring at the green twilight is useless because passion and life cannot be pulled from 'outward forms'—their fountains lie within."
+        },
+        {
+          "part": "Stanza IV (We Receive But What We Give)",
+          "explain": "The philosophical core of the poem, directly challenging Wordsworth: 'we receive but what we give, / And in our life alone does Nature live: / Ours is her wedding garment, ours her shroud!' Without a 'light, a glory, a fair luminous cloud' issuing from the soul, the world stays cold and dead."
+        },
+        {
+          "part": "Stanza V (The Power of Joy)",
+          "explain": "Names that inner light as 'Joy'—not cheap laughter, but a deep spiritual harmony given to the pure of heart. Joy is 'this beautiful and beauty-making power' that 'marries' us to Nature, creating 'A new Earth and new Heaven'."
+        },
+        {
+          "part": "Stanza VI (Loss of the Shaping Spirit)",
+          "explain": "Echoes Wordsworth's 'There was a time'. Once, hope twined round him like a vine and Fancy turned sorrow into happiness. Now, repeated 'afflictions' suspend 'My shaping spirit of Imagination'. Worse, he tried to numb his pain through 'abstruse research' (dry metaphysics), and that cold habit infected his whole soul."
+        },
+        {
+          "part": "Stanza VII (The Storm & The Mad Lutanist)",
+          "explain": "He banishes his 'viper thoughts' ('Reality's dark dream!') and listens to the raging storm. The wind plays the Aeolian lute like a 'Mad Lutanist', 'Thou Actor', and 'Thou mighty Poet', screaming of a defeated army before quieting into a tender tale (referencing Thomas Otway / Wordsworth's 'Lucy Gray') of a lost child."
+        },
+        {
+          "part": "Stanza VIII (Midnight Blessing for the Lady)",
+          "explain": "At midnight, sleepless, he prays that 'gentle Sleep' visits the Lady, that the storm is harmless, and that she wakes with 'Joy' so all things live for her through 'the eddying of her living soul'."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Aeolian Lute / Harp Metaphor",
+          "example": "Upon the strings of this Aeolian lute / Mad Lutanist!",
+          "effect": "In Romantic poetry the wind-harp symbolizes the poet's mind played by Nature; here it produces a 'scream of agony' instead of harmony, mirroring his inner turmoil."
+        },
+        {
+          "device": "Antithesis / Metaphor (Clothing)",
+          "example": "Ours is her wedding garment, ours her shroud!",
+          "effect": "Contrasts bridal joy with a burial cloth to show that human mood alone makes Nature look celebratory or mournful."
+        },
+        {
+          "device": "Paradox",
+          "example": "I see, not feel, how beautiful they are!",
+          "effect": "Captures emotional dissociation—his aesthetic eyesight is sharp, yet his heart is completely numb."
+        },
+        {
+          "device": "Metaphor (Serpent & Vine)",
+          "example": "Like the twining vine / Hence, viper thoughts, that coil around my mind",
+          "effect": "Contrasts youthful hope (a growing, fruitful vine) with adult depression (a suffocating, poisonous snake)."
+        },
+        {
+          "device": "Epigraph & Literary Allusion",
+          "example": "Ballad of Sir Patrick Spence / As Otway's self had framed the tender lay",
+          "effect": "Links Coleridge's private crisis to folk ballad tradition and tragic drama (and silently to Wordsworth's 'Lucy Gray')."
+        }
+      ],
+      "solSays": [
+        "The SOL notes highlight three major versions: the 340-line letter to Sara Hutchinson (April 1802), the draft to Wordsworth ('Edmund'), and the 139-line Ode to 'Lady!'. Note: SOL links 'Lady' to his wife Sara, though critics note it masks Sara Hutchinson and Wordsworth.",
+        "George Watson praises the final 139-line version as a 'triumph of critical acumen' (sharp critical skill). He contrasts its conversational opening with grave Pindaric sublimity (grandeur).",
+        "Humphry House argues that Stanza VII ('Hence, viper thoughts...') feels slightly abrupt, making the poem brilliant in parts rather than tightly unified like 'Kubla Khan'. Yet he praises its mature honesty without self-pity.",
+        "Coleridge's view of Nature reverses both Wordsworth's 'Tintern Abbey' and his own earlier poems ('The Eolian Harp', 'Frost at Midnight'). Nature is no longer a moral teacher or healer; it merely mirrors the soul."
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "name": "Creative Imagination & Meta-Poetry",
+      "explain": "Both poems are about how poetry is made—and what happens when it fails. 'Kubla Khan' celebrates Secondary Imagination uniting opposites into a vision 'in air'. 'Dejection: An Ode' mourns the suspension of that 'shaping spirit of Imagination' due to grief and dry philosophy, yet ironically creates a great poem out of that very loss.",
+      "evidence": [
+        "'I would build that dome in air' ('Kubla Khan') shows poetry creating an immortal mental world.",
+        "'Suspends what nature gave me at my birth, / My shaping spirit of Imagination' ('Dejection') names the lost creative power."
+      ],
+      "connects": "Links directly to Wordsworth's 'Tintern Abbey' (imagination sustained by memory) and Immortality Ode (both written in 1802 during a shared creative crisis), Keats's 'Ode on a Grecian Urn' (art vs time), and Shelley's 'Ode to the West Wind' (poet as prophet/lyre)."
+    },
+    {
+      "name": "Nature: Sublime Chaos vs Inner Projection",
+      "explain": "Coleridge never treats Nature as a tidy, peaceful backdrop. In 'Kubla Khan', Nature is split between walled gardens and a violent, sublime chasm. In 'Dejection', Nature is completely passive—an 'inanimate cold world' that only comes alive when our own Joy projects light onto it.",
+      "evidence": [
+        "'A savage place! as holy and enchanted' ('Kubla Khan') captures the terrifying Romantic Sublime.",
+        "'O Lady! we receive but what we give, / And in our life alone does Nature live' ('Dejection') rejects Wordsworthian Nature-worship."
+      ],
+      "connects": "Essential for Q7 comparisons with Wordsworth ('Tintern Abbey': Nature as 'nurse, the guide, the guardian'), Shelley ('West Wind' as an active destroyer/preserver), and Mary Shelley's 'Frankenstein' (Alpine sublime)."
+    },
+    {
+      "name": "Dreams, Fragments, and Fragility",
+      "explain": "Romantic poets were fascinated by fragments because they suggest infinite visions too vast for human words. 'Kubla Khan' uses its Preface and sudden shift at line 37 to dramatise how fragile inspiration is, while 'Kubla's' paradise is threatened by 'ancestral voices prophesying war'.",
+      "evidence": [
+        "The Preface's 'person on business from Porlock' symbolizes everyday reality breaking a poetic dream.",
+        "'A grief without a pang' ('Dejection') shows inner emotional fragmentation."
+      ],
+      "connects": "Directly answers Q7 on 'Dreams, fragments and ruins' alongside Shelley's 'Ozymandias' (ruined statue) and Keats's 'Ode to a Nightingale' ('Do I wake or sleep?')."
+    },
+    {
+      "name": "The Supernatural & The Poet as Outcast Prophet",
+      "explain": "Coleridge uses Gothic and mythic supernatural elements (demon-lover, sacred river, waning moon, magic circle) to explore deep psychological states. The truly inspired poet becomes a shaman-like figure viewed with 'holy dread', set apart from ordinary society.",
+      "evidence": [
+        "'Beware! Beware! / His flashing eyes, his floating hair!' ('Kubla Khan') portrays the poet as a possessed seer.",
+        "'Mak'st Devils' yule' ('Dejection') turns the storm wind into a frenzied, demonic artist."
+      ],
+      "connects": "Connects to Blake's prophetic voice in 'The Tyger', Shelley's 'unacknowledged legislators', and the Gothic atmosphere of 'Frankenstein'."
+    },
+    {
+      "name": "Joy, Despair, and Emotional Paralysis",
+      "explain": "In Coleridge's philosophy, 'Joy' is not mere cheerfulness; it is the vital energy that connects soul and world. Without Joy, the poet suffers 'Reality's dark dream'—seeing beauty intellectually without being able to feel it.",
+      "evidence": [
+        "'I see, not feel, how beautiful they are!' ('Dejection', Stanza II) defines emotional numbness.",
+        "'Joy is the sweet voice, Joy the luminous cloud' ('Dejection', Stanza V) identifies Joy as the source of art."
+      ],
+      "connects": "Pairs with Keats's 'Ode to a Nightingale' (melancholy vs artistic ecstasy) and Wordsworth's 'Tintern Abbey' (compensating for lost youthful raptures)."
+    }
+  ],
+  "characters": [
+    {
+      "name": "Kubla Khan",
+      "role": "The Mongol Emperor / Builder of the Physical Dome",
+      "details": [
+        "Based on the historical Kublai Khan (1216–1294) via Samuel Purchas's travel book.",
+        "Represents earthly power, human will, and deliberate architectural order imposed on wild Nature.",
+        "Even his walled paradise is vulnerable, as he hears 'ancestral voices prophesying war'."
+      ],
+      "keyQuote": "In Xanadu did Kubla Khan / A stately pleasure-dome decree"
+    },
+    {
+      "name": "The Abyssinian Maid & Visionary Poet",
+      "role": "The Muse and the Inspired Creator in 'Kubla Khan'",
+      "details": [
+        "The Abyssinian maid (from Ethiopia) plays a dulcimer and sings of Mount Abora (echoing Milton's Mount Amara).",
+        "She represents pure, transcendent musical inspiration.",
+        "The 'I' speaker is the poet-prophet who, by reviving her song, builds a dome 'in air' and inspires 'holy dread'."
+      ],
+      "keyQuote": "Weave a circle round him thrice, / And close your eyes with holy dread"
+    },
+    {
+      "name": "The Dejected Speaker (Coleridge)",
+      "role": "The Self-Analysing Poet in 'Dejection: An Ode'",
+      "details": [
+        "Suffering from marital misery, unrequited love, ill health, and addiction, he feels numb rather than tearful.",
+        "Diagnoses his own artistic death: 'abstruse research' (metaphysics) has replaced his 'shaping spirit of Imagination'.",
+        "Selflessly ends by blessing the Lady with the Joy he has lost."
+      ],
+      "keyQuote": "I see, not feel, how beautiful they are!"
+    },
+    {
+      "name": "The Lady (Sara Hutchinson / Wordsworth)",
+      "role": "The Silent Listener in 'Dejection: An Ode'",
+      "details": [
+        "Originally Sara Hutchinson ('Asra') in the 1802 verse letter, then 'Edmund' (Wordsworth) in the Morning Post, and 'Lady!' in 1817.",
+        "Represents purity of heart, unbroken inner Joy, and harmony with Nature—everything the speaker lacks."
+      ],
+      "keyQuote": "O Lady! we receive but what we give"
+    }
+  ],
+  "critics": [
+    {
+      "critic": "George Watson",
+      "idea": "'Kubla Khan' is 'a poem about poetry'. Its ending draws directly on Plato's Ion and Phaedrus (poetic madness). He also calls the 139-line revision of 'Dejection' a 'triumph of critical acumen'.",
+      "useFor": "Essays on 'Kubla Khan' as a unified meta-poem, or on the structure and versions of 'Dejection: An Ode'."
+    },
+    {
+      "critic": "Humphry House",
+      "idea": "Without the late Preface, no one would call 'Kubla Khan' a fragment. It is a positive statement of poetry's power ('Could I revive' is an open condition). On 'Dejection', he notes Stanza VII breaks unity slightly, but praises its mature, non-self-pitying focus on Joy.",
+      "useFor": "Debating whether 'Kubla Khan' is a fragment, and evaluating the unity and tone of 'Dejection'."
+    },
+    {
+      "critic": "John Livingston Lowes",
+      "idea": "In 'The Road to Xanadu', he traced Coleridge's reading sources. He concluded 'Kubla Khan' was a 'vivid incoherence' of dream-images. Modern critics largely reject this view.",
+      "useFor": "Counter-argument when arguing that 'Kubla Khan' is coherent and deliberate rather than a meaningless dream."
+    },
+    {
+      "critic": "Graham Hough",
+      "idea": "Argues that the central theme unifying 'Kubla Khan' is poetic inspiration.",
+      "useFor": "Supporting the thematic unity of 'Kubla Khan'."
+    },
+    {
+      "critic": "Allan Grant",
+      "idea": "Calls the river Alph the 'river of life' fertilizing the garden before sinking into the sea of death. He also notes the Aeolian harp is the prime Romantic metaphor for the poet's mind.",
+      "useFor": "Symbolism of river Alph in 'Kubla Khan' and the Aeolian lute in 'Dejection'."
+    },
+    {
+      "critic": "Plato (Ion & Phaedrus)",
+      "idea": "Poets create through divine madness or inspiration, like Bacchic maidens drawing milk and honey from rivers. This frenzy inspires 'holy dread'.",
+      "useFor": "Explaining the final lines of 'Kubla Khan' ('honey-dew', 'milk of Paradise', 'flashing eyes')."
+    }
+  ],
+  "keyLines": [
+    {
+      "lines": "To such a deep delight 'twould win me,\nThat with music loud and long,\nI would build that dome in air,\nThat sunny dome! those caves of ice!",
+      "work": "Kubla Khan",
+      "where": "Part 2, lines 44-47",
+      "priority": 3,
+      "meaning": "If the speaker could bring back the Abyssinian maid's song in his own mind, the pure joy ('deep delight') would inspire him to create music so powerful that he would rebuild Kubla Khan's sunny palace and ice caves purely in the imagination ('in air').",
+      "analysis": "This is the turning point of 'Kubla Khan', proving it is a poem about poetry. Unlike Kubla Khan, who used royal power to build in stone, the poet builds 'in air' through words and music. The 'sunny dome' and 'caves of ice' symbolize the Secondary Imagination reconciling opposites.",
+      "rtcTemplate": "IDENTIFY: These lines are from Part 2 (lines 44–47) of Samuel Taylor Coleridge's 'Kubla Khan; or, A Vision in a Dream. A Fragment' (composed c. 1797–98, published 1816). CONTEXT: After describing Kubla Khan's earthly pleasure-dome in Xanadu (lines 1–36), the poem shifts to the first-person speaker recalling a vision of an Abyssinian maid playing a dulcimer. Here he imagines what would happen if he could revive her music. MEANING: The speaker says that recovering her 'symphony and song' would fill him with such 'deep delight' that, through 'music loud and long' (inspired poetry), he would recreate the emperor's 'sunny dome' and 'caves of ice' in the air. COMMENT: (1) Meta-poetry: The lines prove 'Kubla Khan' is about poetic creation, contrasting the emperor's physical decree with the poet's imaginative 'building in air'. (2) Reconciliation of opposites: 'That sunny dome! those caves of ice!' repeats the central oxymoron (light vs dark, heat vs cold), showing Coleridge's Secondary Imagination uniting extremes. (3) Creative joy: 'Deep delight' anticipates the concept of 'Joy' in 'Dejection: An Ode' as the true fuel of poetry. (4) Rhythmic energy: The exclamations and heavy stresses ('loud and long', 'sunny dome!', 'caves of ice!') mimic rising prophetic excitement. CONCLUSION: Far from proving the poem is a broken fragment, these lines unify Part 1 and Part 2 into a triumphant statement of poetry's power.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Dreams, Fragments, and Fragility"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Though I should gaze for ever\nOn that green light that lingers in the west:\nI may not hope from outward forms to win\nThe passion and the life, whose fountains are within.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza III, lines 43-46",
+      "priority": 3,
+      "meaning": "Even if the speaker stares forever at the fading yellow-green sunset in the western sky, he cannot expect external Nature ('outward forms') to give him back emotion and vitality, because the true source ('fountains') of passion and life lies inside the human soul.",
+      "analysis": "A direct rejection of Wordsworthian Nature-worship. While Wordsworth's 'Tintern Abbey' treats Nature as a healing fountain, Coleridge insists that 'outward forms' are powerless when the poet's inner spirit is dead.\n\nNote for exam: PYQ Paper 3 (Sr. No. 1658) misprints 'whose fountains' as 'who fountains'—always quote 'whose fountains'.",
+      "rtcTemplate": "IDENTIFY: These lines are from Stanza III (lines 43–46) of Samuel Taylor Coleridge's 'Dejection: An Ode' (1802, published 1817). CONTEXT: Sitting on a calm April evening, the speaker has described the beauty of the sunset, clouds, and stars in Stanza II, only to confess 'I see, not feel, how beautiful they are!' Here he states why Nature fails to cure him. MEANING: He admits that staring endlessly at the green twilight in the west is useless. He cannot draw 'passion' and 'life' from external objects ('outward forms'), because their real source ('fountains') is inside the mind. COMMENT: (1) Break with Wordsworth: Coleridge directly challenges Wordsworth's belief in 'Tintern Abbey' that Nature can actively heal and educate a troubled heart. (2) The Fountain metaphor: Just as the fountain in 'Kubla Khan' and Wordsworth's 'spontaneous overflow' symbolize creativity, 'fountains are within' locates poetic power inside the soul. (3) Emotional paralysis: The hopeless tone ('vain endeavour', 'Though I should gaze for ever') captures deep depression. (4) Exam accuracy note: A DU PYQ misquoted 'whose fountains' as 'who fountains'; always use the correct 'whose'. CONCLUSION: These lines mark the philosophical turning point of the ode, shifting the search for beauty from the outer landscape to the inner self.",
+      "themes": [
+        "Nature: Sublime Chaos vs Inner Projection",
+        "Joy, Despair, and Emotional Paralysis"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "O Lady! we receive but what we give,\nAnd in our life alone does Nature live:\nOurs is her wedding garment, ours her shroud!\nAnd would we aught behold, of higher worth,\nThan that inanimate cold world allowed\nTo the poor loveless ever-anxious crowd,\nAh! from the soul itself must issue forth\nA light, a glory, a fair luminous cloud",
+      "work": "Dejection: An Ode",
+      "where": "Stanza IV, lines 47-54",
+      "priority": 3,
+      "meaning": "The speaker tells the Lady that humans only get back from Nature what they project onto it; Nature lives only through our own vitality. Our mood dresses Nature either in a joyful wedding dress or a funeral shroud. To see anything noble beyond the cold, dead world visible to anxious people, the soul itself must send out a radiant light.",
+      "analysis": "The most famous and most-examined passage in 'Dejection: An Ode' (asked twice in PYQs—both the first 3 lines and the full 8-line extract). It expresses Coleridge's subjective idealism (influenced by Kant and Schelling): the mind is a projector, not a passive mirror.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza IV (lines 47–54) of Samuel Taylor Coleridge's 'Dejection: An Ode' (1802, collected in Sibylline Leaves, 1817). CONTEXT: Having realized in Stanza III that staring at the evening sky cannot restore his deadened feelings, the speaker addresses the 'Lady' (originally Sara Hutchinson, then Wordsworth) to explain the true relationship between the human mind and Nature. MEANING: We only receive from Nature what our own minds put into it. Nature has no independent life; our inner mood makes her wear either a 'wedding garment' (joy) or a 'shroud' (grief). To see anything higher than the 'inanimate cold world' seen by anxious, loveless people, a 'light, a glory, a fair luminous cloud' must shine out from the soul itself. COMMENT: (1) Projection theory: Coleridge reverses Wordsworth's pantheism ('Tintern Abbey'), arguing that the mind projects meaning onto passive matter. (2) Clothing antithesis: 'Wedding garment' vs 'shroud' sharply contrasts celebration and death to show how human emotion colours the world. (3) German Idealist influence: Echoes Kant and Schelling, where the perceiving mind actively shapes reality. (4) Luminous imagery: The 'light', 'glory', and 'luminous cloud' anticipate Stanza V's definition of 'Joy' as the creative power of the soul. CONCLUSION: This passage is the philosophical heart of 'Dejection: An Ode', redefining Romanticism around the power—and vulnerability—of human subjectivity.",
+      "themes": [
+        "Nature: Sublime Chaos vs Inner Projection",
+        "Creative Imagination & Meta-Poetry"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "In Xanadu did Kubla Khan\nA stately pleasure-dome decree:\nWhere Alph, the sacred river, ran\nThrough caverns measureless to man\nDown to a sunless sea.",
+      "work": "Kubla Khan",
+      "where": "Part 1, lines 1-5",
+      "priority": 3,
+      "meaning": "In the exotic land of Xanadu, the Mongol ruler Kubla Khan ordered a grand palace of pleasure to be built beside the holy river Alph, which flowed through vast, unfathomable underground caves into a dark, sunless ocean.",
+      "analysis": "The opening five lines immediately set up the poem's central contrast: human royal order ('stately pleasure-dome') versus infinite, mysterious nature ('caverns measureless to man', 'sunless sea'). 'Alph' echoes Milton's river Alpheus (poetry) and the Greek 'Alpha' (beginning).",
+      "rtcTemplate": "IDENTIFY: These are the opening five lines of Samuel Taylor Coleridge's 'Kubla Khan; or, A Vision in a Dream. A Fragment' (written c. 1797–98, published 1816). CONTEXT: Following the famous prose Preface about an opium dream inspired by Samuel Purchas's travel book, the poem plunges directly into the mythical landscape of Xanadu. MEANING: The Mongol emperor Kubla Khan commands a magnificent pleasure-palace to be built where the sacred river Alph runs through bottomless caves down into a dark sea untouched by sunlight. COMMENT: (1) Exoticism and sound: Proper names ('Xanadu', 'Kubla Khan', 'Alph') create instant remoteness and incantatory music. (2) Order vs Mystery: The emperor's architectural 'decree' contrasts with 'measureless' caverns and a 'sunless sea' that no human can control. (3) Symbolism of Alph: Critics like George Watson and Allan Grant link 'Alph' to Milton's pastoral river Alpheus and the 'river of life' and poetic inspiration. (4) Rhyme and rhythm: The tight abaab rhyme and strong trochaic/iambic beats cast a hypnotic spell from line 1. CONCLUSION: These five lines establish the mythic setting and the tension between human art and vast, unknowable nature.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "So twice five miles of fertile ground\nWith walls and towers were girdled round:\nAnd there were gardens bright with sinuous rills,\nWhere blossomed many an incense-bearing tree;\nAnd here were forests ancient as the hills,\nEnfolding sunny spots of greenery.",
+      "work": "Kubla Khan",
+      "where": "Part 1, lines 6-11",
+      "priority": 2,
+      "meaning": "Ten miles of rich land were enclosed by walls and towers. Inside were bright gardens with winding streams, fragrant flowering trees, and ancient forests surrounding warm, sunny patches of green grass.",
+      "analysis": "Paints a lush, walled earthly paradise (resembling Milton's Eden). The 'So' at line 6 shows Kubla chose this spot deliberately because of the sacred river. Yet walls also hint that human order tries to fence out chaos.",
+      "rtcTemplate": "IDENTIFY: These lines are from Part 1 (lines 6–11) of Coleridge's 'Kubla Khan' (1816). CONTEXT: Right after introducing the pleasure-dome and the sacred river Alph, the speaker describes the fertile estate Kubla Khan encloses around his palace. MEANING: Ten miles ('twice five miles') of fertile land are ringed by walls and towers, containing bright gardens with winding streams ('sinuous rills'), sweet-smelling trees, and timeless forests cradling sunny green clearings. COMMENT: (1) Earthly paradise: The walled garden echoes Milton's Eden, symbolizing beauty, fertility, and artistic order. (2) Sensuous imagery: 'Sinuous rills', 'incense-bearing tree', and 'sunny spots of greenery' appeal to sight, smell, and touch. (3) Art vs Nature: The walls and towers show human civilization shaping nature, just before line 12 shatters this calm with the wild chasm. (4) Deliberate craft: The 'So' proves Kubla's plan is purposeful, countering claims that the poem is random dream-nonsense. CONCLUSION: These lines build up a sunlit, ordered paradise so that the sudden Gothic shift in line 12 hits with maximum contrast.",
+      "themes": [
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "But oh! that deep romantic chasm which slanted\nDown the green hill athwart a cedarn cover!\nA savage place! as holy and enchanted\nAs e'er beneath a waning moon was haunted\nBy woman wailing for her demon-lover!",
+      "work": "Kubla Khan",
+      "where": "Part 1, lines 12-16",
+      "priority": 3,
+      "meaning": "In sharp contrast to the sunny garden, a deep, mysterious gorge cuts down the green hill across a forest of cedar trees—a wild, sacred, and magical place, as eerie as a spot haunted under a shrinking moon by a woman crying out for her supernatural lover.",
+      "analysis": "'But oh!' marks the sudden turn from sunlit order to the dark, Gothic Romantic Sublime. 'Holy and enchanted' unites sacred awe with demonic magic, showing that inspiration comes from primal, untamed depths.",
+      "rtcTemplate": "IDENTIFY: These lines are from Part 1 (lines 12–16) of Coleridge's 'Kubla Khan' (1816). CONTEXT: After describing Kubla Khan's peaceful, walled gardens (lines 6–11), the speaker suddenly interrupts with 'But oh!' to reveal the wild, terrifying chasm cutting through the landscape. MEANING: A deep, mysterious gorge slices down the green hillside through cedar woods. It is a 'savage', sacred, and bewitched place, fitting for a woman weeping under a waning moon for her ghostly 'demon-lover'. COMMENT: (1) Dramatic shift: 'But oh!' pivots from Neoclassical-like order to Gothic mystery and wildness. (2) The Romantic Sublime: Combining 'savage', 'holy', and 'enchanted' creates awe mixed with terror—the essence of the Sublime. (3) Supernatural folklore: The 'waning moon' and 'demon-lover' draw on Eastern and Gothic legends of spirit-passion. (4) Symbol of the unconscious: The chasm represents the deep, untamed unconscious mind from which poetic energy erupts. CONCLUSION: These lines shatter the calm of the walled garden, showing that great art cannot ignore dark, irrational power.",
+      "themes": [
+        "The Supernatural & The Poet as Outcast Prophet",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And from this chasm, with ceaseless turmoil seething,\nAs if this earth in fast thick pants were breathing,\nA mighty fountain momently was forced:\nAmid whose swift half-intermitted burst\nHuge fragments vaulted like rebounding hail,\nOr chaffy grain beneath the thresher's flail:",
+      "work": "Kubla Khan",
+      "where": "Part 1, lines 17-22",
+      "priority": 2,
+      "meaning": "Out of that boiling chasm, as if the earth itself were gasping heavily, a powerful geyser erupted every moment. In its bursts, giant boulders leaped into the air like bouncing hailstones or grain flying off a farmer's threshing tool.",
+      "analysis": "Personifies the earth as a living, labouring creature ('fast thick pants') and uses down-to-earth similes ('rebounding hail', 'thresher's flail') to make a fantastical eruption feel physically real. Symbolizes the violent birth of poetic inspiration.",
+      "rtcTemplate": "IDENTIFY: These lines are from Part 1 (lines 17–22) of Coleridge's 'Kubla Khan' (1816). CONTEXT: Immediately after introducing the haunted 'deep romantic chasm', the speaker describes the violent geyser that explodes from its depths to create the river Alph. MEANING: Churning endlessly, the chasm forces up a huge fountain every instant ('momently'), as though the earth were panting heavily. Its bursts hurl massive rocks upward like bouncing hail or chaff beaten by a farmer's flail. COMMENT: (1) Earth personified: 'Fast thick pants' gives the landscape violent, almost volcanic or childbirth-like energy. (2) Grounded similes: Comparing flying boulders to 'rebounding hail' and 'chaffy grain' anchors a surreal vision in everyday observation. (3) Creative eruption: The fountain symbolizes the sudden, unstoppable surge of the poet's imagination. (4) Sound effects: Heavy consonants and panting rhythms ('ceaseless turmoil seething', 'fast thick pants') imitate the geyser's force. CONCLUSION: These lines show that poetic creation begins in raw, chaotic energy before it is shaped into art.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Five miles meandering with a mazy motion\nThrough wood and dale the sacred river ran,\nThen reached the caverns measureless to man,\nAnd sank in tumult to a lifeless ocean:\nAnd 'mid this tumult Kubla heard from far\nAncestral voices prophesying war!",
+      "work": "Kubla Khan",
+      "where": "Part 1, lines 25-30",
+      "priority": 3,
+      "meaning": "After bursting forth, the sacred river Alph wound lazily for five miles through woods and valleys, then hit the bottomless caves and crashed loudly into a dead sea. Amid that roar, Kubla heard distant voices of his ancestors warning of coming war.",
+      "analysis": "The calm 'mazy motion' (alliteration + onomatopoeia) suddenly plunges into 'tumult' and 'war'. As Humphry House notes, even an earthly paradise is never permanent—it carries the threat of destruction from history and chaos.",
+      "rtcTemplate": "IDENTIFY: These lines are from Part 1 (lines 25–30) of Coleridge's 'Kubla Khan' (1816). CONTEXT: After the mighty fountain flings up the sacred river Alph, the poem traces the river's course through Kubla's estate to its dark end. MEANING: The river winds gently for five miles through forest and valley, then plunges into unfathomable caves and sinks noisily into a lifeless sea. Over this roar, Kubla hears ghostly ancestral voices predicting war. COMMENT: (1) Sound mimicking sense: 'Five miles meandering with a mazy motion' uses soft 'm' alliteration to slow the pace before the crash of 'tumult'. (2) Allegory of life: Allan Grant reads Alph as the river of life fertilizing the world before emptying into the sea of death. (3) Fragility of paradise: 'Ancestral voices prophesying war' reminds Kubla that human glory and peace are always threatened by conflict. (4) Supernatural awe: Ghosts from the past speaking through roaring water deepen the poem's uncanny mood. CONCLUSION: By bringing war into Xanadu, Coleridge shows that art and paradise exist in constant tension with time and destruction.",
+      "themes": [
+        "Dreams, Fragments, and Fragility",
+        "The Supernatural & The Poet as Outcast Prophet"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "The shadow of the dome of pleasure\nFloated midway on the waves;\nWhere was heard the mingled measure\nFrom the fountain and the caves.\nIt was a miracle of rare device,\nA sunny pleasure-dome with caves of ice!",
+      "work": "Kubla Khan",
+      "where": "Part 1, lines 31-36",
+      "priority": 3,
+      "meaning": "The reflection of the palace floated halfway between the fountain and the caves, where the sounds of both blended into harmony. The palace was an astonishing work of art—a bright, sunlit dome built over freezing caves of ice.",
+      "analysis": "The climax of Part 1. 'Midway' and 'mingled measure' show perfect balance between chaos (fountain) and death/mystery (caves). 'A sunny pleasure-dome with caves of ice' is the ultimate oxymoron symbolizing Coleridge's 'reconciliation of opposites'.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Part 1 (lines 31–36) of Coleridge's 'Kubla Khan' (1816). CONTEXT: Having traced the river Alph from its violent fountain to the dark caverns and the prophecy of war, the speaker focuses back on the pleasure-dome itself. MEANING: The dome's shadow rests on the river's waves right at the midpoint where the roaring fountain and hollow caves blend into a 'mingled measure'. It is a wondrous design: a sunlit dome housing icy caves. COMMENT: (1) Reconciliation of opposites: The famous oxymoron 'sunny pleasure-dome with caves of ice' embodies Coleridge's theory of Secondary Imagination uniting heat and cold, art and nature, joy and dread. (2) Harmony in balance: Positioned 'midway', the dome turns clashing noises into a musical 'mingled measure'. (3) Art as reflection: The dome's 'shadow' floating on moving water suggests art's delicate, dream-like poise. (4) Structural bridge: These lines complete the physical vision so Part 2 can ask how the poet might recreate it in words. CONCLUSION: This 'miracle of rare device' stands as Coleridge's finest symbol of poetic harmony holding opposites together.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "A damsel with a dulcimer\nIn a vision once I saw:\nIt was an Abyssinian maid,\nAnd on her dulcimer she played,\nSinging of Mount Abora.",
+      "work": "Kubla Khan",
+      "where": "Part 2, lines 37-41",
+      "priority": 2,
+      "meaning": "The speaker recalls once seeing a young Ethiopian woman in a vision, playing a stringed instrument (a dulcimer) and singing about a mystical mountain called Mount Abora.",
+      "analysis": "Marks the abrupt shift from third-person description of Xanadu to first-person vision ('I saw'). The Abyssinian maid acts as the poet's Muse, and Mount Abora echoes Milton's Mount Amara (an earthly paradise in Paradise Lost).",
+      "rtcTemplate": "IDENTIFY: These lines open Part 2 (lines 37–41) of Coleridge's 'Kubla Khan' (1816). CONTEXT: After 36 lines describing Kubla Khan's palace and river in the third person, the poem suddenly shifts to the speaker's own voice and a personal vision. MEANING: The speaker remembers a vision of a young woman from Abyssinia (Ethiopia) playing a dulcimer and singing of Mount Abora. COMMENT: (1) Intentional shift: Though early critics thought this break proved the poem was a fragment, modern critics see it as a deliberate pivot from the subject of art (Xanadu) to the artist ('I'). (2) The Romantic Muse: The maid's music represents pure, transcendent inspiration that precedes words. (3) Miltonic allusion: 'Mount Abora' recalls 'Mount Amara' in Milton's Paradise Lost, a legendary mountain paradise. (4) Musicality: Soft 'd' and 'm' sounds ('damsel', 'dulcimer', 'maid', 'Mount') imitate the gentle string music. CONCLUSION: By introducing the singing maid, Coleridge shifts the poem from an emperor's stone palace to the poet's musical imagination.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Dreams, Fragments, and Fragility"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And all who heard should see them there,\nAnd all should cry, Beware! Beware!\nHis flashing eyes, his floating hair!\nWeave a circle round him thrice,\nAnd close your eyes with holy dread,\nFor he on honey-dew hath fed,\nAnd drunk the milk of Paradise.",
+      "work": "Kubla Khan",
+      "where": "Part 2, lines 48-54",
+      "priority": 3,
+      "meaning": "Everyone who heard the poet's song would actually see the dome and ice caves appear before them, and they would shout warnings in awe at his wild, glowing eyes and flying hair. They would draw a protective magic circle three times around him and shut their eyes in sacred fear, knowing he has tasted divine food and drink.",
+      "analysis": "The grand finale of 'Kubla Khan'. Draws directly on Plato's Ion and Phaedrus (divine poetic madness) and Exodus (heavenly manna). The poet's triumph—making listeners see the invisible—also isolates him as a figure of 'holy dread'.",
+      "rtcTemplate": "IDENTIFY: These are the closing seven lines (lines 48–54) of Coleridge's 'Kubla Khan' (1816). CONTEXT: Having declared that reviving the Abyssinian maid's song would let him build Kubla's dome 'in air' through music, the speaker imagines the astonishing effect this inspired poetry would have on its audience. MEANING: Listeners would visualize the sunny dome and ice caves vividly, and cry 'Beware! Beware!' at the poet's wild 'flashing eyes' and 'floating hair'. They would trace a magic circle around him three times and close their eyes in 'holy dread', recognizing he has eaten 'honey-dew' and drunk 'the milk of Paradise'. COMMENT: (1) Platonic madness: As George Watson notes, the 'flashing eyes', 'floating hair', and 'milk and honey' echo Plato's Ion, where poets compose in divine frenzy. (2) Poet as magician-prophet: 'Weave a circle round him thrice' uses magic ritual to show the poet's uncanny, superhuman power. (3) Biblical resonance: 'Honey-dew' recalls heavenly manna fed to the Israelites in Exodus. (4) Triumph and isolation: Being feared with 'holy dread' honours the poet's genius while marking his exile from ordinary society. CONCLUSION: Ending on the word 'Paradise', the poem closes not in defeat, but in an awe-struck celebration of what poetic imagination can achieve.",
+      "themes": [
+        "The Supernatural & The Poet as Outcast Prophet",
+        "Creative Imagination & Meta-Poetry"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "At this moment he was unfortunately called out by a person on business from Porlock, and detained by him above an hour, and on his return to his room, found, to his no small surprise and mortification, that though he still retained some vague and dim recollection of the general purport of the vision, yet, with the exception of some eight or ten scattered lines and images, all the rest had passed away like the images on the surface of a stream into which a stone has been cast",
+      "work": "Kubla Khan",
+      "where": "Prose Preface",
+      "priority": 2,
+      "meaning": "While eagerly writing down his dream-poem, Coleridge was interrupted for over an hour by a businessman from Porlock. When he returned, almost the entire 200–300 line poem had vanished from memory like ripples breaking a reflection on water.",
+      "analysis": "The most famous literary excuse in English. Modern critics doubt the literal opium-dream story, noting Coleridge wrote the Preface ~19 years later to frame the poem as a 'fragment' and dramatise how fragile inspiration is when mundane reality ('business') intrudes.",
+      "rtcTemplate": "IDENTIFY: This passage is from the prose Preface ('Of the Fragment of Kubla Khan') attached by Samuel Taylor Coleridge to 'Kubla Khan' upon its publication in 1816. CONTEXT: Coleridge explains that in 1797, after taking an anodyne and falling asleep while reading Purchas's Pilgrimage, he composed 200–300 lines in a dream and began writing them down upon waking. MEANING: Just as he was recording the poem, a 'person on business from Porlock' called him away for over an hour. Returning, he found the vision gone, except for a few scattered lines, vanished like reflections shattered by a stone thrown into a stream. COMMENT: (1) Symbol of mundane interruption: The 'person from Porlock' has become a famous symbol of everyday practical life destroying artistic inspiration. (2) Critical scepticism: Humphry House and modern critics point out the Preface was written nearly two decades later and likely served as a clever fictional frame rather than literal fact. (3) Fragment aesthetic: Romanticism valued fragments because they hint at an infinite vision too vast to finish. (4) Water simile: The disturbed stream mirrors the elusive, fragile nature of memory and dream-visions. CONCLUSION: Whether literal or invented, the Preface deepens the poem's central drama about the fragility of creative vision.",
+      "themes": [
+        "Dreams, Fragments, and Fragility",
+        "Creative Imagination & Meta-Poetry"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Late, late yestreen I saw the new Moon,\nWith the old Moon in her arms;\nAnd I fear, I fear, my Master dear!\nWe shall have a deadly storm.",
+      "work": "Dejection: An Ode",
+      "where": "Epigraph (Ballad of Sir Patrick Spence)",
+      "priority": 2,
+      "meaning": "Last night I saw the bright crescent of the new moon cradling the faint outline of the old moon. I fear, my dear master, that a terrible storm is coming.",
+      "analysis": "Quoted from the traditional Scottish ballad in Thomas Percy's 'Reliques of Ancient English Poetry' (1765). Sets up the weather omen—a literal storm coming outside, and a psychological storm inside the poet's mind.",
+      "rtcTemplate": "IDENTIFY: These four lines form the epigraph to Samuel Taylor Coleridge's 'Dejection: An Ode' (1802), quoted from the traditional Scottish 'Ballad of Sir Patrick Spence' (from Percy's Reliques). CONTEXT: Coleridge places this folk-ballad warning right before Stanza I, where he observes the exact same moon formation on a calm April night. MEANING: A sailor warns his master that seeing the faint dark disc of the old moon held inside the bright crescent of the new moon is a sure sign of a 'deadly storm'. COMMENT: (1) Folk tradition: Links Coleridge's personal psychological crisis to ancient oral balladry, a key Romantic influence. (2) Foreshadowing: Predicts both the literal night storm that erupts in Stanza VII and the emotional tempest raging inside the speaker. (3) Irony of longing: Unlike the terrified sailor, Coleridge actually welcomes the coming storm in Stanza I, hoping it will shake him out of numbness. (4) Structural anchor: The epigraph launches the poem's conversational opening ('Well! If the Bard was weather-wise...'). CONCLUSION: The epigraph establishes the weather-omen motif that binds the entire ode from calm dread to raging storm.",
+      "themes": [
+        "Nature: Sublime Chaos vs Inner Projection",
+        "Joy, Despair, and Emotional Paralysis"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Those sounds which oft have raised me, whilst they awed,\nAnd sent my soul abroad,\nMight now perhaps their wonted impulse give,\nMight startle this dull pain, and make it move and live!",
+      "work": "Dejection: An Ode",
+      "where": "Stanza I, lines 17-20",
+      "priority": 2,
+      "meaning": "The speaker hopes that the loud storm winds and driving rain—which used to uplift and inspire his soul—might at least shock his dead, sluggish pain into feeling alive again.",
+      "analysis": "Shows how desperate his numbness is: he doesn't even ask for happiness anymore, just for his pain to 'move and live' instead of lying frozen. 'Raised me, whilst they awed' recalls the Romantic Sublime.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza I (lines 17–20) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Having spotted the moon omen of an approaching storm while a dull breeze moans on his Aeolian lute, the speaker wishes the storm would break violently right now. MEANING: He hopes the fierce wind and slanting rain—sounds that once lifted and awed his spirit—might deliver their usual shock ('wonted impulse') and jolt his numb sorrow into movement and life. COMMENT: (1) Paradox of pain: Feeling sharp pain is better than feeling nothing; he begs the storm to make his pain 'move and live'. (2) Memory of the Sublime: 'Raised me, whilst they awed' describes how stormy Nature used to awaken his imagination. (3) Dramatic irony: He still half-hopes Nature can jump-start his soul—an illusion he will reject in Stanzas III–IV. (4) Rising rhythm: The urgent verbs ('startle', 'move', 'live') build tension after the sleepy calm of the opening. CONCLUSION: These lines reveal the depth of Coleridge's emotional paralysis, setting up the bleak self-diagnosis of Stanza II.",
+      "themes": [
+        "Joy, Despair, and Emotional Paralysis",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "A grief without a pang, void, dark, and drear,\nA stifled, drowsy, unimpassioned grief,\nWhich finds no natural outlet, no relief,\nIn word, or sigh, or tear—",
+      "work": "Dejection: An Ode",
+      "where": "Stanza II, lines 21-24",
+      "priority": 3,
+      "meaning": "An empty, dark, dreary sorrow with no sharp sting—a choked, sleepy, unfeeling grief that cannot escape naturally through words, sighs, or tears.",
+      "analysis": "One of the most accurate descriptions of clinical depression in English poetry. Unlike tragic heartbreak that finds release in weeping, this 'unimpassioned grief' locks the poet inside a silent emotional vacuum.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza II (lines 21–24) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: After wishing in Stanza I that a storm would shock his 'dull pain' into life, the speaker now defines the exact nature of that pain. MEANING: His sorrow has no sharp stab ('without a pang'); it is empty, dark, dreary, choked, and numb, unable to find any natural release in speech, sighing, or crying. COMMENT: (1) Psychological realism: Coleridge captures modern depression—not loud weeping, but deadened apathy ('stifled, drowsy, unimpassioned'). (2) Heavy diction: Monosyllables like 'void, dark, and drear' slow the line down like a heavy weight. (3) Blocked expression: For a poet, having no outlet in 'word' means artistic death as well as emotional suffering. (4) Anti-ode tone: Traditional odes celebrate joy or heroism; Coleridge turns the form inward to anatomize numbness. CONCLUSION: This unforgettable definition of silent despair explains why the speaker cannot respond to the beautiful night sky that follows.",
+      "themes": [
+        "Joy, Despair, and Emotional Paralysis"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Yon crescent Moon, as fixed as if it grew\nIn its own cloudless, starless lake of blue;\nI see them all so excellently fair,\nI see, not feel, how beautiful they are!",
+      "work": "Dejection: An Ode",
+      "where": "Stanza II, lines 35-38",
+      "priority": 3,
+      "meaning": "Looking at the crescent moon resting like a flower in a clear blue patch of sky, the speaker admits he can clearly see how extraordinarily lovely the night sky is, yet he feels nothing inside.",
+      "analysis": "The famous split between 'seeing' (cold, accurate perception) and 'feeling' (emotional response). Critics call this 'double consciousness': his poetic eye still notices every subtle colour, but his heart is frozen.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza II (lines 35–38) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Throughout Stanza II, the speaker has described the yellow-green sunset, thin clouds, and gliding stars with a 'blank' eye. Here he sums up his alienation from Nature. MEANING: He sees the crescent moon fixed in a clear blue gap of sky and recognizes that the whole scene is 'excellently fair', yet confesses: 'I see, not feel, how beautiful they are!' COMMENT: (1) Double consciousness: His sensory eye works brilliantly (painting the 'lake of blue'), but his emotional capacity is paralyzed. (2) Epigrammatic paradox: The contrast 'see, not feel' sums up the tragedy of the Romantic poet losing his connection to Nature. (3) Anti-Wordsworthian crisis: In 'Tintern Abbey', seeing Nature immediately sparks 'joy / Of elevated thoughts'; here, sight stops at the surface. (4) Aesthetic honesty: As Humphry House notes, Coleridge's self-analysis is sharp and mature, free of cheap self-pity. CONCLUSION: This devastating confession prepares for Stanza III–IV's realization that beauty must come from within.",
+      "themes": [
+        "Joy, Despair, and Emotional Paralysis",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Joy, virtuous Lady! Joy that ne'er was given,\nSave to the pure, and in their purest hour,\nLife, and Life's effluence, cloud at once and shower,\nJoy, Lady! is the spirit and the power,\nWhich wedding Nature to us gives in dower\nA new Earth and new Heaven,",
+      "work": "Dejection: An Ode",
+      "where": "Stanza V, lines 64-69",
+      "priority": 3,
+      "meaning": "Joy—given only to the pure-hearted in their best moments—is both life itself and what flows out from life, like a cloud and the rain it pours. Joy is the spiritual power that marries humanity to Nature, giving us a renewed Earth and Heaven as a wedding gift.",
+      "analysis": "Defines Coleridge's central concept of 'Joy': not shallow fun, but the deep inner harmony that activates imagination and unites soul with world. 'Wedding Nature' echoes the 'wedding garment' of Stanza IV.",
+      "rtcTemplate": "IDENTIFY: These lines are from Stanza V (lines 64–69) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: After arguing in Stanza IV that a 'light' and 'sweet and potent voice' must issue from the soul to make Nature live, the speaker now names that inner force. MEANING: Addressing the 'virtuous Lady', he identifies that creative force as 'Joy'—a sacred gift reserved for the pure of heart. Joy is both life and its outflow ('cloud at once and shower'), the power that marries us to Nature and gives us 'A new Earth and new Heaven' as a dowry. COMMENT: (1) Joy as creative energy: As Humphry House notes, this Joy is the same 'deep delight' that builds the dome in 'Kubla Khan'—the fuel of Secondary Imagination. (2) Marriage metaphor: 'Wedding Nature' and 'dower' continue Stanza IV's 'wedding garment', presenting harmony with Nature as a spiritual union. (3) Biblical echo: 'New Earth and new Heaven' recalls the Book of Revelation, elevating poetic perception to spiritual rebirth. (4) Paradox of unity: 'Cloud at once and shower' means Joy is both the source and the gift it gives. CONCLUSION: Stanza V provides the positive philosophical answer to the poem's gloom: inner Joy is the true creator of beauty.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Joy, Despair, and Emotional Paralysis"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Joy is the sweet voice, Joy the luminous cloud—\nWe in ourselves rejoice!\nAnd thence flows all that charms or ear or sight,\nAll melodies the echoes of that voice,\nAll colours a suffusion from that light.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza V, lines 71-75",
+      "priority": 2,
+      "meaning": "Joy is both the inner music and the inner light. When we rejoice within ourselves, everything delightful to our ears and eyes flows from that inner Joy—all music is its echo, and all beauty of colour is its glow.",
+      "analysis": "Summarizes Coleridge's aesthetic theory in five crystal-clear lines: art and beauty in the external world are echoes and reflections of the soul's own Joy.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza V (lines 71–75) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Having introduced Joy as the 'beautiful and beauty-making power' that weds us to Nature, Coleridge explains how Joy transforms everything we hear and see. MEANING: Joy is itself the 'sweet voice' and 'luminous cloud' of Stanza IV. Because 'We in ourselves rejoice', all pleasant sounds are merely echoes of our inner voice, and all lovely colours are light spilling out from within. COMMENT: (1) Internal aesthetics: Beauty is not sitting passively in rocks and trees; it is radiated by a joyful human spirit. (2) Sensory synthesis: 'Echoes' (sound) and 'suffusion from that light' (sight) show Joy animating every sense. (3) Triumphant short line: 'We in ourselves rejoice!' stands out briefly and powerfully amid longer lines. (4) Tragic contrast: The speaker knows this truth intellectually, even though he himself can no longer feel that Joy. CONCLUSION: These lines crown the philosophical argument of the ode before Stanza VI explains how Coleridge lost his own Joy.",
+      "themes": [
+        "Nature: Sublime Chaos vs Inner Projection",
+        "Joy, Despair, and Emotional Paralysis"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "There was a time when, though my path was rough,\nThis joy within me dallied with distress,\nAnd all misfortunes were but as the stuff\nWhence Fancy made me dreams of happiness:\nFor hope grew round me, like the twining vine,\nAnd fruits, and foliage, not my own, seemed mine.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza VI, lines 76-81",
+      "priority": 2,
+      "meaning": "Once, even when life was hard, inner Joy played lightly with his troubles, turning every misfortune into raw material for happy daydreams. Hope wrapped around him like a climbing vine, making borrowed blessings feel like his own.",
+      "analysis": "Note the famous opening 'There was a time'—echoed by Wordsworth's 'Immortality Ode' ('There was a time when meadow, grove, and stream'). The vine simile beautifully captures how youthful hope borrows joy from others' happiness.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza VI (lines 76–81) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: After celebrating the creative power of Joy in Stanza V, Coleridge turns to his own past to show that he once possessed this gift—and to explain how he lost it. MEANING: In earlier days, despite a 'rough' life, inner Joy toyed with his troubles and let Fancy spin dreams of happiness out of misfortune. Hope grew over him like a climbing vine, making others' fruits and leaves seem his own. COMMENT: (1) Dialogue with Wordsworth: 'There was a time' directly parallels the opening of Wordsworth's 'Immortality Ode', written in the same 1802 crisis. (2) Organic simile: Hope as a 'twining vine' shows natural, effortless growth—contrasting with the 'viper thoughts' of Stanza VII. (3) Fancy vs Imagination: Here 'Fancy' playfully rearranges troubles into pleasant dreams, before the next lines mourn the deeper 'shaping spirit of Imagination'. (4) Poignant irony: 'Not my own, seemed mine' hints at his vicarious happiness in the Wordsworth circle before estrangement set in. CONCLUSION: By recalling his hopeful youth, Coleridge sharpens the tragedy of the creative collapse he confesses next.",
+      "themes": [
+        "Joy, Despair, and Emotional Paralysis",
+        "Creative Imagination & Meta-Poetry"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "But now afflictions bow me down to earth:\nNor care I that they rob me of my mirth;\nBut oh! each visitation\nSuspends what nature gave me at my birth,\nMy shaping spirit of Imagination.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza VI, lines 82-86",
+      "priority": 3,
+      "meaning": "Now heavy sorrows crush him to the ground. He doesn't even mind losing his cheerfulness; what truly breaks him is that every wave of grief freezes his inborn poetic gift—his 'shaping spirit of Imagination'.",
+      "analysis": "One of the most quoted passages in Romanticism. 'My shaping spirit of Imagination' is Coleridge's own poetic name for what Biographia Literaria calls Secondary Imagination—the power that forms and unifies.",
+      "rtcTemplate": "IDENTIFY: These lines are from Stanza VI (lines 82–86) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Contrasting his hopeful youth (lines 76–81) with his present misery, the speaker reveals the true tragedy of his suffering. MEANING: Sorrows ('afflictions') now crush him down. He does not care that they steal his everyday cheerfulness ('mirth'); what hurts most is that each attack of grief paralyzes ('Suspends') his birthright—his 'shaping spirit of Imagination'. COMMENT: (1) 'Shaping spirit of Imagination': Defines imagination as an active, form-giving force (anticipating Secondary Imagination in Biographia Literaria). (2) Hierarchy of loss: Losing 'mirth' is trivial compared to losing poetic creativity; for Coleridge, art is life itself. (3) 'Suspends', not destroys: The verb hints that the gift is frozen rather than permanently dead—though it feels lost. (4) Emotional climax: The broken exclamation 'But oh!' mirrors the weight crushing him down. CONCLUSION: These lines crystallize the Romantic fear of losing creative vision, linking 'Dejection' directly to Wordsworth's 'Immortality Ode'.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Joy, Despair, and Emotional Paralysis"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And haply by abstruse research to steal\nFrom my own nature all the natural man—\nThis was my sole resource, my only plan:\nTill that which suits a part infects the whole,\nAnd now is almost grown the habit of my soul.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza VI, lines 89-93",
+      "priority": 3,
+      "meaning": "To avoid feeling unbearable pain, his only coping strategy was to bury himself in dry, abstract philosophy ('abstruse research') to numb his natural emotions—until that cold analytical habit infected his entire being and replaced his poetic soul.",
+      "analysis": "Coleridge's honest self-diagnosis: he used German metaphysics and abstract study as a painkiller against domestic misery, only to find that cold analysis killed his poetic instinct ('the natural man').",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza VI (lines 89–93) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Having mourned the suspension of his 'shaping spirit of Imagination', the speaker explains how he tried to survive his emotional pain—and how that cure backfired. MEANING: Trying to be patient and stop feeling, his only plan was to use 'abstruse research' (difficult, abstract philosophy) to steal away his natural feelings—until a coping tool meant for part of his life infected his whole mind and became his soul's permanent habit. COMMENT: (1) Reason vs Imagination: A classic Romantic warning—excessive abstract intellect ('abstruse research') starves emotion and poetic creativity. (2) Disease metaphor: 'Infects the whole' treats cold metaphysics like a spreading sickness that crowds out 'the natural man'. (3) Biographical truth: Around 1801–02, Coleridge turned heavily to Kantian philosophy as his marriage and health collapsed. (4) Formal irony: The tight, epigrammatic rhyme ('whole' / 'soul') locks the stanza shut like a prison door. CONCLUSION: This ruthless self-analysis makes 'Dejection' a tragedy not just of bad luck, but of a poet numbing himself with intellect.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Joy, Despair, and Emotional Paralysis"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Hence, viper thoughts, that coil around my mind,\nReality's dark dream!\nI turn from you, and listen to the wind,\nWhich long has raved unnoticed.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza VII, lines 94-97",
+      "priority": 2,
+      "meaning": "Go away, poisonous thoughts coiling around my mind—this dark nightmare of waking reality! I turn away from you and pay attention to the storm wind that has been howling outside while I was lost in thought.",
+      "analysis": "Marks the dramatic turn outward from brooding introspection to the raging storm predicted in Stanza I. Humphry House noted this sudden shift feels slightly abrupt, yet 'Reality's dark dream' is a striking oxymoron.",
+      "rtcTemplate": "IDENTIFY: These lines open Stanza VII (lines 94–97) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Having traced his creative death to grief and 'abstruse research' in Stanza VI, the speaker forcefully pushes those brooding thoughts away and notices the storm that has finally arrived. MEANING: He banishes his 'viper thoughts'—calling his grim self-analysis 'Reality's dark dream'—and turns to listen to the wind that has been raging unnoticed outside. COMMENT: (1) Serpent metaphor: 'Viper thoughts, that coil around my mind' contrasts sharply with the fruitful 'twining vine' of youthful hope in Stanza VI. (2) Oxymoron: 'Reality's dark dream' suggests that waking reality has become a suffocating nightmare worse than sleep. (3) Structural pivot: Humphry House observes that this abrupt break challenges the poem's unity, yet it realistically mimics a mind snapping out of obsession. (4) Return to Stanza I: Listening to the wind reconnects the poem to the Aeolian lute and storm omen of the opening. CONCLUSION: By turning outward to the storm, Coleridge moves from paralyzing self-analysis toward dramatic imagination.",
+      "themes": [
+        "Joy, Despair, and Emotional Paralysis",
+        "Dreams, Fragments, and Fragility"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Mad Lutanist! who in this month of showers,\nOf dark-brown gardens, and of peeping flowers,\nMak'st Devils' yule, with worse than wintry song,\nThe blossoms, buds, and timorous leaves among.\nThou Actor, perfect in all tragic sounds!\nThou mighty Poet, e'en to frenzy bold!",
+      "work": "Dejection: An Ode",
+      "where": "Stanza VII, lines 104-109",
+      "priority": 2,
+      "meaning": "The speaker addresses the storm wind as a wild, frenzied lute-player celebrating a 'Devils' Christmas' in April among spring buds, and calls it a tragic actor and a bold, inspired poet.",
+      "analysis": "Ironically, while Coleridge mourns that he has lost his poetic power, he writes some of the most vivid, energetic poetry in the whole ode—projecting his own tragic drama onto the wind as 'Mad Lutanist' and 'mighty Poet'.",
+      "rtcTemplate": "IDENTIFY: These lines are from Stanza VII (lines 104–109) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Hearing the storm wind shriek across his Aeolian lute like a tortured scream, the speaker personifies the wind as an artist performing amidst April blossoms. MEANING: He hails the wind as a 'Mad Lutanist' playing a demonic, wintry song ('Devils' yule') among spring flowers and timid leaves, and praises it as a master tragic 'Actor' and a 'mighty Poet, e'en to frenzy bold!' COMMENT: (1) The Aeolian harp inverted: Normally a gentle wind-harp symbolizes harmonious inspiration; here it screams in Gothic frenzy. (2) Seasonal contrast: 'Devils' yule' (unholy winter revelry) clashing with April's 'peeping flowers' mirrors his inner despair invading spring. (3) Platonic frenzy: 'Mighty Poet, e'en to frenzy bold' echoes the inspired poet of 'Kubla Khan'. (4) Central paradox: Even while claiming he cannot write poetry, Coleridge displays dazzling imaginative power right here. CONCLUSION: These lines show Coleridge projecting his own tragic energy onto the storm, proving his poetic gift is not wholly dead.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "The Supernatural & The Poet as Outcast Prophet"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "With light heart may she rise,\nGay fancy, cheerful eyes,\nJoy lift her spirit, joy attune her voice;\nTo her may all things live, from pole to pole,\nTheir life the eddying of her living soul!\nO simple spirit, guided from above,\nDear Lady! friend devoutest of my choice,\nThus mayest thou ever, evermore rejoice.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza VIII, lines 132-139",
+      "priority": 2,
+      "meaning": "He prays that the Lady wakes with a light heart, cheerful eyes, and Joy lifting her spirit and voice, so that the entire universe comes alive for her—everything energized by the swirling power of her own living soul.",
+      "analysis": "A generous, selfless ending. Even though Coleridge himself remains trapped in midnight dejection, he blesses the Lady (originally Sara Hutchinson, then Wordsworth) with the very 'Joy' he has lost. 'Eddying of her living soul' repeats the whirlpool/fountain idea of inner vitality.",
+      "rtcTemplate": "IDENTIFY: These are the closing eight lines (lines 132–139) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: At midnight, sleepless while the storm quiets outside, the speaker prays that 'gentle Sleep' visits the Lady and that the storm brings no harm. Here he offers his final blessing. MEANING: He wishes that she wakes light-hearted, with joyful imagination ('Gay fancy') and 'Joy' tuning her voice, so that everything from pole to pole lives through the swirling energy ('eddying') of her own vibrant soul. He blesses her—his 'friend devoutest of my choice'—to rejoice forever. COMMENT: (1) Selfless generosity: Rather than ending in bitter self-pity, Coleridge passes the torch of Joy to the Lady (originally Sara Hutchinson, and in 1802 also Wordsworth). (2) Circular unity: 'Joy lift her spirit' and 'living soul' tie back to Stanzas IV–V's philosophy that inner Joy gives life to the world. (3) Whirlpool metaphor: 'Eddying' suggests a dynamic, self-renewing centre of energy radiating outward. (4) Contrast with Wordsworth: Whereas Wordsworth's 'Immortality Ode' ends in personal consolation, Coleridge's ends in personal loss redeemed only by blessing another. CONCLUSION: The ode closes in quiet tenderness, affirming the power of Joy even from inside the poet's own darkness.",
+      "themes": [
+        "Joy, Despair, and Emotional Paralysis",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Could I revive within me\nHer symphony and song,\nTo such a deep delight 'twould win me,",
+      "work": "Kubla Khan",
+      "where": "Part 2, lines 42-44",
+      "priority": 2,
+      "meaning": "If only the speaker could reawaken the Abyssinian maid's music inside himself, it would fill him with such profound creative joy that he could recreate Xanadu in poetry.",
+      "analysis": "Humphry House famously highlights how 'Could' can be read two ways: stressed heavily it sounds like regretful failure ('if only I could, but I can't'), whereas read lightly as an open condition it expresses confident creative potential fitting Coleridge's 1797–98 peak.",
+      "rtcTemplate": "IDENTIFY: These lines are from Part 2 (lines 42–44) of Coleridge's 'Kubla Khan' (1816). CONTEXT: Right after recalling his vision of an Abyssinian maid playing a dulcimer and singing of Mount Abora, the speaker reflects on what recovering her music would mean for him as a poet. MEANING: He says that if he could revive her 'symphony and song' within his own mind, it would transport him to 'deep delight'—the creative joy needed to build the pleasure-dome 'in air'. COMMENT: (1) Two ways to read 'Could': Humphry House points out that heavy stress on 'Could' implies failure, while light stress makes it an open, hopeful possibility. (2) Biographical fit: Written in 1797–98 when Coleridge was just discovering his poetic strength, the open, confident reading fits best. (3) Inner revival: Inspiration is not copied from outside; it must be 'revived within me'. (4) Link to 'Dejection': 'Deep delight' here is the exact positive counterpart to the 'Joy' he later mourns losing in 'Dejection: An Ode'. CONCLUSION: These three lines hinge the entire poem on the relationship between inner delight and poetic creation.",
+      "themes": [
+        "Creative Imagination & Meta-Poetry",
+        "Dreams, Fragments, and Fragility"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "'Tis of a little child\nUpon a lonesome wild,\nNot far from home, but she hath lost her way:\nAnd now moans low in bitter grief and fear,\nAnd now screams loud, and hopes to make her mother hear.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza VII, lines 121-125",
+      "priority": 2,
+      "meaning": "As the storm calms, the wind's softer sound reminds the speaker of a tender story about a little girl lost on a lonely moor not far from home—first moaning softly in fear, then screaming loudly hoping her mother hears.",
+      "analysis": "A quiet tribute to William Wordsworth: in the 1802 draft, Coleridge named 'William' instead of 'Otway', referring directly to Wordsworth's ballad 'Lucy Gray'. It also mirrors Coleridge's own lost, lonely spirit.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza VII (lines 121–125) of Coleridge's 'Dejection: An Ode' (1802). CONTEXT: After the storm wind has raged like a defeated army, a pause of silence falls, and the wind tells a gentler, sadder tale—'As Otway's self had framed the tender lay'. MEANING: The softer wind sounds like a little child lost on a lonely moor near her home, alternating between low moans of fear and loud screams hoping her mother will hear. COMMENT: (1) Hidden tribute to Wordsworth: In his 1802 draft, Coleridge wrote 'Wordsworth's self' instead of 'Otway's', alluding to Wordsworth's 'Lucy Gray'. (2) Emotional projection: The lost child 'not far from home' mirrors Coleridge's own alienation—so close to beauty and love, yet unable to reach them. (3) Contrast of sounds: Moves from the violent battle-roar earlier in Stanza VII to intimate human pathos. (4) Transition to peace: Softening the storm prepares for the quiet midnight blessing in Stanza VIII. CONCLUSION: Through the lost child's voice, Coleridge channels his private loneliness into tender, universal sympathy.",
+      "themes": [
+        "Joy, Despair, and Emotional Paralysis",
+        "Nature: Sublime Chaos vs Inner Projection"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Well! If the Bard was weather-wise, who made\nThe grand old ballad of Sir Patrick Spence,\nThis night, so tranquil now, will not go hence\nUnroused by winds, that ply a busier trade\nThan those which mould yon cloud in lazy flakes,\nOr the dull sobbing draft, that moans and rakes\nUpon the strings of this Aeolian lute,\nWhich better far were mute.",
+      "work": "Dejection: An Ode",
+      "where": "Stanza I, lines 1-8",
+      "priority": 2,
+      "meaning": "The speaker opens in a conversational tone, recalling the old ballad of Sir Patrick Spence. Even though the night looks calm right now, he predicts a fierce storm will soon rise, replacing the lazy breeze that weakly moans across his Aeolian lute (wind harp)—a lute that would be better off silent.",
+      "analysis": "Establishes the 'Conversation Poem' opening before the ode shifts into Pindaric grandeur. The Aeolian lute (an instrument played passively by the wind) symbolizes the poet's own depressed, passive mind waiting for external inspiration.",
+      "rtcTemplate": "IDENTIFY: These opening lines (Stanza I, lines 1–8) are from Samuel Taylor Coleridge's 'Dejection: An Ode' (1802, published 1817). CONTEXT: Written during Coleridge's period of marital unhappiness, ill-health, and creative crisis, the poem begins right after an epigraph from the 'Ballad of Sir Patrick Spence', which warns of a deadly storm. MEANING: Looking at the deceptive calm of the April night, the speaker says that if the old ballad-maker knew the weather, this quiet evening will soon be shaken by fierce winds, unlike the weak, 'dull sobbing draft' now moaning across his Aeolian lute. COMMENT: (1) Conversational opening: The exclamation 'Well!' mimics natural speech, echoing Coleridge's earlier Conversation Poems before rising into formal ode diction. (2) The Aeolian lute: As Allan Grant notes, the wind-harp symbolizes the passive poet waiting for Nature to play upon his mind—an image Coleridge will overturn in Stanzas IV–VII. (3) Mood of paralysis: Words like 'dull', 'sobbing', 'moans', and 'better far were mute' project his inner numbness onto the breeze. (4) Exam accuracy note: The SOL study notes misprint 'lute' as 'kite' in Stanza VII; always write 'Aeolian lute'. CONCLUSION: These lines set up the contrast between outer calm and inner deadness that drives the rest of the ode.",
+      "themes": [
+        "Loss of Creative Joy",
+        "Nature as Mirror of the Soul",
+        "Conversation Poem Meets Ode"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "All this long eve, so balmy and serene,\nHave I been gazing on the western sky,\nAnd its peculiar tint of yellow green:\nAnd still I gaze—and with how blank an eye!",
+      "work": "Dejection: An Ode",
+      "where": "Stanza II, lines 28-31",
+      "priority": 2,
+      "meaning": "Throughout this mild, peaceful evening, the speaker has been staring at the unusual yellow-green glow of the sunset in the western sky, yet his eyes remain completely empty and unmoved.",
+      "analysis": "Captures the exact moment of emotional dissociation: the eye perceives the rare beauty ('peculiar tint of yellow green'), but the heart feels nothing ('blank an eye!'). Exam tip: SOL notes accidentally print 'skyscraper' for 'western sky' here—always quote 'western sky'.",
+      "rtcTemplate": "IDENTIFY: These lines are from Stanza II (lines 28–31) of Samuel Taylor Coleridge's 'Dejection: An Ode' (1802). CONTEXT: After defining his depression as 'A grief without a pang, void, dark, and drear' at the start of Stanza II, the speaker describes his evening spent watching the sunset. MEANING: Although the evening is warm and peaceful ('balmy and serene') and the western sky glows with a rare shade of yellow-green, he stares at it with a completely empty, unfeeling gaze ('how blank an eye!'). COMMENT: (1) Keen observation vs dead feeling: The precise colour detail ('peculiar tint of yellow green') proves Coleridge has not lost his poetic eye, only his emotional response. (2) Emotional numbness: The phrase 'blank an eye' foreshadows the stanza's climax, 'I see, not feel, how beautiful they are!'. (3) Contrast with Wordsworth: In 'Tintern Abbey', gazing at a calm sky heals the mind; here, gazing only highlights inner emptiness. (4) Exam accuracy note: The SOL notes misprint 'western sky' as 'skyscraper'; always quote 'western sky'. CONCLUSION: This quiet moment of failed perception prepares for Coleridge's radical claim that beauty must come from within.",
+      "themes": [
+        "Loss of Creative Joy",
+        "Nature as Mirror of the Soul"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Enveloping the Earth—\nAnd from the soul itself must there be sent\nA sweet and potent voice, of its own birth,\nOf all sweet sounds the life and element!",
+      "work": "Dejection: An Ode",
+      "where": "Stanza IV, lines 55-58",
+      "priority": 2,
+      "meaning": "Wrapping the whole earth in its glow, this inner light must be joined by a sweet, powerful voice born inside the soul itself—a voice that gives life and meaning to every sweet sound in Nature.",
+      "analysis": "Completes the famous 'light and voice' manifesto of Stanza IV. Just as the soul projects light onto the landscape, it also supplies the music ('sweet and potent voice') that makes Nature's sounds meaningful.",
+      "rtcTemplate": "IDENTIFY: These lines conclude Stanza IV (lines 55–58) of Samuel Taylor Coleridge's 'Dejection: An Ode' (1802). CONTEXT: Just before this, Coleridge has declared 'we receive but what we give' and argued that a 'fair luminous cloud' (inner light) must issue from the soul to transform an 'inanimate cold world'. MEANING: Alongside that inner light wrapping the earth, the soul itself must send out a sweet, powerful music of its own making, which is the true source and life of all beautiful sounds. COMMENT: (1) Poetics of projection: Coleridge pairs inner 'light' (vision) with inner 'voice' (imagination), showing that the mind actively creates what it perceives. (2) Rejection of passivity: 'Of its own birth' directly refutes the passive Aeolian-lute model of Stanza I—the soul is the musician, not merely the instrument. (3) Musicality: The alliteration of 'sweet and potent voice' and 'sweet sounds' enacts the very harmony he describes. (4) Link to 'Kubla Khan': This 'sweet and potent voice' recalls the 'symphony and song' of the Abyssinian maid that empowers the poet to build in air. CONCLUSION: These lines crown Stanza IV's philosophical argument, defining Romantic imagination as an active, self-born creative power.",
+      "themes": [
+        "Loss of Creative Joy",
+        "Nature as Mirror of the Soul",
+        "Imagination and Creation"
+      ],
+      "askedInPYQ": false
+    }
+  ],
+  "pyqs": [
+    {
+      "question": "O Lady! we receive but what we give, / And in our life alone does Nature live: / Ours is her wedding garment, ours her shroud! (also asked as 8-line extract through 'A light, a glory, a fair luminous cloud')",
+      "type": "RTC",
+      "timesAsked": 2,
+      "plan": [
+        "IDENTIFY: Stanza IV (lines 47–49 or 47–54) of Coleridge's 'Dejection: An Ode' (1802, collected 1817).",
+        "CONTEXT: Speaker fails to feel the beauty of the night sky (Stanza II) and explains to the 'Lady' (Sara Hutchinson / Wordsworth) why outward Nature cannot heal him.",
+        "MEANING: Nature has no independent spiritual life; we project our inner mood onto it, dressing it in a wedding dress (joy) or funeral shroud (grief).",
+        "COMMENT: (1) Challenges Wordsworth's pantheism in 'Tintern Abbey'. (2) German Idealist influence (Kant/Schelling: mind shapes reality). (3) 'Wedding garment' vs 'shroud' antithesis. (4) 'Luminous cloud' anticipates Joy in Stanza V.",
+        "CONCLUSION: Central philosophical statement of the ode—inner Joy, not outer Nature, gives life to the world."
+      ],
+      "openingLine": "These celebrated lines form the philosophical heart of Stanza IV of Samuel Taylor Coleridge's 'Dejection: An Ode' (1802), where the poet redefines the Romantic relationship between the human mind and Nature.",
+      "mustQuote": [
+        "we receive but what we give",
+        "Ours is her wedding garment, ours her shroud!",
+        "from the soul itself must issue forth"
+      ]
+    },
+    {
+      "question": "Though I should gaze for ever / On that green light that lingers in the west : / I may not hope from outward forms to win / The passion and the life, whose fountains are within.",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: Stanza III (lines 43–46) of Coleridge's 'Dejection: An Ode' (1802).",
+        "CONTEXT: Follows Stanza II's confession 'I see, not feel, how beautiful they are!' while watching the yellow-green sunset.",
+        "MEANING: Staring at external Nature ('outward forms') is a 'vain endeavour' because passion and vitality originate inside the soul.",
+        "COMMENT: (1) Rejects Wordsworth's belief that Nature feeds the soul. (2) 'Fountains are within' parallels 'Kubla Khan' and Romantic creativity metaphors. (3) Captures emotional paralysis. (4) Note PYQ typo 'who fountains'—always write 'whose fountains'.",
+        "CONCLUSION: Pivots the ode inward from the western sky to the poet's own soul."
+      ],
+      "openingLine": "These poignant lines conclude Stanza III of Samuel Taylor Coleridge's 'Dejection: An Ode' (1802), marking the moment the speaker abandons his hope that external Nature can cure his inner numbness.",
+      "mustQuote": [
+        "outward forms",
+        "whose fountains are within",
+        "I see, not feel, how beautiful they are!"
+      ]
+    },
+    {
+      "question": "To such a deep delight 'twould win me, / That with music loud and long, / I would build that dome in air, / That sunny dome! those caves of ice!",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: Part 2 (lines 44–47) of Coleridge's 'Kubla Khan; or, A Vision in a Dream. A Fragment' (1816).",
+        "CONTEXT: Speaker shifts from Kubla's stone palace (lines 1–36) to his own vision of the Abyssinian maid's song.",
+        "MEANING: Reviving her music would fill him with 'deep delight' and let him recreate Xanadu's dome and ice caves imaginatively through poetry ('music loud and long').",
+        "COMMENT: (1) Meta-poetry: contrasts emperor's physical decree with poet's creation 'in air'. (2) Reconciliation of opposites ('sunny dome' + 'caves of ice'). (3) 'Deep delight' parallels Joy in 'Dejection'. (4) Unifies Part 1 and Part 2.",
+        "CONCLUSION: Affirms the supreme power of poetic imagination to make listeners see invisible worlds."
+      ],
+      "openingLine": "These ecstatic lines from Part 2 of Samuel Taylor Coleridge's 'Kubla Khan' (published 1816) reveal the poem's true subject: the transformative power of poetic imagination.",
+      "mustQuote": [
+        "deep delight",
+        "build that dome in air",
+        "That sunny dome! those caves of ice!"
+      ]
+    },
+    {
+      "question": "‘We project a meaning upon nature and whatever we receive from nature is only a reflection of our Minds’. Discuss with reference to Coleridge’s ‘Dejection: An Ode’.",
+      "type": "Essay",
+      "timesAsked": 2,
+      "plan": [
+        "Intro: Introduce 'Dejection: An Ode' (1802) and Coleridge's shift from early pantheism ('The Eolian Harp', 'Frost at Midnight') to subjective projection.",
+        "Body 1 (Stanzas I–II): The 'see, not feel' split—eyes perceive the yellow-green sky and crescent moon accurately, yet 'grief without a pang' blocks emotional response.",
+        "Body 2 (Stanzas III–IV): Direct rebuttal of Wordsworth—'we receive but what we give', 'wedding garment' vs 'shroud', 'inanimate cold world'. Link to Kant/German Idealism.",
+        "Body 3 (Stanza V): 'Joy' as the 'luminous cloud' and 'sweet voice' that marries soul to Nature.",
+        "Body 4 (Stanzas VI–VII): Why projection failed for Coleridge ('afflictions', 'abstruse research') and how he projects his own tragic storm onto the wind ('Mad Lutanist').",
+        "Conclusion: Nature is a mirror/screen; Stanza VIII blesses the Lady with the inner Joy that keeps Nature alive."
+      ],
+      "openingLine": "In 'Dejection: An Ode' (1802), Samuel Taylor Coleridge stages a quiet revolution within Romanticism by arguing that Nature possesses no independent healing power—instead, the human mind projects its own inner light or darkness onto the natural world.",
+      "mustQuote": [
+        "I see, not feel, how beautiful they are!",
+        "O Lady! we receive but what we give",
+        "Ours is her wedding garment, ours her shroud!",
+        "Joy is the sweet voice, Joy the luminous cloud"
+      ]
+    },
+    {
+      "question": "Coleridge’s “Kubla Khan” is a poem about the creative process that symbolically depicts the fragility of the original dream while affirming the conscious working of imagination. Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Present 'Kubla Khan' (1816) as a meta-poem (George Watson: 'a poem about poetry') balancing dream fragility with deliberate craft.",
+        "Body 1 (The Preface & Fragility): Opium dream, Purchas's Pilgrimage, and the 'person on business from Porlock'—symbolizing how fragile inspiration is against mundane reality. Also note 'ancestral voices prophesying war' threatening paradise.",
+        "Body 2 (Part 1—Conscious Craft & Reconciliation): Kubla's deliberate 'decree' ('So twice five miles'), the violent chasm/fountain (unconscious energy), and the dome's shadow reconciling opposites ('sunny pleasure-dome with caves of ice').",
+        "Body 3 (Part 2—Poetic Recreation): Abyssinian maid as Muse. 'Could I revive within me' (Humphry House's open reading) + building 'in air' through 'music loud and long'.",
+        "Body 4 (Ending—Platonic Inspiration): 'Flashing eyes', 'holy dread', 'milk of Paradise' affirm the poet's visionary triumph.",
+        "Conclusion: Fragility and mastery coexist—the poem dramatises loss in the Preface while proving conscious imaginative control in its verse."
+      ],
+      "openingLine": "Samuel Taylor Coleridge's 'Kubla Khan' (published 1816) is far more than a dreamy fragment: as George Watson famously argued, it is 'a poem about poetry' that dramatises both the fragility of inspiration and the conscious triumph of the shaping imagination.",
+      "mustQuote": [
+        "A sunny pleasure-dome with caves of ice!",
+        "Ancestral voices prophesying war!",
+        "I would build that dome in air",
+        "For he on honey-dew hath fed, / And drunk the milk of Paradise."
+      ]
+    },
+    {
+      "question": "Can Samuel Taylor Coleridge’s ‘Kubla Khan’ be regarded as a fragment ? Give arguments to establish why the poem conveys or does not convey a complete and cohesive meaning.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Address the subtitle 'A Fragment' and the 1816 Preface ('person from Porlock'). State thesis: while early critics took it as a broken dream, modern critics see a complete, cohesive poem.",
+        "Body 1 (Arguments FOR Fragment): Abrupt break at line 37 (3rd person Xanadu -> 1st person Abyssinian maid). Irregular meter/rhyme. Livingston Lowes calling Part 2 'vivid incoherence'. The Preface's claim of 200–300 lost lines.",
+        "Body 2 (Arguments AGAINST Fragment—Structural Unity): Humphry House asks: without the late Preface, who would guess it's incomplete? Part 1 builds the dome in space; Part 2 shows the poet rebuilding that exact dome 'in air'.",
+        "Body 3 (Thematic Cohesion—Meta-Poetry): Watson & Hough show both parts explore poetic creation: chasm/fountain = unconscious surge, dome = reconciliation of opposites, maid = Muse, ending = Platonic seer.",
+        "Conclusion: The 'fragment' label is a deliberate Romantic framing device; aesthetically and thematically, 'Kubla Khan' is a unified masterpiece."
+      ],
+      "openingLine": "Although Coleridge subtitled 'Kubla Khan' 'A Fragment' and blamed a 'person on business from Porlock' for interrupting his dream, modern criticism largely agrees that the poem is a complete, tightly unified work about the nature of poetry itself.",
+      "mustQuote": [
+        "A sunny pleasure-dome with caves of ice!",
+        "Could I revive within me",
+        "I would build that dome in air",
+        "And drunk the milk of Paradise."
+      ]
+    },
+    {
+      "question": "Discuss how Coleridge’s use of the supernatural influence the mood and theme of “Kubla Khan”?",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Coleridge's role in Lyrical Ballads was to make the supernatural feel real and psychologically true. In 'Kubla Khan', the supernatural creates awe, dread, and prophetic power.",
+        "Body 1 (Sacred & Demonic Landscape): River 'Alph' (sacred, underground 'caverns measureless to man', 'sunless sea') + 'deep romantic chasm' ('savage place! as holy and enchanted').",
+        "Body 2 (Gothic Haunting & Prophecy): 'Waning moon', 'woman wailing for her demon-lover!', earth panting like a living beast, and 'ancestral voices prophesying war'—turns paradise uncanny and fragile.",
+        "Body 3 (The Visionary Poet as Shaman): Part 2's 'vision' of the Abyssinian maid and the final transformation—'flashing eyes', 'floating hair', 'weave a circle round him thrice', 'holy dread', 'milk of Paradise' (Platonic divine madness).",
+        "Conclusion: The supernatural is not cheap horror; it expresses the mysterious, terrifying power of the creative imagination."
+      ],
+      "openingLine": "In 'Kubla Khan', Samuel Taylor Coleridge weaves sacred myth, Gothic haunting, and shamanic ritual to transform an exotic landscape into a haunting meditation on the uncanny power of poetic imagination.",
+      "mustQuote": [
+        "A savage place! as holy and enchanted",
+        "By woman wailing for her demon-lover!",
+        "Ancestral voices prophesying war!",
+        "Weave a circle round him thrice, / And close your eyes with holy dread"
+      ]
+    },
+    {
+      "question": "Coleridge’s “Dejection : An Ode” explores the romantic dialogue between hope and despair. Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: 'Dejection: An Ode' (1802) dramatises a tug-of-war between paralyzing despair and the memory/blessing of Joy and hope.",
+        "Body 1 (Despair & Emotional Paralysis): 'Grief without a pang', 'I see, not feel', 'vain endeavour', 'smothering weight'—hoping even a violent storm might shock him alive.",
+        "Body 2 (Loss of Youthful Hope): Stanza VI recalls when 'hope grew round me, like the twining vine', now replaced by 'afflictions' and 'abstruse research' suspending his 'shaping spirit of Imagination'.",
+        "Body 3 (Dialogue with Hope—Joy & The Storm): Stanza V celebrates 'Joy' as the 'beauty-making power' giving 'A new Earth and new Heaven'. Stanza VII's storm shifts from battle-groans to a tender lost-child tale.",
+        "Body 4 (Hope Transferred in Stanza VIII): Though Coleridge remains sleepless, he ends in selfless hope for the Lady ('Thus mayest thou ever, evermore rejoice').",
+        "Conclusion: Despair is never total—by blessing the Lady with Joy and crafting a great ode out of loss, hope survives."
+      ],
+      "openingLine": "Written in 1802 during Coleridge's deepest personal and creative crisis, 'Dejection: An Ode' stages an intense inner dialogue between numbing despair and the enduring ideal of creative hope.",
+      "mustQuote": [
+        "A grief without a pang, void, dark, and drear",
+        "For hope grew round me, like the twining vine",
+        "My shaping spirit of Imagination",
+        "Thus mayest thou ever, evermore rejoice."
+      ]
+    },
+    {
+      "question": "Compare the role and portrayal of nature in the poetry of Wordsworth and that of Coleridge, with reference to at least one poem by each poet.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Both poets co-launched Romanticism in Lyrical Ballads (1798), yet their treatment of Nature diverges sharply—Wordsworth sees Nature as a living spiritual guide, while Coleridge moves from sublime mystery to inner projection.",
+        "Body 1 (Wordsworth in \"Tintern Abbey\"): Nature as \"nurse, the guide, the guardian of my heart\" with \"something far more deeply interfused\" (pantheism). Memory of Nature sustains the poet in city weariness.",
+        "Body 2 (Coleridge in \"Dejection: An Ode\"): Direct rebuttal—Nature is an \"inanimate cold world\"; \"we receive but what we give\". Without inner \"Joy\", Nature cannot heal (\"I see, not feel\").",
+        "Body 3 (Coleridge in \"Kubla Khan\"): Nature is exotic, sublime, and split between ordered gardens and a violent, haunted chasm (\"savage place! as holy and enchanted\").",
+        "Conclusion: Wordsworth trusts Nature to nurture the mind; Coleridge insists the mind must project life onto Nature."
+      ],
+      "openingLine": "Though William Wordsworth and Samuel Taylor Coleridge co-founded English Romanticism, their poetry reveals a striking philosophical divide: where Wordsworth trusts Nature as a living spiritual guide, Coleridge ultimately insists that Nature’s life is only a reflection of the poet’s inner Joy.",
+      "mustQuote": [
+        "O Lady! we receive but what we give",
+        "I see, not feel, how beautiful they are!",
+        "A savage place! as holy and enchanted"
+      ]
+    },
+    {
+      "question": "Loss of poetic vision is a recurrent theme in the poetry of Wordsworth and Coleridge, and this tendency indicates a deep insecurity about creativity and its limitations in the mind of the poets. Do you agree? Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Agree with qualification—both poets wrote about fading vision in 1802 (\"Dejection: An Ode\" and \"Immortality Ode\", alongside \"Tintern Abbey\"), showing real anxiety about creativity’s fragility, yet both transform that insecurity into great art.",
+        "Body 1 (Coleridge’s \"Dejection: An Ode\"): \"My shaping spirit of Imagination\" is suspended by \"afflictions\" and \"abstruse research\"; \"I see, not feel\" captures creative paralysis.",
+        "Body 2 (Wordsworth’s \"Tintern Abbey\" & \"Immortality Ode\"): Mourns lost \"aching joys\" and \"visionary gleam\" (\"There was a time\"), fearing the fading of youthful inspiration.",
+        "Body 3 (Insecurity vs Triumph): In \"Kubla Khan\", the Porlock Preface dramatises fragility, yet the verse affirms poetic mastery. Similarly, \"Dejection\" uses the storm (\"Mad Lutanist\") and 139-line craft to prove creativity is not dead.",
+        "Body 4 (Different Resolutions): Wordsworth finds \"abundant recompense\" and the \"philosophic mind\"; Coleridge ends in personal loss, passing \"Joy\" to the Lady.",
+        "Conclusion: Anxiety over losing vision is central to first-generation Romanticism, but confronting those limits paradoxically produces their finest self-reflexive poetry."
+      ],
+      "openingLine": "In 1802, both William Wordsworth and Samuel Taylor Coleridge confronted a shared crisis of fading inspiration, yet their anxious meditations on the limits of creativity paradoxically produced some of the greatest poems of the Romantic age.",
+      "mustQuote": [
+        "My shaping spirit of Imagination",
+        "I see, not feel, how beautiful they are!",
+        "There was a time",
+        "Could I revive within me"
+      ]
+    }
+  ],
+  "likelyQuestions": [
+    {
+      "question": "Examine 'Kubla Khan' as a Romantic manifesto on the Secondary Imagination and the 'reconciliation of opposites'.",
+      "why": "Connects 'Kubla Khan' directly to Coleridge's famous Biographia Literaria theory, a favourite DU Honours angle.",
+      "plan": [
+        "Define Primary vs Secondary Imagination from Biographia Literaria.",
+        "Show opposites in Xanadu: walled garden vs savage chasm, sun vs ice, fountain vs caverns, Kubla's stone vs poet's 'air'.",
+        "Analyze 'It was a miracle of rare device, / A sunny pleasure-dome with caves of ice!' as the symbol of reconciliation.",
+        "Conclude with the poet-prophet uniting music and vision in Part 2."
+      ]
+    },
+    {
+      "question": "How does Coleridge blend the 'Conversation Poem' tradition with the irregular Pindaric Ode in 'Dejection: An Ode'?",
+      "why": "SOL notes devote an entire section (8.1 & 8.2) to the Ode form and Conversation Poems.",
+      "plan": [
+        "Define Pindaric vs Cowleyan irregular ode (varying stanza lengths, line lengths, rhyme).",
+        "Define Conversation Poem ('The Eolian Harp', 'Frost at Midnight'): intimate monologue to a silent listener.",
+        "Show how 'Dejection' opens conversationally ('Well! If the Bard...') and rises to sublime Pindaric meditation (Stanzas IV–V, VII).",
+        "Quote George Watson on this 'startling contrast of the formal and the informal'."
+      ]
+    },
+    {
+      "question": "Discuss the significance of the prose Preface to 'Kubla Khan'. Does it clarify or complicate the poem?",
+      "why": "SOL notes emphasize how modern critics distrust the Preface (written ~19 years later).",
+      "plan": [
+        "Summarize the Preface: 1797 illness, anodyne, Purchas's Pilgrimage, 200–300 lines, 'person from Porlock'.",
+        "Explain how it led early critics (Lowes) to dismiss the poem as a meaningless dream-fragment.",
+        "Present Humphry House's counter-argument: without the Preface, the poem reads as a complete whole.",
+        "Conclude that the Preface functions as a brilliant Romantic myth about the fragility of inspiration."
+      ]
+    },
+    {
+      "question": "'Dejection: An Ode' is paradoxically a great poem about the inability to write poetry. Discuss.",
+      "why": "Directly appears in SOL 'Check Your Progress' Q3 and Q9 Summing Up.",
+      "plan": [
+        "Note the irony: Coleridge mourns 'My shaping spirit of Imagination' being suspended by 'abstruse research'.",
+        "Show his poetic power alive in Stanza II's sky description, Stanza IV's metaphors ('wedding garment'/'shroud'), and Stanza VII's storm ('Mad Lutanist').",
+        "Explain George Watson's praise of Coleridge's 'pruning-hook' cutting 340 lines to 139.",
+        "Conclude that naming loss with precision is itself an act of poetic mastery."
+      ]
+    },
+    {
+      "question": "Write a critical note on the symbolism of the river Alph and the pleasure-dome in 'Kubla Khan'.",
+      "why": "Key symbols heavily annotated in SOL Study Notes.",
+      "plan": [
+        "River Alph: Milton's Alpheus (pastoral Muse), Greek 'Alpha' (beginning), Allan Grant's 'river of life' flowing from chasm to 'sunless sea' of death.",
+        "Pleasure-dome: human art and order imposed on wild Nature, positioned 'midway' to harmonize fountain and caves.",
+        "Show how 'sunny pleasure-dome with caves of ice' symbolizes imaginative unity."
+      ]
+    },
+    {
+      "question": "How does Coleridge's attitude to Nature in 'Dejection: An Ode' differ from his earlier poems ('The Eolian Harp', 'Frost at Midnight') and from Wordsworth?",
+      "why": "Directly from SOL 'Check Your Progress' Q6.",
+      "plan": [
+        "Early Coleridge ('Eolian Harp', 'Frost at Midnight'): Divine Spirit pervades Nature; Nature educates his child.",
+        "Wordsworth ('Tintern Abbey'): Nature as 'nurse, the guide, the guardian'.",
+        "'Dejection' (1802): Complete reversal—Nature is an 'inanimate cold world' unless lit by inner 'Joy'.",
+        "Contrast the Aeolian harp in 'The Eolian Harp' (harmony) vs 'Dejection' (scream of agony)."
+      ]
+    },
+    {
+      "question": "Analyze the portrait of the poet as a visionary outcast in 'Kubla Khan'.",
+      "why": "Connects Unit I to Q7 ('the Romantic poet as a radical/visionary figure').",
+      "plan": [
+        "Contrast Kubla Khan (earthly tyrant building by decree) with the poet (building 'in air' via inspiration).",
+        "Analyze Plato's Ion/Phaedrus echoes: 'flashing eyes', 'floating hair', 'honey-dew', 'milk of Paradise'.",
+        "Explain 'Weave a circle round him thrice' and 'holy dread'—awe mixed with social exile."
+      ]
+    },
+    {
+      "question": "Compare the three versions of 'Dejection: An Ode' and explain why the 1817 published text is superior.",
+      "why": "SOL notes cover the 340-line Sara Hutchinson letter, 'Edmund' (Wordsworth), and 'Lady!' versions.",
+      "plan": [
+        "Trace the 3 stages: April 1802 verse letter to Sara Hutchinson -> Oct 1802 Morning Post ('Edmund') -> 1817 Sibylline Leaves ('Lady!').",
+        "Explain what was cut: overly private complaints about his unhappy marriage and Asra.",
+        "Cite George Watson: cutting 340 lines to 139 transformed private self-pity into universal tragic art."
+      ]
+    },
+    {
+      "question": "Discuss the role of sound, rhythm, and musicality in 'Kubla Khan'.",
+      "why": "Frequently tested in Part A/B appreciation questions.",
+      "plan": [
+        "Show how sound creates the dream-spell before rational meaning: exotic names (Xanadu, Alph, Abora).",
+        "Analyze alliteration & onomatopoeia: 'Five miles meandering with a mazy motion'.",
+        "Contrast slow winding lines with percussive eruption lines ('fast thick pants', 'rebounding hail').",
+        "Link to Part 2's 'dulcimer', 'symphony and song', and 'music loud and long'."
+      ]
+    },
+    {
+      "question": "Examine the meaning and importance of 'Joy' in 'Dejection: An Ode'.",
+      "why": "Humphry House calls Joy the guiding principle of Coleridge's life and the ode.",
+      "plan": [
+        "Distinguish Coleridge's 'Joy' from ordinary 'mirth' (Stanza VI).",
+        "Analyze Stanza V: Joy as 'beautiful and beauty-making power', 'cloud at once and shower', wedding soul to Nature.",
+        "Show how Joy parallels 'deep delight' in 'Kubla Khan'.",
+        "Conclude with Stanza VIII's blessing of Joy to the Lady."
+      ]
+    },
+    {
+      "question": "How does 'Kubla Khan' reflect the Romantic fascination with the Exotic and the Sublime?",
+      "why": "Links Unit I to Q7 essays on the Romantic Sublime.",
+      "plan": [
+        "Exoticism: Tartary/Xanadu, Purchas's Pilgrimage, Abyssinian maid, Mount Abora.",
+        "The Beautiful vs The Sublime: sunny gardens vs 'deep romantic chasm', 'caverns measureless to man', 'demon-lover'.",
+        "Show how terror and beauty fuse in 'sunny pleasure-dome with caves of ice'."
+      ]
+    },
+    {
+      "question": "Compare the endings of 'Kubla Khan' and 'Dejection: An Ode' as portraits of the Romantic artist.",
+      "why": "Great cross-poem comparison within the Coleridge module.",
+      "plan": [
+        "'Kubla Khan' ends in ecstatic triumph and 'holy dread'—the poet fed on 'milk of Paradise'.",
+        "'Dejection' ends at midnight in sleepless self-denial, transferring Joy to the Lady.",
+        "Show both endings reveal the poet's isolation—one through superhuman vision, the other through emotional loss."
+      ]
+    },
+    {
+      "question": "Discuss 'Kubla Khan' as a poem about the tension between creative order (the pleasure-dome) and chaotic natural energy (the chasm and river Alph).",
+      "why": "Reframes the classic 'Kubla Khan' structure/imagination question around order vs chaos—a favourite DU Part B angle.",
+      "plan": [
+        "Intro: Introduce 'Kubla Khan' (1816) as a symbolic drama of artistic creation built on opposing forces.",
+        "Body 1 (Order & Artifice): Kubla's 'stately pleasure-dome' and 'walls and towers' represent conscious, geometric order imposed on nature.",
+        "Body 2 (Chaos & Subconscious Energy): The 'deep romantic chasm' and 'mighty fountain' erupting in 'ceaseless turmoil' represent raw, untamed creative and natural energy.",
+        "Body 3 (Reconciliation of Opposites): At the centre ('midway on the waves'), the dome's shadow and the 'mingled measure' unite order and chaos into 'A sunny pleasure-dome with caves of ice!'.",
+        "Body 4 (Part 2 Shift): The poet replaces Kubla's stone decree with 'music loud and long', proving only the Secondary Imagination can harmonize these extremes.",
+        "Conclusion: Conclude with Coleridge's idea of beauty as 'unity in multeity'—art thrives on balancing order and wildness."
+      ]
+    },
+    {
+      "question": "How does Coleridge use shifting soundscapes—from the 'dull sobbing draft' to the 'mad Lutanist'—to chart his psychological journey in 'Dejection: An Ode'?",
+      "why": "Focuses on sound and imagery across the stanzas of 'Dejection', rewarding close textual knowledge.",
+      "plan": [
+        "Intro: Note how 'Dejection: An Ode' (1802) uses the Aeolian lute and changing wind-sounds as an acoustic map of Coleridge's mind.",
+        "Body 1 (Stanza I — Numbness): The 'dull sobbing draft' moaning on the Aeolian lute mirrors his passive, stalled grief.",
+        "Body 2 (Stanza IV — Inner Voice): He discovers that the true music is not in the wind but 'a sweet and potent voice, of its own birth' inside the soul.",
+        "Body 3 (Stanza VII — Storm & Projection): The rising storm becomes a 'mad Lutanist', an 'Actor' of tragic agony, and finally a 'little child' lost on the moor—proving his mind projects its own drama onto the wind.",
+        "Body 4 (Stanza VIII — Quiet Blessing): The storm subsides into midnight calm, ending with a gentle prayer of 'Joy' for the Lady.",
+        "Conclusion: The journey from 'sobbing draft' to inner 'voice' and outward blessing turns sound into a measure of emotional and imaginative transformation."
+      ]
+    },
+    {
+      "question": "'Kubla Khan' and 'Dejection: An Ode' represent two opposite poles of the Romantic imagination: visionary ecstasy and creative paralysis. Discuss.",
+      "why": "Directly compares both prescribed Coleridge poems—ideal for a Unit I essay comparing his 1797–98 peak with his 1802 crisis.",
+      "plan": [
+        "Intro: Contrast Coleridge's golden year (1797–98, 'Kubla Khan') with his crisis of 1802 ('Dejection: An Ode').",
+        "Body 1 ('Kubla Khan' — Visionary Ecstasy): Celebrates the Secondary Imagination building a 'dome in air' through 'deep delight' and divine frenzy ('flashing eyes', 'milk of Paradise').",
+        "Body 2 ('Dejection' — Creative Paralysis): Confesses 'My genial spirits fail' and 'I see, not feel, how beautiful they are!', mourning the loss of his 'shaping spirit of Imagination'.",
+        "Body 3 (Shared Core Philosophy): Both poems agree that poetry comes from 'deep delight' / 'Joy' within the mind, not from passive copying of Nature.",
+        "Body 4 (Opposite Endings): 'Kubla Khan' ends with the poet as a feared prophet; 'Dejection' ends with a humble, selfless blessing for the Lady.",
+        "Conclusion: Together, the two poems form a complete portrait of Romantic creativity—its ecstatic triumph and its fragile human cost."
+      ]
+    }
+  ],
+  "modelAnswers": [
+    {
+      "question": "Can Samuel Taylor Coleridge’s ‘Kubla Khan’ be regarded as a fragment? Give arguments to establish why the poem conveys or does not convey a complete and cohesive meaning.",
+      "type": "Essay",
+      "wordCount": 861,
+      "answer": "Samuel Taylor Coleridge's 'Kubla Khan; or, A Vision in a Dream. A Fragment' (written c. 1797–98, published 1816) is one of the most debated poems in English Romanticism. Its subtitle and famous prose Preface invite readers to treat it as an unfinished dream-fragment.\n\nHowever, a closer reading reveals a complete, tightly structured meta-poem (a poem about poetry itself). Rather than being a broken accident, 'Kubla Khan' conveys a cohesive meaning about the nature, power, and fragility of poetic imagination.\n\nAt first glance, several features seem to support the 'fragment' label. Most famously, Coleridge's 1816 Preface claims he fell asleep after taking an anodyne (pain-relieving opium) while reading Samuel Purchas's travel book. He says he composed 200 to 300 lines effortlessly in a dream. When he woke to write them down, a 'person on business from Porlock' interrupted him for an hour, causing the rest of the vision to vanish like ripples on water.\n\nInside the poem, the sudden jump at line 37—from third-person Xanadu to a first-person vision of an Abyssinian maid—also looks like a break. Early critics like John Livingston Lowes even called the poem a 'vivid incoherence' of dream-images. To a casual reader, the shifting stanza lengths and abrupt ending seem to confirm that the poem is incomplete.\n\nHowever, modern criticism strongly challenges the Preface's reliability. Coleridge wrote the Preface nearly twenty years after composing the poem. By 1816, he was eager to shield himself from harsh reviewers and express anxiety about his declining poetic powers. As Humphry House famously argues, without the late Preface, no reader would ever guess 'Kubla Khan' is a fragment.\n\nIn fact, the poem's 54 lines feel so self-contained that adding another 200 lines would ruin its dramatic balance. The Preface is best read as a Romantic framing device—a playful myth about how fragile inspiration feels when it meets ordinary life.\n\nThe poem's cohesion lies in its two-part structure, which moves from the product of art to the process of creation. Part 1 (lines 1–36) describes the Mongol emperor Kubla Khan ordering a 'stately pleasure-dome' in Xanadu. Here, art is earthly, physical, and bounded: Kubla encloses 'twice five miles of fertile ground' with 'walls and towers'. Yet beneath this ordered garden lies a 'deep romantic chasm'—a 'savage place!\n\nas holy and enchanted'. From this gorge, a mighty fountain violently erupts, hurling huge rocks like 'rebounding hail'. The poem unites these opposites in a single unforgettable image: 'A sunny pleasure-dome with caves of ice!' For Coleridge, this reconciliation of opposites is the true mark of Secondary Imagination.\n\nThis landscape is not merely decorative; it symbolizes the creative mind. As Allan Grant notes, the sacred river Alph functions as the 'river of life' and poetic inspiration. It surges from the unconscious depths of the chasm, winds five miles through ordered gardens, and sinks into 'caverns measureless to man' and a 'lifeless ocean'. This journey mirrors human life and artistic energy: rising from mystery, flourishing briefly, and returning to death.\n\nEven Kubla's walled paradise is fragile. Amid the noise of the fountain, he hears 'ancestral voices prophesying war'. Earthly power and physical monuments cannot stay safe from time and conflict.\n\nPart 2 (lines 37–54) completes this design by shifting from the emperor's stone palace to the visionary poet's mind. The speaker recalls a vision of an 'Abyssinian maid' playing a dulcimer (stringed instrument) and singing of Mount Abora. He declares: 'Could I revive within me / Her symphony and song, / To such a deep delight 'twould win me, / That with music loud and long, / I would build that dome in air'. This conditional sentence directly answers Part 1.\n\nKubla built a dome of stone by royal command; the poet builds a superior 'dome in air' through music and 'deep delight'. As George Watson observes, 'Kubla Khan' is 'a poem about poetry', and Graham Hough agrees that poetic inspiration is its unifying theme. Furthermore, Humphry House points out that if 'Could I revive' is read lightly as an open condition rather than a hopeless sigh, the ending affirms poetic potential rather than defeat.\n\nThe closing lines bring this poetic vision to a triumphant climax. Listeners who hear the poet's song would see the dome hovering in the air and cry, 'Beware! Beware! / His flashing eyes, his floating hair!' Drawing on Plato's 'Ion' and 'Phaedrus', Coleridge presents the poet as a divinely inspired shaman-figure (spiritual prophet).\n\nLike Plato's Bacchic maidens, he is circled three times and viewed with 'holy dread' because he 'on honey-dew hath fed, / And drunk the milk of Paradise'. Far from trailing off mid-thought, the poem ends on a resounding, ritualistic finale that sets the inspired artist above ordinary kings.\n\nIn conclusion, 'Kubla Khan' is only a 'fragment' in the playful fiction of its Preface. Every detail—the enclosed garden, the erupting chasm, the river Alph, the Abyssinian maid, and the shamanic poet—fits into a unified meditation on creativity. Part 1 shows the limits of earthly order, while Part 2 celebrates the transcendent power of Secondary Imagination to build a 'sunny dome' in air. Therefore, the poem conveys a complete, rich, and cohesive meaning about the triumph and mystery of poetic art."
+    },
+    {
+      "question": "‘We project a meaning upon nature and whatever we receive from nature is only a reflection of our Minds’. Discuss with reference to Coleridge’s ‘Dejection: An Ode’.",
+      "type": "Essay",
+      "wordCount": 865,
+      "answer": "In 'Dejection: An Ode' (1802), Samuel Taylor Coleridge stages one of the most dramatic philosophical turns in English Romanticism. Early Romanticism—especially William Wordsworth's 'Tintern Abbey' and Coleridge's own 'The Eolian Harp'—celebrated Nature as a living, divine presence. They believed Nature actively heals and educates the human soul. Written during a period of marital misery, ill health, and creative crisis, 'Dejection: An Ode' overturns that faith.\n\nColeridge argues instead that Nature has no independent spiritual life. We project our own inner mood onto it, and whatever beauty or gloom we find in Nature is merely a reflection of our own minds.\n\nThe poem opens on a calm April evening with an epigraph (opening quote) from the 'Ballad of Sir Patrick Spence'. Seeing the old moon in the new moon's arms foretells a deadly storm. Coleridge sits beside an Aeolian lute—which Allan Grant notes is the prime Romantic metaphor for the poet's mind played by Nature's breeze. Instead of sweet music, he hears only a 'dull sobbing draft'.\n\nNumb with depression, he longs for the storm to break so it might 'startle this dull pain, and make it move and live!' Already, Nature fails to soothe him; he wants violence just to feel alive.\n\nStanza II reveals the psychological split at the heart of his crisis. Coleridge defines his sorrow as 'A grief without a pang, void, dark, and drear, / A stifled, drowsy, unimpassioned grief'. This numbness finds no relief in words, sighs, or tears. Gazing at the evening sky, he describes its beauty with sharp precision: the 'peculiar tint of yellow green', thin clouds, gliding stars, and the crescent moon in a 'cloudless, starless lake of blue'.\n\nYet his sensory accuracy only deepens the tragedy: 'I see, not feel, how beautiful they are!' His eyes register an 'excellently fair' scene, but his frozen heart feels nothing.\n\nIn Stanzas III and IV, Coleridge draws the philosophical conclusion from this numbness. Staring at the green twilight is a 'vain endeavour' because he cannot hope 'from outward forms to win / The passion and the life, whose fountains are within'. He addresses the 'Lady'—originally Sara Hutchinson in his 1802 verse letter, then Wordsworth as 'Edmund', and finally 'Lady' in 1817. Here he delivers his famous thesis: 'O Lady!\n\nwe receive but what we give, / And in our life alone does Nature live: / Ours is her wedding garment, ours her shroud!' Drawing on German Idealist philosophy (Kant and Schelling), Coleridge treats the mind as an active projector. Outside us lies only an 'inanimate cold world'. Whether Nature looks celebratory like a bride or mournful like a corpse depends entirely on whether 'from the soul itself must issue forth / A light, a glory, a fair luminous cloud'.\n\nStanza V names this projecting power 'Joy'. Coleridge does not mean cheap cheerfulness ('mirth'), but a deep spiritual harmony—the same 'deep delight' that fuels poetry in 'Kubla Khan'. Joy is 'this beautiful and beauty-making power' that 'wedding Nature to us gives in dower / A new Earth and new Heaven'. All the music we hear and colours we see in Nature are simply 'echoes' and 'suffusion' from the soul's own Joy.\n\nWhen we 'in ourselves rejoice', the entire world rejoices with us.\n\nStanza VI explains why Coleridge's own projector has gone dark. Echoing Wordsworth's 'Immortality Ode' ('There was a time'), he recalls how youthful hope once 'grew round me, like the twining vine'. Back then, inner Joy turned even troubles into dreams of happiness. Now, heavy 'afflictions' suspend 'My shaping spirit of Imagination'.\n\nWorse, to numb his pain, he buried himself in 'abstruse research' (dry, abstract philosophy). Cold intellectual analysis infected his soul and drove out 'the natural man'. Without inner Joy, Nature becomes a blank cinema screen.\n\nStanza VII dramatically demonstrates projection in action. Pushing away his 'viper thoughts' ('Reality's dark dream!'), Coleridge listens to the storm now screaming across the Aeolian lute. Instead of hearing peaceful natural harmony, he projects his own inner torment onto the wind. He calls the wind a 'Mad Lutanist' celebrating 'Devils' yule', a tragic 'Actor', and a 'mighty Poet' howling of a defeated army.\n\nThen the storm softens into a tender tale (echoing Wordsworth's 'Lucy Gray') of a lost child crying for her mother. Humphry House notes that Stanza VII feels slightly abrupt, yet praises its mature, non-self-pitying honesty. Even while claiming his imagination is dead, Coleridge's mind actively turns raw wind into tragic drama.\n\nIn Stanza VIII, sleepless at midnight, Coleridge turns outward in selfless love. He prays that 'gentle Sleep' visits the Lady and that she wakes with 'Joy', so all things live through 'the eddying of her living soul'. Even the poem's revision—from a 340-line private letter to a 139-line ode praised by George Watson as a 'triumph of critical acumen'—proves Coleridge's conscious artistry. Unlike Wordsworth's 'Tintern Abbey', which trusts Nature to sustain the poet, 'Dejection: An Ode' insists that the soul is the true lamp.\n\nWe see in Nature only what our own inner light—or darkness—projects upon it, making human Joy the vital source of all natural beauty and poetic life. Thus, the poem transforms personal despair into a lasting Romantic statement on the power of the human mind."
+    },
+    {
+      "question": "To such a deep delight 'twould win me, / That with music loud and long, / I would build that dome in air, / That sunny dome! those caves of ice!",
+      "type": "RTC",
+      "wordCount": 310,
+      "answer": "IDENTIFY: These lines are from Part 2 (lines 44–47) of Samuel Taylor Coleridge's 'Kubla Khan; or, A Vision in a Dream. A Fragment' (composed c. 1797–98, published 1816).\n\nCONTEXT: The poem's first 36 lines describe the Mongol emperor Kubla Khan ordering a 'stately pleasure-dome' in Xanadu. That physical paradise contains both sunny gardens and icy caverns, yet remains threatened by 'ancestral voices prophesying war'. At line 37, the poem shifts to the speaker's own memory of a vision: an Abyssinian maid playing a dulcimer (stringed instrument) and singing of Mount Abora. These lines express his longing to recapture her music.\n\nMEANING: The speaker declares that reviving the maid's music within himself would fill him with ecstatic 'deep delight'. Inspired by that joy, he would use the loud, sustained music of his own poetry to recreate Kubla's sunny dome and ice caves 'in air'—in the realm of pure imagination rather than stone.\n\nCOMMENT: (1) Meta-poetry: These lines prove that 'Kubla Khan' is 'a poem about poetry' (George Watson), unified by poetic inspiration (Graham Hough). Kubla builds a dome in stone by royal command, whereas the poet builds a superior 'dome in air' through musical delight. (2) Secondary Imagination: The exclamation 'That sunny dome! those caves of ice!' captures Coleridge's ideal of reconciling opposites—heat and cold, light and dark, art and wild nature. (3) Not a hopeless fragment: Humphry House argues that if 'Could I revive' is read lightly as an open condition rather than despair, these lines affirm confident creative power. (4) Musical form: The short tetrameter lines, exclamation marks, and smooth alliteration ('deep delight', 'loud and long') enact the very music the speaker describes.\n\nCONCLUSION: These lines stand at the heart of 'Kubla Khan'. They answer Part 1 by affirming that true poetic inspiration can rival and surpass earthly empires, building an immortal 'dome in air' that outlives physical walls."
+    },
+    {
+      "question": "O Lady! we receive but what we give, / And in our life alone does Nature live: / Ours is her wedding garment, ours her shroud!",
+      "type": "RTC",
+      "wordCount": 314,
+      "answer": "IDENTIFY: These celebrated lines open Stanza IV (lines 47–49) of Samuel Taylor Coleridge's 'Dejection: An Ode'. Coleridge wrote the first draft in April 1802, published a revised version in The Morning Post in October 1802, and finalized it for Sibylline Leaves in 1817.\n\nCONTEXT: On a calm April evening, the speaker stares at a gorgeous yellow-green sunset, stars, and crescent moon. Yet in Stanza II, he confesses a painful split: 'I see, not feel, how beautiful they are!' Realizing in Stanza III that 'outward forms' cannot cure his numb heart, he turns to the 'Lady'—originally Sara Hutchinson in his 1802 verse letter, then Wordsworth as 'Edmund'. Here, he states the true relationship between the human mind and Nature.\n\nMEANING: Human beings only receive back from Nature what their own minds project onto it. Nature has no independent spiritual life of its own. Instead, our inner emotional state dresses Nature either in a joyful 'wedding garment' or a dark funeral 'shroud'.\n\nCOMMENT: (1) Break with Wordsworth: This passage directly challenges Wordsworth's pantheism (belief that God lives in Nature) in 'Tintern Abbey', where Nature is 'the nurse, the guide, the guardian of my heart'. For Coleridge in 1802, Nature is an 'inanimate cold world' unless energized by human Joy. (2) Idealist philosophy: Influenced by German thinkers like Kant and Schelling, Coleridge treats the mind as an active projector rather than a passive mirror. (3) Clothing antithesis (sharp contrast): Pairing 'wedding garment' (celebration, union) with 'shroud' (death, mourning) shows how completely inner emotion colours the external world. (4) Foreshadowing Joy: The wedding image prepares for Stanza V, where 'Joy' acts as a 'luminous cloud' that weds Nature to the soul and creates 'A new Earth and new Heaven'.\n\nCONCLUSION: These three lines form the philosophical core of 'Dejection: An Ode'. They mark a decisive shift in Romantic poetics from Nature-worship to the power—and fragility—of the inner imagination."
+    }
+  ],
+  "examTips": [
+    "SOL Error Alert #1 ('sunny measure—dome'): The SOL text of 'Kubla Khan' (line 36) accidentally prints 'A sunny measure—dome with caves of ice!'. The correct text is 'A sunny pleasure-dome with caves of ice!'—never copy the SOL typo.",
+    "SOL Error Alert #2 ('Ode to Dejection' / 'skyscraper' / 'the kite'): The SOL notes contain amusing typos—calling the poem 'Ode to Dejection' in the objectives, 'skyscraper' for 'western sky' in Stanza II notes, and 'the kite' for 'the lute' in Stanza VII notes. Always write 'Dejection: An Ode', 'western sky', and 'Aeolian lute'.",
+    "PYQ Misquote Alert ('who fountains'): PYQ Paper 3 (Sr. No. 1658) misprints 'The passion and the life, who fountains are within'. The exact line is 'whose fountains are within'—quote it correctly in your RTC.",
+    "Memory Hook #1 (Fancy vs Imagination): Think of Fancy as Lego bricks (mechanically rearranging old memories) and Imagination as baking a cake (dissolving ingredients to create something brand new).",
+    "Memory Hook #2 (Projection in 'Dejection'): Nature is a blank cinema screen; your soul is the projector. If your bulb ('Joy') is burnt out, the screen stays dark ('inanimate cold world').",
+    "Memory Hook #3 (Two Halves of 'Kubla Khan'): Part 1 (lines 1–36) = Kubla builds a dome in STONE by royal order. Part 2 (lines 37–54) = Poet builds a dome IN AIR by music and delight.",
+    "Memory Hook #4 (The 3 Versions of 'Dejection'): Remember S-W-L: 1802 letter to Sara Hutchinson (340 lines) -> 1802 Morning Post to Wordsworth/'Edmund' -> 1817 Sibylline Leaves to 'Lady!' (139 lines).",
+    "Memory Hook #5 ('Wedding Garment' vs 'Shroud'): Same Nature, two outfits—Joy puts Nature in a wedding dress; Grief puts Nature in a funeral shroud.",
+    "Topper Strategy: Always mention critics by exact surname and idea—George Watson ('poem about poetry' + Plato's Ion), Humphry House (without Preface, no one would call 'Kubla Khan' a fragment + 'Could I revive' stress), and Allan Grant (Alph = river of life; Aeolian harp = poet's mind)."
+  ],
+  "quiz": [
+    {
+      "q": "In which year was 'Kubla Khan' first published?",
+      "options": [
+        "1816",
+        "1802",
+        "1798",
+        "1834"
+      ],
+      "answer": 0,
+      "explain": "Though composed around 1797–98, 'Kubla Khan' was first published in 1816 at Lord Byron's request.",
+      "topic": "Kubla Khan: Basics",
+      "level": "easy"
+    },
+    {
+      "q": "Which travel book was Coleridge reading before falling asleep in the Preface to 'Kubla Khan'?",
+      "options": [
+        "Mandeville's Travels",
+        "Purchas's Pilgrimage",
+        "Marco Polo's Travels",
+        "Hakluyt's Voyages"
+      ],
+      "answer": 1,
+      "explain": "Coleridge writes that he fell asleep while reading Samuel Purchas's 'Purchas His Pilgrimage' (1613).",
+      "topic": "Kubla Khan: Preface",
+      "level": "easy"
+    },
+    {
+      "q": "Who interrupted Coleridge while he was writing down his dream of 'Kubla Khan'?",
+      "options": [
+        "Charles Lamb",
+        "Robert Southey",
+        "A person on business from Porlock",
+        "William Wordsworth"
+      ],
+      "answer": 2,
+      "explain": "Coleridge claims he was detained for over an hour by 'a person on business from Porlock', causing the rest of the vision to fade.",
+      "topic": "Kubla Khan: Preface",
+      "level": "easy"
+    },
+    {
+      "q": "What is the name of the sacred river in 'Kubla Khan'?",
+      "options": [
+        "Abora",
+        "Thames",
+        "Nile",
+        "Alph"
+      ],
+      "answer": 3,
+      "explain": "The sacred river is 'Alph', echoing Milton's river Alpheus and the Greek letter Alpha.",
+      "topic": "Kubla Khan: Text",
+      "level": "easy"
+    },
+    {
+      "q": "How many miles of fertile ground did Kubla Khan enclose with walls and towers?",
+      "options": [
+        "Twice five miles (ten miles)",
+        "Twenty miles",
+        "Five miles",
+        "Fifty miles"
+      ],
+      "answer": 0,
+      "explain": "Line 6 states: 'So twice five miles of fertile ground / With walls and towers were girdled round'.",
+      "topic": "Kubla Khan: Text",
+      "level": "easy"
+    },
+    {
+      "q": "What musical instrument does the Abyssinian maid play in 'Kubla Khan'?",
+      "options": [
+        "Aeolian lute",
+        "Dulcimer",
+        "Harp",
+        "Flute"
+      ],
+      "answer": 1,
+      "explain": "She is 'A damsel with a dulcimer' singing of Mount Abora.",
+      "topic": "Kubla Khan: Text",
+      "level": "easy"
+    },
+    {
+      "q": "What are the two closing foods of divine inspiration in 'Kubla Khan'?",
+      "options": [
+        "Nectar and ambrosia",
+        "Figs and spring water",
+        "Honey-dew and the milk of Paradise",
+        "Bread and wine"
+      ],
+      "answer": 2,
+      "explain": "The poem ends: 'For he on honey-dew hath fed, / And drunk the milk of Paradise.'",
+      "topic": "Kubla Khan: Text",
+      "level": "easy"
+    },
+    {
+      "q": "From which traditional ballad does Coleridge take the four-line epigraph of 'Dejection: An Ode'?",
+      "options": [
+        "Chevy Chase",
+        "Lucy Gray",
+        "The Rime of the Ancient Mariner",
+        "Ballad of Sir Patrick Spence"
+      ],
+      "answer": 3,
+      "explain": "The epigraph comes from the Scottish 'Ballad of Sir Patrick Spence' in Thomas Percy's Reliques.",
+      "topic": "Dejection: Basics",
+      "level": "easy"
+    },
+    {
+      "q": "What does seeing 'the new Moon / With the old Moon in her arms' foretell in 'Dejection: An Ode'?",
+      "options": [
+        "A deadly storm",
+        "A solar eclipse",
+        "A harvest moon",
+        "A quiet spring morning"
+      ],
+      "answer": 0,
+      "explain": "In 'Sir Patrick Spence', this moon omen warns sailors of 'a deadly storm'.",
+      "topic": "Dejection: Text",
+      "level": "easy"
+    },
+    {
+      "q": "To whom was the original 340-line verse letter version of 'Dejection: An Ode' (4 April 1802) addressed?",
+      "options": [
+        "Lord Byron",
+        "Sara Hutchinson",
+        "Dorothy Wordsworth",
+        "Mary Shelley"
+      ],
+      "answer": 1,
+      "explain": "The original April 1802 draft was a 340-line verse letter to Sara Hutchinson, whom Coleridge loved.",
+      "topic": "Dejection: History",
+      "level": "easy"
+    },
+    {
+      "q": "What is the exact line at the end of Stanza II of 'Dejection: An Ode'?",
+      "options": [
+        "I feel, not see, how beautiful they are!",
+        "I weep to see how beautiful they are!",
+        "I see, not feel, how beautiful they are!",
+        "I dream, not wake, how beautiful they are!"
+      ],
+      "answer": 2,
+      "explain": "Coleridge confesses emotional numbness despite sharp eyesight: 'I see, not feel, how beautiful they are!'",
+      "topic": "Dejection: Text",
+      "level": "easy"
+    },
+    {
+      "q": "Complete the famous line from Stanza IV of 'Dejection: An Ode': 'O Lady! we receive but what we ___'",
+      "options": [
+        "take",
+        "dream",
+        "seek",
+        "give"
+      ],
+      "answer": 3,
+      "explain": "'O Lady! we receive but what we give, / And in our life alone does Nature live'.",
+      "topic": "Dejection: Text",
+      "level": "easy"
+    },
+    {
+      "q": "Which word does Coleridge use in Stanza V of 'Dejection: An Ode' for the soul's 'beautiful and beauty-making power'?",
+      "options": [
+        "Joy",
+        "Reason",
+        "Mirth",
+        "Duty"
+      ],
+      "answer": 0,
+      "explain": "Stanza V identifies 'Joy' as the 'beautiful and beauty-making power' that weds us to Nature.",
+      "topic": "Dejection: Themes",
+      "level": "easy"
+    },
+    {
+      "q": "How many stanzas are in the published 1817 version of 'Dejection: An Ode'?",
+      "options": [
+        "10 stanzas",
+        "8 stanzas",
+        "12 stanzas",
+        "5 stanzas"
+      ],
+      "answer": 1,
+      "explain": "The published version has 8 numbered stanzas totalling 139 lines.",
+      "topic": "Dejection: Form",
+      "level": "easy"
+    },
+    {
+      "q": "In which collaborative 1798 volume did Coleridge and Wordsworth launch English Romanticism?",
+      "options": [
+        "Songs of Innocence",
+        "Sibylline Leaves",
+        "Lyrical Ballads",
+        "Biographia Literaria"
+      ],
+      "answer": 2,
+      "explain": "Wordsworth and Coleridge co-published 'Lyrical Ballads' in 1798.",
+      "topic": "Author & Context",
+      "level": "easy"
+    },
+    {
+      "q": "Under what fake name did Coleridge enlist in the Light Dragoons in 1793?",
+      "options": [
+        "Edmund Spenser",
+        "James Gillman",
+        "William Sotheby",
+        "Silas Tomkyn Comberbache"
+      ],
+      "answer": 3,
+      "explain": "He enlisted as 'Silas Tomkyn Comberbache', keeping his own initials S.T.C.",
+      "topic": "Author & Context",
+      "level": "easy"
+    },
+    {
+      "q": "Where did Coleridge live from 1816 until his death in 1834 under Dr James Gillman's care?",
+      "options": [
+        "Highgate",
+        "Porlock",
+        "Cambridge",
+        "Grasmere"
+      ],
+      "answer": 0,
+      "explain": "He lived at Highgate (becoming known as the 'Sage of Highgate') until his death in 1834.",
+      "topic": "Author & Context",
+      "level": "easy"
+    },
+    {
+      "q": "Which of these is a famous typo in the SOL notes' text of 'Kubla Khan' (line 36)?",
+      "options": [
+        "A golden pleasure-dome with caves of ice!",
+        "A sunny measure—dome with caves of ice!",
+        "A sunny pleasure-dome with caves of ice!",
+        "A shady pleasure-dome with caves of ice!"
+      ],
+      "answer": 1,
+      "explain": "The SOL notes accidentally print 'sunny measure—dome'; the real text is 'sunny pleasure-dome'.",
+      "topic": "Exam Traps",
+      "level": "easy"
+    },
+    {
+      "q": "What does the 'but oh!' at line 12 of 'Kubla Khan' signal?",
+      "options": [
+        "The interruption by the person from Porlock",
+        "A shift from Kubla Khan to the Abyssinian maid",
+        "A shift from the walled sunlit garden to the wild, haunted chasm",
+        "A shift from Xanadu to London"
+      ],
+      "answer": 2,
+      "explain": "Line 12 ('But oh! that deep romantic chasm') pivots abruptly from peaceful garden order to Gothic terror and the Sublime.",
+      "topic": "Kubla Khan: Structure",
+      "level": "medium"
+    },
+    {
+      "q": "In 'Kubla Khan', what does Kubla hear amid the tumult of the river sinking into the lifeless ocean?",
+      "options": [
+        "The song of a throstle",
+        "The groans of trampled men",
+        "The Abyssinian maid singing",
+        "Ancestral voices prophesying war"
+      ],
+      "answer": 3,
+      "explain": "Lines 29–30: 'And 'mid this tumult Kubla heard from far / Ancestral voices prophesying war!'",
+      "topic": "Kubla Khan: Text",
+      "level": "medium"
+    },
+    {
+      "q": "Which poetic devices appear in 'Five miles meandering with a mazy motion'?",
+      "options": [
+        "Alliteration and onomatopoeia",
+        "Oxymoron and paradox",
+        "Simile and personification",
+        "Apostrophe and pun"
+      ],
+      "answer": 0,
+      "explain": "The repeated 'm' sounds (alliteration) mimic the slow, winding movement of the river (onomatopoeia).",
+      "topic": "Kubla Khan: Devices",
+      "level": "medium"
+    },
+    {
+      "q": "What is the central oxymoron of 'Kubla Khan'?",
+      "options": [
+        "Twice five miles of fertile ground",
+        "A sunny pleasure-dome with caves of ice",
+        "Beneath a waning moon",
+        "Ancestral voices prophesying war"
+      ],
+      "answer": 1,
+      "explain": "'A sunny pleasure-dome with caves of ice' fuses warmth/light and cold/darkness to symbolize the reconciliation of opposites.",
+      "topic": "Kubla Khan: Devices",
+      "level": "medium"
+    },
+    {
+      "q": "Which Miltonic place does 'Mount Abora' in 'Kubla Khan' echo?",
+      "options": [
+        "Mount Olympus",
+        "Mount Sinai",
+        "Mount Amara in Paradise Lost",
+        "Mount Parnassus"
+      ],
+      "answer": 2,
+      "explain": "SOL notes link Mount Abora to Milton's 'Mount Amara' (Paradise Lost, Book IV), a mountain paradise near the Nile.",
+      "topic": "Kubla Khan: Allusions",
+      "level": "medium"
+    },
+    {
+      "q": "Which critic famously declared: '\"Kubla Khan\" is a poem about poetry'?",
+      "options": [
+        "F.R. Leavis",
+        "John Livingston Lowes",
+        "T.S. Eliot",
+        "George Watson"
+      ],
+      "answer": 3,
+      "explain": "George Watson in 'Coleridge the Poet' calls it 'probably the most original poem about poetry in English'.",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "Which critic asked: 'If Coleridge had never published his Preface, who would have thought of \"Kubla Khan\" as a fragment?'",
+      "options": [
+        "Humphry House",
+        "C.M. Bowra",
+        "Allan Grant",
+        "Graham Hough"
+      ],
+      "answer": 0,
+      "explain": "Humphry House argued that the Preface—written much later—created the illusion that the poem is incomplete.",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "In 'The Road to Xanadu', what did John Livingston Lowes conclude about Part 2 of 'Kubla Khan'?",
+      "options": [
+        "It is a Platonic allegory",
+        "It shows 'vivid incoherence' and is meaningless",
+        "It was written by Wordsworth",
+        "It is a political satire on George III"
+      ],
+      "answer": 1,
+      "explain": "Lowes traced Coleridge's reading sources and dismissed the relation between the two parts as 'inconsequential' and 'vivid incoherence'.",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "What does Allan Grant say the river Alph symbolizes in 'Kubla Khan'?",
+      "options": [
+        "Industrial pollution",
+        "Political tyranny",
+        "The river of life fertilizing the garden before sinking into the sea of death",
+        "Coleridge's marriage"
+      ],
+      "answer": 2,
+      "explain": "Allan Grant connects Alph (Alpha, the first letter) to the surging river of life and poetic creativity.",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "Who was the 'Edmund' addressed in the October 1802 Morning Post version of 'Dejection: An Ode'?",
+      "options": [
+        "Charles Lamb",
+        "Robert Southey",
+        "Lord Byron",
+        "William Wordsworth"
+      ],
+      "answer": 3,
+      "explain": "After revising the Sara Hutchinson letter, Coleridge addressed the intermediate and Morning Post versions to Wordsworth ('Edmund').",
+      "topic": "Dejection: History",
+      "level": "medium"
+    },
+    {
+      "q": "What is the Aeolian lute (or harp) a metaphor for in Romantic poetry?",
+      "options": [
+        "The poet's mind played upon by the wind of Nature/inspiration",
+        "Industrial machinery",
+        "Classical rules of metre",
+        "Military triumph"
+      ],
+      "answer": 0,
+      "explain": "A wind-harp placed in a window produces music when wind blows over it—a prime Romantic image for the poet's mind.",
+      "topic": "Dejection: Devices",
+      "level": "medium"
+    },
+    {
+      "q": "What does the antithesis 'Ours is her wedding garment, ours her shroud!' mean in 'Dejection: An Ode'?",
+      "options": [
+        "Poets should write elegies and wedding songs",
+        "Our own mood makes Nature look joyful like a bride or dead like a corpse",
+        "Nature changes seasons every year",
+        "Marriage is like death"
+      ],
+      "answer": 1,
+      "explain": "Nature has no mood of its own; human joy dresses it in a wedding garment, while human grief wraps it in a shroud.",
+      "topic": "Dejection: Meaning",
+      "level": "medium"
+    },
+    {
+      "q": "What does Coleridge blame in Stanza VI of 'Dejection: An Ode' for killing 'all the natural man' in him?",
+      "options": [
+        "Living in London",
+        "Writing ballads",
+        "Abstruse research (abstract philosophy/metaphysics)",
+        "Political journalism"
+      ],
+      "answer": 2,
+      "explain": "He tried to escape pain 'by abstruse research', until dry philosophy infected his whole soul and suspended his imagination.",
+      "topic": "Dejection: Text",
+      "level": "medium"
+    },
+    {
+      "q": "What are 'viper thoughts' in Stanza VII of 'Dejection: An Ode'?",
+      "options": [
+        "Jealousy toward Kubla Khan",
+        "Political pamphlets",
+        "Memories of Cambridge",
+        "Poisonous, brooding thoughts of despair coiling around his mind"
+      ],
+      "answer": 3,
+      "explain": "'Hence, viper thoughts, that coil around my mind, / Reality's dark dream!' rejects his suffocating self-analysis.",
+      "topic": "Dejection: Devices",
+      "level": "medium"
+    },
+    {
+      "q": "In Stanza VII of 'Dejection: An Ode', what three artistic roles does Coleridge give the storm wind?",
+      "options": [
+        "Mad Lutanist, tragic Actor, mighty Poet",
+        "Painter, Sculptor, Architect",
+        "Sailor, Shepherd, Prophet",
+        "Priest, King, Soldier"
+      ],
+      "answer": 0,
+      "explain": "He calls the wind 'Mad Lutanist!', 'Thou Actor, perfect in all tragic sounds!', and 'Thou mighty Poet, e'en to frenzy bold!'",
+      "topic": "Dejection: Text",
+      "level": "medium"
+    },
+    {
+      "q": "Whose poem was Coleridge actually alluding to before substituting 'Otway's self' in Stanza VII of 'Dejection'?",
+      "options": [
+        "John Keats's 'To Autumn'",
+        "William Wordsworth's 'Lucy Gray'",
+        "Percy Shelley's 'Ozymandias'",
+        "William Blake's 'The Chimney Sweeper'"
+      ],
+      "answer": 1,
+      "explain": "In the 1802 draft, Coleridge wrote 'Wordsworth's self'—the lost child on a lonesome wild alludes to Wordsworth's 'Lucy Gray'.",
+      "topic": "Dejection: Allusions",
+      "level": "medium"
+    },
+    {
+      "q": "Which Wordsworth poem shares the 1802 creative crisis and echoes Coleridge's phrase 'There was a time'?",
+      "options": [
+        "Michael",
+        "London, 1802",
+        "Ode: Intimations of Immortality",
+        "The Solitary Reaper"
+      ],
+      "answer": 2,
+      "explain": "Wordsworth's 'Immortality Ode' opens 'There was a time' and responds to the same 1802 anxiety over fading vision.",
+      "topic": "Cross-Poet Links",
+      "level": "medium"
+    },
+    {
+      "q": "What is the key difference between the endings of Wordsworth's 'Immortality Ode' and Coleridge's 'Dejection: An Ode'?",
+      "options": [
+        "Wordsworth ends in grief; Coleridge ends in triumph",
+        "Both end with the poet's death",
+        "Both reject imagination completely",
+        "Wordsworth finds consolation in 'philosophic mind'; Coleridge ends in personal loss, blessing the Lady"
+      ],
+      "answer": 3,
+      "explain": "As SOL notes, Wordsworth's grief finds relief and ends in joy, whereas Coleridge's personal grief remains and he passes Joy to the Lady.",
+      "topic": "Cross-Poet Links",
+      "level": "medium"
+    },
+    {
+      "q": "How is an 'irregular (Cowleyan) ode' structured, as used in 'Dejection: An Ode'?",
+      "options": [
+        "Varying stanza lengths, line lengths, and rhyme schemes",
+        "Fourteen lines in iambic pentameter",
+        "Strict strophe, antistrophe, and epode",
+        "Unrhymed heroic couplets"
+      ],
+      "answer": 0,
+      "explain": "Following Abraham Cowley's model, an irregular ode changes stanza size, metre, and rhyme freely to match shifting emotion.",
+      "topic": "Dejection: Form",
+      "level": "medium"
+    },
+    {
+      "q": "Which earlier Coleridge poems show his Wordsworthian faith in Nature BEFORE 'Dejection: An Ode'?",
+      "options": [
+        "Biographia Literaria and Lay Sermons",
+        "The Eolian Harp (1795) and Frost at Midnight (1798)",
+        "Christabel and Kubla Khan",
+        "The Watchman and Aids to Reflection"
+      ],
+      "answer": 1,
+      "explain": "In 'The Eolian Harp' and 'Frost at Midnight', Coleridge viewed Nature as permeated by the Divine Spirit and as a moral teacher.",
+      "topic": "Dejection: Themes",
+      "level": "medium"
+    },
+    {
+      "q": "Which PYQ extract contains a famous misprint ('who fountains' instead of 'whose fountains')?",
+      "options": [
+        "O Lady! we receive but what we give...",
+        "In Xanadu did Kubla Khan...",
+        "Though I should gaze for ever / On that green light that lingers in the west...",
+        "To such a deep delight 'twould win me..."
+      ],
+      "answer": 2,
+      "explain": "PYQ Paper 3 (Sr. No. 1658) misprints 'whose fountains are within' as 'who fountains are within'.",
+      "topic": "Exam Traps",
+      "level": "medium"
+    },
+    {
+      "q": "In 'Dejection: An Ode', what does 'may this storm be but a mountain-birth' mean in Stanza VIII?",
+      "options": [
+        "May the storm destroy the village",
+        "May the Lady climb a mountain at dawn",
+        "May the storm create a new mountain",
+        "May this terrible-sounding storm turn out to be harmless and trivial for the Lady"
+      ],
+      "answer": 3,
+      "explain": "Alluding to the proverb of a mountain in labour bringing forth a mouse, he wishes the fierce storm causes her no real harm.",
+      "topic": "Dejection: Text",
+      "level": "medium"
+    },
+    {
+      "q": "In 'Biographia Literaria', how does Coleridge distinguish Secondary Imagination from Fancy?",
+      "options": [
+        "Secondary Imagination dissolves and re-creates into an organic unity; Fancy merely rearranges fixed memories",
+        "Fancy is divine; Secondary Imagination is mechanical",
+        "They are identical terms",
+        "Fancy is only for prose; Secondary Imagination is only for drama"
+      ],
+      "answer": 0,
+      "explain": "Secondary Imagination 'dissolves, diffuses, dissipates, in order to re-create', whereas Fancy is an associative memory-trick.",
+      "topic": "Coleridge's Theory",
+      "level": "hard"
+    },
+    {
+      "q": "Which Platonic dialogues does George Watson cite to explain the ending of 'Kubla Khan' ('flashing eyes', 'holy dread', 'milk of Paradise')?",
+      "options": [
+        "Symposium and Crito",
+        "Ion and Phaedrus",
+        "The Republic and Apology",
+        "Meno and Gorgias"
+      ],
+      "answer": 1,
+      "explain": "Watson shows Plato's 'Ion' (Bacchic maidens drawing milk and honey; poet's hair standing on end) and 'Phaedrus' (divine madness) underlie lines 49–54.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "How does Humphry House argue we should read the word 'Could' in 'Could I revive within me / Her symphony and song'?",
+      "options": [
+        "With heavy stress meaning 'Alas, I can never revive it'",
+        "As a reference to Kubla Khan's military defeat",
+        "With light stress as an open condition expressing real creative possibility",
+        "As an ironic attack on Wordsworth"
+      ],
+      "answer": 2,
+      "explain": "House argues a light stress ('open condition') fits 1797–98, when Coleridge was discovering his creative strength, not mourning its loss.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "Why does 'Kubla Khan' position the dome's shadow 'midway on the waves'?",
+      "options": [
+        "To hide the dome from Kubla's enemies",
+        "Because of an optical illusion in Purchas's book",
+        "Because the river was too shallow elsewhere",
+        "To symbolize art balancing the violent fountain and the dark caves in a 'mingled measure'"
+      ],
+      "answer": 3,
+      "explain": "Positioned midway between fountain (energy/birth) and caves (oblivion/death), the dome harmonizes opposing forces.",
+      "topic": "Kubla Khan: Analysis",
+      "level": "hard"
+    },
+    {
+      "q": "What is the Biblical allusion behind 'For he on honey-dew hath fed' in 'Kubla Khan'?",
+      "options": [
+        "Heavenly manna dropped to feed the Israelites in Exodus",
+        "Solomon's temple",
+        "Noah's olive branch",
+        "Adam and Eve's apple in Genesis"
+      ],
+      "answer": 0,
+      "explain": "SOL notes link 'honey-dew' to the divine manna in Exodus, marking the poet as spiritually nourished from above.",
+      "topic": "Kubla Khan: Allusions",
+      "level": "hard"
+    },
+    {
+      "q": "Which German Idealist philosophers influenced Coleridge's view in 'Dejection' that the mind projects meaning onto Nature?",
+      "options": [
+        "Locke and Hume",
+        "Kant, Schelling, and Schlegel",
+        "Marx and Engels",
+        "Voltaire and Rousseau"
+      ],
+      "answer": 1,
+      "explain": "SOL notes emphasize that Kant, Schelling, and Schlegel taught Coleridge that the mind actively unifies and shapes external reality.",
+      "topic": "Author & Context",
+      "level": "hard"
+    },
+    {
+      "q": "Why does George Watson call the final 139-line version of 'Dejection: An Ode' a 'triumph of critical acumen'?",
+      "options": [
+        "Because he changed it into heroic couplets",
+        "Because he published it anonymously",
+        "Because cutting 340 lines to 139 purged private self-pity and fused conversational intimacy with Pindaric sublimity",
+        "Because Coleridge added 200 more lines about Sara"
+      ],
+      "answer": 2,
+      "explain": "Watson praises Coleridge's rare self-editing ('pruning-hook') that turned a rambling private letter into a tight, universal ode.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "Why does Humphry House say 'Dejection: An Ode' falls slightly short of complete artistic unity compared to 'Kubla Khan'?",
+      "options": [
+        "Because Stanza I has no rhyme",
+        "Because Stanza VIII is in prose",
+        "Because the epigraph is from Shakespeare",
+        "Because the abrupt opening of Stanza VII ('Hence, viper thoughts...') feels awkward and disjointed"
+      ],
+      "answer": 3,
+      "explain": "House points out that Stanza VII's sudden twist away from Stanza VI's meditation disrupts the poem's smooth unity.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "What does 'double consciousness' mean in Stanza II of 'Dejection: An Ode'?",
+      "options": [
+        "His sensory eyes clearly perceive beauty while his emotional heart remains numb ('see, not feel')",
+        "He remembers two different sunsets",
+        "He is speaking to both Sara and Wordsworth at once",
+        "Coleridge is asleep and dreaming"
+      ],
+      "answer": 0,
+      "explain": "SOL notes explain double consciousness as vivid sensory perception standing aloof from a paralyzed inner emotional state.",
+      "topic": "Dejection: Analysis",
+      "level": "hard"
+    },
+    {
+      "q": "How does Coleridge's 'Conversation Poem' style work in 'Dejection: An Ode'?",
+      "options": [
+        "Two characters argue in dialogue",
+        "An intimate monologue addressed to a silent listener ('O Lady!'), blending casual speech with deep meditation",
+        "It is written in dramatic blank verse like a Shakespeare play",
+        "A chorus sings strophe and antistrophe"
+      ],
+      "answer": 1,
+      "explain": "Conversation poems ('The Eolian Harp', 'Frost at Midnight') are meditative monologues spoken to a silent loved one.",
+      "topic": "Dejection: Form",
+      "level": "hard"
+    },
+    {
+      "q": "In 'Kubla Khan', why does Humphry House argue the 'ancestral voices prophesying war' are essential to the poem's unity?",
+      "options": [
+        "They explain why the Abyssinian maid stopped singing",
+        "They prove Kubla Khan was a bad poet",
+        "They show Kubla Khan's earthly paradise is fragile and must be defended against destruction",
+        "They refer to the Battle of Waterloo"
+      ],
+      "answer": 2,
+      "explain": "House notes that paradise is never held permanently; the threat of war shows the ideal world is always vulnerable to chaos.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "What is the significance of 'Weave a circle round him thrice' at the end of 'Kubla Khan'?",
+      "options": [
+        "It describes dancing in Kubla's garden",
+        "It refers to three stanzas of the poem",
+        "It is a geometry lesson",
+        "It is a protective magic ritual treating the inspired poet as an uncanny, sacred figure"
+      ],
+      "answer": 3,
+      "explain": "Drawing a circle three times is an ancient magic incantation to contain a visionary seer radiated with 'holy dread'.",
+      "topic": "Kubla Khan: Analysis",
+      "level": "hard"
+    },
+    {
+      "q": "In 'Dejection: An Ode', what does 'Their life the eddying of her living soul!' (Stanza VIII) mean?",
+      "options": [
+        "All things in Nature gain vitality by swirling outward from the energy of her own joyful soul",
+        "The Lady will drown in a whirlpool",
+        "Nature will swallow up her soul",
+        "She will travel from pole to pole"
+      ],
+      "answer": 0,
+      "explain": "Just as an eddy is a dynamic whirlpool, her living soul acts as an active centre that animates the entire world for her.",
+      "topic": "Dejection: Analysis",
+      "level": "hard"
+    },
+    {
+      "q": "Which of the following is NOT one of the three stages of 'Dejection: An Ode's textual history?",
+      "options": [
+        "4 April 1802 verse letter to Sara Hutchinson (340 lines)",
+        "1798 Lyrical Ballads version addressed to Dorothy Wordsworth",
+        "October 1802 Morning Post version addressed to 'Edmund' (Wordsworth)",
+        "1817 Sibylline Leaves version addressed to 'Lady!' (139 lines)"
+      ],
+      "answer": 1,
+      "explain": "'Dejection' was written in 1802, four years after 'Lyrical Ballads' (1798).",
+      "topic": "Dejection: History",
+      "level": "hard"
+    },
+    {
+      "q": "Why can 'Dejection: An Ode' be called an 'anti-ode'?",
+      "options": [
+        "It is written in prose",
+        "It has only four lines",
+        "Instead of celebrating a heroic victory or uplifting joy, it anatomizes emotional numbness and creative failure",
+        "It attacks poetry as useless"
+      ],
+      "answer": 2,
+      "explain": "Traditional Pindaric odes celebrate triumph; Coleridge uses the grand ode form to mourn his own artistic paralysis.",
+      "topic": "Dejection: Form",
+      "level": "hard"
+    },
+    {
+      "q": "Which two poems by Coleridge best pair together for a DU Part B Q7 essay on 'Dreams, fragments and ruins' vs 'Imagination and subjectivity'?",
+      "options": [
+        "'Ozymandias' and 'To Autumn'",
+        "'The Lamb' and 'The Tyger'",
+        "'Tintern Abbey' and 'London, 1802'",
+        "'Kubla Khan' (dreams/fragments/visionary imagination) and 'Dejection: An Ode' (subjective projection/loss of imagination)"
+      ],
+      "answer": 3,
+      "explain": "Coleridge's two prescribed poems cover both sides of Q7: 'Kubla Khan' for dreams/fragments/reconciliation, and 'Dejection' for subjective projection.",
+      "topic": "Exam Strategy",
+      "level": "hard"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Full title & publication year of 'Kubla Khan'",
+      "back": "'Kubla Khan; or, A Vision in a Dream. A Fragment' — written c. 1797–98, published 1816 (with Byron's encouragement).",
+      "type": "basic"
+    },
+    {
+      "front": "Source book mentioned in the Preface to 'Kubla Khan'",
+      "back": "Samuel Purchas's 'Purchas His Pilgrimage' (1613): 'Here the Khan Kubla commanded a palace to be built...'",
+      "type": "basic"
+    },
+    {
+      "front": "Who interrupted Coleridge in the 'Kubla Khan' Preface?",
+      "back": "'A person on business from Porlock' — detained him over an hour, symbolizing mundane reality breaking inspiration.",
+      "type": "basic"
+    },
+    {
+      "front": "Two-part structure of 'Kubla Khan'",
+      "back": "Part 1 (lines 1–36): 3rd-person vision of Xanadu's dome, chasm, and river. Part 2 (lines 37–54): 1st-person poet & Abyssinian maid.",
+      "type": "basic"
+    },
+    {
+      "front": "Who is the Abyssinian maid & what is Mount Abora?",
+      "back": "An Ethiopian muse playing a dulcimer in the poet's vision; Mount Abora echoes Milton's paradise Mount Amara (Paradise Lost IV).",
+      "type": "basic"
+    },
+    {
+      "front": "Three versions of 'Dejection: An Ode'",
+      "back": "1) April 1802: 340-line letter to Sara Hutchinson. 2) Oct 1802: Morning Post to 'Edmund' (Wordsworth). 3) 1817: Sibylline Leaves to 'Lady!' (139 lines).",
+      "type": "basic"
+    },
+    {
+      "front": "Epigraph of 'Dejection: An Ode'",
+      "back": "4 lines from 'Ballad of Sir Patrick Spence' (Percy's Reliques): seeing the old moon in the new moon's arms foretells a deadly storm.",
+      "type": "basic"
+    },
+    {
+      "front": "Form of 'Dejection: An Ode'",
+      "back": "Irregular (Cowleyan) Pindaric Ode (8 stanzas, 139 lines, varying metre/rhyme) blended with the intimate Conversation Poem.",
+      "type": "basic"
+    },
+    {
+      "front": "What is a 'Conversation Poem'?",
+      "back": "Coleridge's blank-verse meditative monologue to a silent loved one (e.g., 'The Eolian Harp', 'Frost at Midnight', 'Dejection').",
+      "type": "basic"
+    },
+    {
+      "front": "What is the Aeolian lute / harp?",
+      "back": "A wind-harp placed in a window; in Romanticism it symbolizes the poet's mind played by Nature. In 'Dejection' it screams in agony.",
+      "type": "basic"
+    },
+    {
+      "front": "What is 'abstruse research' in 'Dejection' Stanza VI?",
+      "back": "Dry, abstract metaphysics (German philosophy) Coleridge used to numb his emotional pain—until it killed 'the natural man' and his poetry.",
+      "type": "basic"
+    },
+    {
+      "front": "Hidden tribute in 'Dejection' Stanza VII ('Otway's self')",
+      "back": "Originally written as 'Wordsworth's self'; the lost child moaning on a lonesome wild alludes to Wordsworth's 'Lucy Gray'.",
+      "type": "basic"
+    },
+    {
+      "front": "Coleridge's fake army name (1793)",
+      "back": "Silas Tomkyn Comberbache (keeping his initials S.T.C.) when he enlisted in the Light Dragoons.",
+      "type": "basic"
+    },
+    {
+      "front": "SOL text typo to avoid in 'Kubla Khan' line 36",
+      "back": "SOL prints 'sunny measure—dome'; the real line is 'A sunny pleasure-dome with caves of ice!'.",
+      "type": "basic"
+    },
+    {
+      "front": "PYQ misprint to avoid in 'Dejection' Stanza III",
+      "back": "PYQ prints 'who fountains are within'; the real line is 'whose fountains are within'.",
+      "type": "basic"
+    },
+    {
+      "front": "In Xanadu did Kubla Khan / A stately pleasure-dome decree",
+      "back": "Opening of 'Kubla Khan' (lines 1–2): establishes exotic setting and human royal order contrasting with wild nature.",
+      "type": "line"
+    },
+    {
+      "front": "But oh! that deep romantic chasm which slanted / Down the green hill athwart a cedarn cover!",
+      "back": "'Kubla Khan' (lines 12–13): sharp turn from sunlit garden to Gothic Sublime—'savage place! as holy and enchanted'.",
+      "type": "line"
+    },
+    {
+      "front": "Five miles meandering with a mazy motion",
+      "back": "'Kubla Khan' (line 25): soft 'm' alliteration and onomatopoeia mimicking the river Alph before it crashes into caverns.",
+      "type": "line"
+    },
+    {
+      "front": "And 'mid this tumult Kubla heard from far / Ancestral voices prophesying war!",
+      "back": "'Kubla Khan' (lines 29–30): shows earthly paradise is fragile and threatened by chaos and history.",
+      "type": "line"
+    },
+    {
+      "front": "It was a miracle of rare device, / A sunny pleasure-dome with caves of ice!",
+      "back": "'Kubla Khan' (lines 35–36): central oxymoron symbolizing Secondary Imagination reconciling opposites.",
+      "type": "line"
+    },
+    {
+      "front": "I would build that dome in air, / That sunny dome! those caves of ice!",
+      "back": "'Kubla Khan' (lines 46–47, PYQ extract): poet recreates Xanadu through music and words, unifying Part 1 and Part 2.",
+      "type": "line"
+    },
+    {
+      "front": "Weave a circle round him thrice, / And close your eyes with holy dread",
+      "back": "'Kubla Khan' (lines 51–52): inspired poet as Platonic shaman/outcast fed on 'honey-dew' and 'milk of Paradise'.",
+      "type": "line"
+    },
+    {
+      "front": "A grief without a pang, void, dark, and drear",
+      "back": "'Dejection' Stanza II (line 21): defines clinical depression/numbness—stifled sorrow without tears or relief.",
+      "type": "line"
+    },
+    {
+      "front": "I see, not feel, how beautiful they are!",
+      "back": "'Dejection' Stanza II (line 38): 'double consciousness'—sharp aesthetic eyesight paired with a frozen heart.",
+      "type": "line"
+    },
+    {
+      "front": "I may not hope from outward forms to win / The passion and the life, whose fountains are within.",
+      "back": "'Dejection' Stanza III (lines 45–46, PYQ extract): rejects Wordsworthian Nature-worship; creativity comes from inside.",
+      "type": "line"
+    },
+    {
+      "front": "O Lady! we receive but what we give, / And in our life alone does Nature live",
+      "back": "'Dejection' Stanza IV (lines 47–48, PYQ 2x): projection theory—Nature is passive; we project our own mood onto it.",
+      "type": "line"
+    },
+    {
+      "front": "Ours is her wedding garment, ours her shroud!",
+      "back": "'Dejection' Stanza IV (line 49): antithesis—Joy dresses Nature as a bride; Grief wraps Nature in a burial cloth.",
+      "type": "line"
+    },
+    {
+      "front": "Joy is the sweet voice, Joy the luminous cloud— / We in ourselves rejoice!",
+      "back": "'Dejection' Stanza V (lines 71–72): Joy is the creative power that radiates all music and colour onto the world.",
+      "type": "line"
+    },
+    {
+      "front": "Suspends what nature gave me at my birth, / My shaping spirit of Imagination.",
+      "back": "'Dejection' Stanza VI (lines 85–86): mourns how grief and 'abstruse research' paralyzed his inborn poetic power.",
+      "type": "line"
+    },
+    {
+      "front": "Hence, viper thoughts, that coil around my mind, / Reality's dark dream!",
+      "back": "'Dejection' Stanza VII (lines 94–95): banishes suffocating self-analysis to listen to the raging storm outside.",
+      "type": "line"
+    },
+    {
+      "front": "Primary vs Secondary Imagination (Biographia Literaria)",
+      "back": "Primary = everyday unconscious perception. Secondary = poet's conscious creative power that 'dissolves... to re-create' and unifies opposites.",
+      "type": "theme"
+    },
+    {
+      "front": "Fancy vs Imagination (Memory Hook)",
+      "back": "Fancy = Lego bricks (mechanical rearrangement of fixed memories). Imagination = baking a cake (organic transformation into a new whole).",
+      "type": "theme"
+    },
+    {
+      "front": "Reconciliation of Opposites in 'Kubla Khan'",
+      "back": "Sunny dome + caves of ice; walled garden + savage chasm; Kubla's stone + poet's air; fountain (birth) + sunless sea (death).",
+      "type": "theme"
+    },
+    {
+      "front": "Is 'Kubla Khan' really a fragment?",
+      "back": "No—modern critics (Watson, House) argue Part 1 (the dome) and Part 2 (building it in air) form a complete, unified meta-poem.",
+      "type": "theme"
+    },
+    {
+      "front": "Projection Theory in 'Dejection: An Ode' (Memory Hook)",
+      "back": "Nature is a blank cinema screen; your soul is the projector. Without inner 'Joy' (the bulb), Nature stays an 'inanimate cold world'.",
+      "type": "theme"
+    },
+    {
+      "front": "Early Coleridge vs 1802 Coleridge on Nature",
+      "back": "1795–98 ('Eolian Harp', 'Frost at Midnight'): pantheistic faith in Nature as divine teacher. 1802 ('Dejection'): Nature only mirrors our mood.",
+      "type": "theme"
+    },
+    {
+      "front": "Wordsworth vs Coleridge on Loss of Vision (1802)",
+      "back": "Both wrote about fading vision in 1802 ('Immortality Ode' vs 'Dejection'), but Wordsworth ends in consolation while Coleridge ends in personal loss.",
+      "type": "theme"
+    },
+    {
+      "front": "Meaning of 'Joy' in 'Dejection: An Ode'",
+      "back": "Not shallow 'mirth', but deep spiritual harmony ('beautiful and beauty-making power') that activates imagination—same as 'deep delight' in 'Kubla Khan'.",
+      "type": "theme"
+    },
+    {
+      "front": "The Romantic Sublime in Coleridge",
+      "back": "'Kubla Khan': 'deep romantic chasm', 'caverns measureless to man', 'demon-lover'. 'Dejection': storm wind as 'Mad Lutanist' and 'mighty Poet'.",
+      "type": "theme"
+    },
+    {
+      "front": "The Poet as Outcast Seer in 'Kubla Khan'",
+      "back": "Unlike Kubla (political ruler), the poet builds 'in air', has 'flashing eyes, floating hair', and inspires 'holy dread'—honoured yet isolated.",
+      "type": "theme"
+    },
+    {
+      "front": "Paradox of 'Dejection: An Ode'",
+      "back": "It is a brilliant, tightly crafted poem about the poet's supposed inability to write poetry.",
+      "type": "theme"
+    },
+    {
+      "front": "How 'Kubla Khan' fits Q7 ('Dreams, fragments and ruins')",
+      "back": "Uses the dream-Preface and Porlock interruption to dramatise how fragile visionary art is against everyday reality.",
+      "type": "theme"
+    },
+    {
+      "front": "How 'Dejection' fits Q7 ('Nature as passive trigger')",
+      "back": "'We receive but what we give' literally argues Nature is passive ('inanimate cold world') and only lives through the poet's mind.",
+      "type": "theme"
+    },
+    {
+      "front": "Two halves of 'Kubla Khan' (Memory Hook)",
+      "back": "Part 1 = Emperor builds a dome in STONE. Part 2 = Poet builds a dome IN AIR through music.",
+      "type": "theme"
+    },
+    {
+      "front": "George Watson on 'Kubla Khan'",
+      "back": "Calls it 'a poem about poetry'—probably the most original in English—and links its ending to Plato's Ion and Phaedrus.",
+      "type": "critic"
+    },
+    {
+      "front": "George Watson on 'Dejection: An Ode'",
+      "back": "Praises cutting 340 lines to 139 as a 'triumph of critical acumen', blending conversational opening with Pindaric sublimity.",
+      "type": "critic"
+    },
+    {
+      "front": "Humphry House on 'Kubla Khan's Preface",
+      "back": "Asks: without the late Preface, who would ever guess it was a dream or a fragment? Calls it a positive statement of poetry's power.",
+      "type": "critic"
+    },
+    {
+      "front": "Humphry House on 'Could I revive within me'",
+      "back": "Reading 'Could' lightly as an open condition (not hopeless regret) fits 1797–98 when Coleridge was at his creative peak.",
+      "type": "critic"
+    },
+    {
+      "front": "Humphry House on 'Dejection: An Ode'",
+      "back": "Notes Stanza VII ('Hence, viper thoughts...') slightly breaks artistic unity, but praises its mature self-analysis without self-pity.",
+      "type": "critic"
+    },
+    {
+      "front": "John Livingston Lowes ('The Road to Xanadu')",
+      "back": "Traced Coleridge's reading sources and concluded Part 2 of 'Kubla Khan' is 'vivid incoherence'—a view modern critics reject.",
+      "type": "critic"
+    },
+    {
+      "front": "Graham Hough on 'Kubla Khan'",
+      "back": "Argues that the central unifying theme of 'Kubla Khan' is poetic inspiration.",
+      "type": "critic"
+    },
+    {
+      "front": "Allan Grant on River Alph",
+      "back": "Reads Alph (Alpha) as the 'river of life' fertilizing the garden before sinking into the sea of death.",
+      "type": "critic"
+    },
+    {
+      "front": "Allan Grant on the Aeolian Lute",
+      "back": "Explains the 17th-century wind-harp as the quintessential Romantic metaphor for the poet's mind (used by Coleridge, Wordsworth, Shelley).",
+      "type": "critic"
+    },
+    {
+      "front": "Plato's 'Ion' & 'Phaedrus' in 'Kubla Khan'",
+      "back": "Socrates compares poets to Bacchic maidens drawing milk and honey from rivers, with hair standing on end in divine frenzy ('holy dread').",
+      "type": "critic"
+    },
+    {
+      "front": "Kant, Schelling & Schlegel (German Idealism)",
+      "back": "Influenced Coleridge's view that the mind actively shapes reality—directly behind 'we receive but what we give' in 'Dejection'.",
+      "type": "critic"
+    },
+    {
+      "front": "C.M. Bowra ('The Romantic Imagination')",
+      "back": "Compares Coleridge's 'Dejection' and Wordsworth's 'Immortality Ode'—both use irregular ode form to face a 1802 crisis of vision.",
+      "type": "critic"
+    }
+  ]
+}

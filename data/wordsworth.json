@@ -1,0 +1,2043 @@
+{
+  "id": "wordsworth",
+  "unit": "Unit I",
+  "title": "William Wordsworth: Tintern Abbey & London, 1802",
+  "shortTitle": "Wordsworth",
+  "texts": [
+    "Tintern Abbey",
+    "London, 1802",
+    "Ode: Intimations of Immortality (Stanza V)"
+  ],
+  "hook": "Imagine returning to your favourite childhood spot after five tough years in a noisy city. You expect the same old thrill—and panic when it feels different. Wordsworth turns that mid-twenties crisis into a survival guide for how Nature heals the mind, then blasts 1802 England as a rotting swamp that needs John Milton's ghost.",
+  "warmup": {
+    "watch": "Search YouTube for 'Tintern Abbey Wordsworth analysis' (e.g., CrashCourse or LitCharts-style explainers) or listen to BBC Radio 4 'In Our Time: Wordsworth' for 10 minutes. Warning: video thumbnails always show the ruined gothic abbey building, but the poem NEVER describes the abbey building at all—Wordsworth is standing a few miles upriver looking at hills, trees, and cottages.",
+    "inOneMinute": [
+      "William Wordsworth (1770–1850) is the pioneer of British Romanticism and co-author of Lyrical Ballads (1798) with Samuel Taylor Coleridge.",
+      "His rule for poetry: 'the spontaneous overflow of powerful feelings' arising from 'emotion recollected in tranquillity' (Preface to Lyrical Ballads).",
+      "'Tintern Abbey' (1798) is a 159-line blank-verse meditation on revisiting the River Wye after five years (1793 to 1798) with his sister Dorothy.",
+      "Memory trick for Tintern Abbey's 3 stages of Nature: (1) Boyhood = Puppy (glad animal movements), (2) Youth = Crush (passionate, unthinking appetite), (3) Adulthood = Soulmate (calm, moral, hears 'the still, sad music of humanity').",
+      "'London, 1802' is a 14-line Petrarchan sonnet (ABBAABBA CDDECE) attacking England's moral decay and begging the dead poet John Milton to return.",
+      "Memory trick for London, 1802's 5 decaying pillars: A-S-P-F-H = Altar (religion), Sword (army), Pen (writers), Fireside (home), Hall & bower (aristocracy/chivalry).",
+      "Bonus PYQ alert: Stanza V of 'Ode: Intimations of Immortality' ('Our birth is but a sleep and a forgetting...') was asked as an RTC in PYQ III Paper 2—know its Platonic idea of pre-existence and 'trailing clouds of glory'.",
+      "Memory trick for Tintern Abbey's 5-Part Boomerang: Present (Wye river) -> Past-in-City (Memory Bank) -> Doubt ('vain belief?') -> Growth (3 Stages + 'still, sad music') -> Future (passing the torch to Dorothy).",
+      "Memory trick for 'London, 1802': England is Gotham sinking in a swamp ('fen of stagnant waters'), and Wordsworth shines the Bat-Signal for John Milton—a towering 'Star' who still walks the 'common way'."
+    ]
+  },
+  "author": {
+    "life": [
+      "Born in 1770 in Cockermouth in the Lake District; lost his mother at 8 and his father at 13, growing up wild among lakes and hills.",
+      "Visited France in 1790 and 1791–92 and fell in love with the French Revolution; when Britain went to war with France (1793) and the Reign of Terror turned bloody, he suffered a deep emotional and political breakdown.",
+      "Turned briefly to William Godwin's cold rationalism (pure reason, no emotion), which left him dry and depressed—until a legacy in 1795 let him live with his sister Dorothy in Dorset/Somerset.",
+      "Dorothy's companionship and his friendship with S.T. Coleridge unlocked his genius. Together they published Lyrical Ballads (1798), which ends with 'Tintern Abbey'.",
+      "His 'Great Decade' (1798–1808) produced Lyrical Ballads, the Lucy poems, the 1802–07 sonnets (including 'London, 1802'), the 'Immortality Ode', and the first complete draft of The Prelude (1805).",
+      "Later tragedy (his brother John drowned in 1805; his visionary power faded) made him more conservative; he became Poet Laureate in 1843 and died in 1850, when The Prelude was published."
+    ],
+    "context": [
+      "The Industrial Revolution was pulling people out of villages into noisy, smoky cities ('the din of towns and cities'), making Romantics value rural simplicity and wild Nature.",
+      "The French Revolution (1789) promised liberty, equality, and fraternity, inspiring Wordsworth's youth—but the Terror (1793–94) and Napoleon's rise (1802) shocked him.",
+      "In August 1802, during the brief Peace of Amiens, Wordsworth visited France and was disgusted by how superficial and materialistic England looked compared to his ideal of liberty—sparking 'London, 1802'.",
+      "In the Preface to Lyrical Ballads (1800/1802), Wordsworth rejected Augustan (18th-century) artificial diction and argued that a poet is 'a man speaking to men' in everyday language."
+    ],
+    "bigIdeas": [
+      "The Mental Memory Bank: Think of Nature as a savings account. You deposit peaceful sights now ('life and food for future years'), and withdraw comfort later when stuck in a stressful city.",
+      "Emotion Recollected in Tranquillity: Poetry is not written in the middle of a panic or party; you feel deeply, calm down later, remember the feeling, and write.",
+      "Three Stages of Growing Up with Nature: Child (physical animal play) -> Youth (intense, thoughtless passion) -> Adult (thoughtful empathy for human suffering + spiritual awe).",
+      "Pantheism (God in Everything): A 'sense sublime' or 'motion and a spirit' runs through sunsets, oceans, skies, and the human mind alike—mind and Nature are linked.",
+      "Half-Create, Half-Perceive: The human mind is not a passive camera. Eyes and ears take in the world, and imagination shapes it ('both what they half create, / And what perceive').",
+      "The Poet as Moral Prophet: Like John Milton in 'London, 1802', a great poet should not hide in an ivory tower; he must combine towering moral purity ('like a Star') with humble everyday duty.",
+      "The Fading Palace Glow (Immortality Ode Stanza V): Think of birth as stepping out of a glowing palace into an earthly 'prison-house'. At first you carry the glow ('trailing clouds of glory'), but by adulthood it fades into 'the light of common day'."
+    ]
+  },
+  "works": [
+    {
+      "name": "Tintern Abbey",
+      "fullText": "Five years have past; five summers, with the length\nOf five long winters! and again I hear\nThese waters, rolling from their mountain-springs\nWith a soft inland murmur.—Once again\nDo I behold these steep and lofty cliffs,\nThat on a wild secluded scene impress\nThoughts of more deep seclusion; and connect\nThe landscape with the quiet of the sky.\nThe day is come when I again repose\nHere, under this dark sycamore, and view\nThese plots of cottage-ground, these orchard-tufts,\nWhich at this season, with their unripe fruits,\nAre clad in one green hue, and lose themselves\n'Mid groves and copses. Once again I see\nThese hedge-rows, hardly hedge-rows, little lines\nOf sportive wood run wild: these pastoral farms,\nGreen to the very door; and wreaths of smoke\nSent up, in silence, from among the trees!\nWith some uncertain notice, as might seem\nOf vagrant dwellers in the houseless woods,\nOr of some Hermit's cave, where by his fire\nThe Hermit sits alone.\n\nThese beauteous forms,\nThrough a long absence, have not been to me\nAs is a landscape to a blind man's eye:\nBut oft, in lonely rooms, and 'mid the din\nOf towns and cities, I have owed to them,\nIn hours of weariness, sensations sweet,\nFelt in the blood, and felt along the heart;\nAnd passing even into my purer mind,\nWith tranquil restoration:—feelings too\nOf unremembered pleasure: such, perhaps,\nAs have no slight or trivial influence\nOn that best portion of a good man's life,\nHis little, nameless, unremembered, acts\nOf kindness and of love. Nor less, I trust,\nTo them I may have owed another gift,\nOf aspect more sublime; that blessed mood,\nIn which the burthen of the mystery,\nIn which the heavy and the weary weight\nOf all this unintelligible world,\nIs lightened:—that serene and blessed mood,\nIn which the affections gently lead us on,—\nUntil, the breath of this corporeal frame\nAnd even the motion of our human blood\nAlmost suspended, we are laid asleep\nIn body, and become a living soul:\nWhile with an eye made quiet by the power\nOf harmony, and the deep power of joy,\nWe see into the life of things.\n\nIf this\nBe but a vain belief, yet, oh! how oft—\nIn darkness and amid the many shapes\nOf joyless daylight; when the fretful stir\nUnprofitable, and the fever of the world,\nHave hung upon the beatings of my heart—\nHow oft, in spirit, have I turned to thee,\nO sylvan Wye! thou wanderer thro' the woods,\nHow often has my spirit turned to thee!\n\nAnd now, with gleams of half-extinguished thought,\nWith many recognitions dim and faint,\nAnd somewhat of a sad perplexity,\nThe picture of the mind revives again:\nWhile here I stand, not only with the sense\nOf present pleasure, but with pleasing thoughts\nThat in this moment there is life and food\nFor future years. And so I dare to hope,\nThough changed, no doubt, from what I was when first\nI came among these hills; when like a roe\nI bounded o'er the mountains, by the sides\nOf the deep rivers, and the lonely streams,\nWherever nature led: more like a man\nFlying from something that he dreads, than one\nWho sought the thing he loved. For nature then\n(The coarser pleasures of my boyish days,\nAnd their glad animal movements all gone by)\nTo me was all in all.—I cannot paint\nWhat then I was. The sounding cataract\nHaunted me like a passion: the tall rock,\nThe mountain, and the deep and gloomy wood,\nTheir colours and their forms, were then to me\nAn appetite; a feeling and a love,\nThat had no need of a remoter charm,\nBy thought supplied, nor any interest\nUnborrowed from the eye.—That time is past,\nAnd all its aching joys are now no more,\nAnd all its dizzy raptures. Not for this\nFaint I, nor mourn nor murmur; other gifts\nHave followed; for such loss, I would believe,\nAbundant recompense. For I have learned\nTo look on nature, not as in the hour\nOf thoughtless youth; but hearing oftentimes\nThe still, sad music of humanity,\nNor harsh nor grating, though of ample power\nTo chasten and subdue. And I have felt\nA presence that disturbs me with the joy\nOf elevated thoughts; a sense sublime\nOf something far more deeply interfused,\nWhose dwelling is the light of setting suns,\nAnd the round ocean and the living air,\nAnd the blue sky, and in the mind of man:\nA motion and a spirit, that impels\nAll thinking things, all objects of all thought,\nAnd rolls through all things. Therefore am I still\nA lover of the meadows and the woods,\nAnd mountains; and of all that we behold\nFrom this green earth; of all the mighty world\nOf eye, and ear,—both what they half create,\nAnd what perceive; well pleased to recognise\nIn nature and the language of the sense\nThe anchor of my purest thoughts, the nurse,\nThe guide, the guardian of my heart, and soul\nOf all my moral being.\n\nNor perchance,\nIf I were not thus taught, should I the more\nSuffer my genial spirits to decay:\nFor thou art with me here upon the banks\nOf this fair river; thou my dearest Friend,\nMy dear, dear Friend; and in thy voice I catch\nThe language of my former heart, and read\nMy former pleasures in the shooting lights\nOf thy wild eyes. Oh! yet a little while\nMay I behold in thee what I was once,\nMy dear, dear Sister! and this prayer I make,\nKnowing that Nature never did betray\nThe heart that loved her; 'tis her privilege,\nThrough all the years of this our life, to lead\nFrom joy to joy: for she can so inform\nThe mind that is within us, so impress\nWith quietness and beauty, and so feed\nWith lofty thoughts, that neither evil tongues,\nRash judgments, nor the sneers of selfish men,\nNor greetings where no kindness is, nor all\nThe dreary intercourse of daily life,\nShall e'er prevail against us, or disturb\nOur cheerful faith, that all which we behold\nIs full of blessings. Therefore let the moon\nShine on thee in thy solitary walk;\nAnd let the misty mountain-winds be free\nTo blow against thee: and, in after years,\nWhen these wild ecstasies shall be matured\nInto a sober pleasure; when thy mind\nShall be a mansion for all lovely forms,\nThy memory be as a dwelling-place\nFor all sweet sounds and harmonies; oh! then,\nIf solitude, or fear, or pain, or grief,\nShould be thy portion, with what healing thoughts\nOf tender joy wilt thou remember me,\nAnd these my exhortations! Nor, perchance—\nIf I should be where I no more can hear\nThy voice, nor catch from thy wild eyes these gleams\nOf past existence—wilt thou then forget\nThat on the banks of this delightful stream\nWe stood together; and that I, so long\nA worshipper of Nature, hither came\nUnwearied in that service: rather say\nWith warmer love—oh! with far deeper zeal\nOf holier love. Nor wilt thou then forget,\nThat after many wanderings, many years\nOf absence, these steep woods and lofty cliffs,\nAnd this green pastoral landscape, were to me\nMore dear, both for themselves and for thy sake!",
+      "basics": [
+        "Full title: 'Lines Composed a Few Miles above Tintern Abbey, On Revisiting the Banks of the Wye during a Tour. July 13, 1798.'",
+        "Published as the final poem of Lyrical Ballads (1798), co-authored with Coleridge.",
+        "Form: 159 lines of unrhymed iambic pentameter (blank verse), divided into 5 verse paragraphs.",
+        "Genre: Greater Romantic Lyric / dramatic meditative monologue—starts in a real landscape, moves into memory and philosophy, and returns to the landscape with a deeper insight.",
+        "Speaker & Listener: Wordsworth himself (aged 28) speaking silently at first, then addressing the River Wye, and finally speaking directly to his sister Dorothy."
+      ],
+      "summary": [
+        "After five years away, Wordsworth returns to the River Wye in July 1798. He sees the same steep cliffs, sycamore tree, farm hedges, and rising smoke.",
+        "In the noisy city, memories of this valley kept him going. They gave him 'sensations sweet' (calm physical feelings), inspired everyday kindness, and lifted him into a deep spiritual trance.",
+        "Now he realises he has outgrown his wild, unthinking youth. Those 'dizzy raptures' are gone, yet he refuses to mourn. Instead, he hears 'the still, sad music of humanity' (a quiet empathy for human suffering) and feels a divine spirit in all things.",
+        "He turns to his sister Dorothy, standing beside him, and sees his younger self in her eyes. He prays that Nature will protect her from selfish people and daily boredom. Finally, he asks her to remember this shared day long after he is gone."
+      ],
+      "partByPart": [
+        {
+          "part": "Stanza 1 (Lines 1–22): The Return & Quiet Landscape",
+          "explain": "Five years have passed since 1793. Notice the progression from sound ('soft inland murmur') to sight ('steep and lofty cliffs') to sky ('quiet of the sky'). Human plots and orchards blend into wild woods under 'one green hue'. Silent smoke suggests vagrants or a Hermit—lonely figures at peace with Nature, unlike lonely city dwellers."
+        },
+        {
+          "part": "Stanza 2 (Lines 22–49): The Three Gifts of Memory",
+          "explain": "In the noisy city ('lonely rooms'), memories of the Wye gave him three gifts. First, calm physical relief ('sensations sweet'). Second, moral goodness ('little, nameless, unremembered, acts of kindness'). Third, a mystical trance ('blessed mood') where the body falls asleep and we 'see into the life of things'."
+        },
+        {
+          "part": "Stanza 3 (Lines 49–57): Doubt & Tribute to the River",
+          "explain": "Wordsworth hesitates ('If this be but a vain belief')—showing intellectual honesty. Even if that mystical trance was just wishful thinking, his spirit still turned to the 'sylvan Wye' whenever the 'fever of the world' weighed on his heart."
+        },
+        {
+          "part": "Stanza 4 (Lines 58–111): Loss, Recompense & Pantheism",
+          "explain": "Returning to 'now', he feels 'sad perplexity' comparing past and present. He traces his growth: from boyhood's 'glad animal movements', to 1793's passionate appetite ('sounding cataract / Haunted me like a passion'—like running from a fear), to 1798's mature vision. \n\nHe mourns losing 'aching joys' and 'dizzy raptures', but gains empathy ('still, sad music of humanity') and pantheistic awe ('a sense sublime... rolls through all things'). Eyes and ears 'half create' and 'perceive' reality, making Nature the 'anchor' and 'soul of all my moral being'."
+        },
+        {
+          "part": "Stanza 5 (Lines 111–159): Address to Dorothy & Blessing",
+          "explain": "He turns to his sister Dorothy, whose wild eyes mirror his own youth. He promises that 'Nature never did betray / The heart that loved her'. He blesses her future so her mind becomes a 'mansion for all lovely forms'. Even if he dies or suffers, he asks her to remember this moment together by the Wye."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Blank Verse (Unrhymed Iambic Pentameter)",
+          "example": "Five years have past; five summers, with the length / Of five long winters!",
+          "effect": "Sounds like natural, elevated human speech—fitting Wordsworth's rule that poetry should use real spoken language without artificial rhyme."
+        },
+        {
+          "device": "Apostrophe (Direct Address)",
+          "example": "O sylvan Wye! thou wanderer thro' the woods",
+          "effect": "Treats the river as a living, sympathetic friend rather than dead scenery."
+        },
+        {
+          "device": "Oxymoron / Paradox",
+          "example": "aching joys ... dizzy raptures ... still, sad music of humanity",
+          "effect": "Captures mixed, complex feelings—youthful joy was so intense it hurt ('aching'), while adult empathy is quiet yet sorrowful ('still, sad')."
+        },
+        {
+          "device": "Simile",
+          "example": "when like a roe / I bounded o'er the mountains",
+          "effect": "Compares his 1793 self to a wild young deer, showing pure physical energy without deep thought."
+        },
+        {
+          "device": "Metaphor (Architectural)",
+          "example": "thy mind / Shall be a mansion for all lovely forms",
+          "effect": "Pictures Dorothy's mind as a grand house storing beautiful memories like treasures for hard times."
+        },
+        {
+          "device": "Repetition / Anaphora",
+          "example": "again I hear ... Once again / Do I behold ... again repose ... Once again I see",
+          "effect": "Shows the poet eagerly checking that the landscape is still real and reconnecting with his past self."
+        }
+      ],
+      "solSays": [
+        "The poem is not actually about the ruined abbey building; it is about Wordsworth's mind revisiting a remembered place and measuring his moral growth over five years.",
+        "SOL notes highlight two 'ascents' (upward climbs) of the mind. The first is in Stanza 2, when the poet sees 'into the life of things'. The second is in Stanza 4, when he feels 'a sense sublime' running through both Nature and the human mind.",
+        "SOL stresses Wordsworth's 'sad perplexity' (citing critic Albert Gérard). Wordsworth is honest enough to doubt his own claims, using hesitant words like 'If this / Be but a vain belief' and 'I would believe'.",
+        "SOL points out a shift from 'din' (cities) to 'soft inland murmur' (river) to 'quiet of the sky' (citing James Benziger).",
+        "In Stanza 5, Wordsworth avoids escaping into lonely mysticism ('Hermitization') and finds his anchor in real human love for his sister Dorothy."
+      ]
+    },
+    {
+      "name": "London, 1802",
+      "fullText": "Milton! thou shouldst be living at this hour:\nEngland hath need of thee: she is a fen\nOf stagnant waters: altar, sword, and pen,\nFireside, the heroic wealth of hall and bower,\nHave forfeited their ancient English dower\nOf inward happiness. We are selfish men;\nOh! raise us up, return to us again;\nAnd give us manners, virtue, freedom, power.\nThy soul was like a Star, and dwelt apart:\nThou hadst a voice whose sound was like the sea:\nPure as the naked heavens, majestic, free,\nSo didst thou travel on life's common way,\nIn cheerful godliness; and yet thy heart\nThe lowliest duties on herself did lay.",
+      "basics": [
+        "Written in September 1802 after Wordsworth returned from France; published in Poems, in Two Volumes (1807).",
+        "Form: Petrarchan (Italian) sonnet—14 lines of iambic pentameter, split into an 8-line Octave (problem) and a 6-line Sestet (solution).",
+        "Rhyme scheme: ABBAABBA CDDECE (slightly varied sestet).",
+        "Addressee: John Milton (1608–1674), the blind Puritan poet of Paradise Lost and fearless defender of English liberty."
+      ],
+      "summary": [
+        "In the first eight lines (the octave), Wordsworth cries out to the dead seventeenth-century poet John Milton. He says England in 1802 has become a 'fen of stagnant waters' (a rotting swamp). Every pillar of society—religion, army, literature, family, and nobility—has lost its honour and become selfish.",
+        "In the final six lines (the sestet), he praises Milton's greatness. Milton's soul shone like a solitary star, his voice was as mighty as the sea, and his character was pure as the free heavens. Yet despite this greatness, Milton stayed humble and performed 'life's lowliest duties'—the exact blend of virtue and service England needs."
+      ],
+      "partByPart": [
+        {
+          "part": "Octave (Lines 1–8): The Diagnosis — England is Stagnant",
+          "explain": "Opens with an urgent shout ('Milton!'). Compares England to a motionless, rotting marsh ('fen of stagnant waters'). Uses five synecdoches (parts standing for wholes)—altar, sword, pen, fireside, hall and bower—to show total moral collapse across church, army, arts, home, and aristocracy. Ends with a prayer for four lost virtues: manners, virtue, freedom, power."
+        },
+        {
+          "part": "Sestet (Lines 9–14): The Cure — Milton's Character",
+          "explain": "Shifts from England's swamp to Milton's sky and sea. Milton is praised using noble nature similes: a 'Star' that 'dwelt apart' (uncorrupted) and a voice 'like the sea' (powerful). Crucially, greatness didn't make him arrogant: he walked 'life's common way' in 'cheerful godliness' and accepted 'the lowliest duties'."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Apostrophe",
+          "example": "Milton! thou shouldst be living at this hour:",
+          "effect": "Creates immediate urgency and drama, treating a 17th-century poet as England's needed saviour."
+        },
+        {
+          "device": "Metaphor",
+          "example": "she is a fen / Of stagnant waters:",
+          "effect": "Paints England as a lifeless, foul-smelling swamp—showing moral inertia and lack of progress."
+        },
+        {
+          "device": "Synecdoche / Metonymy",
+          "example": "altar, sword, and pen, / Fireside, the heroic wealth of hall and bower",
+          "effect": "Uses concrete objects to represent whole institutions: religion, military, literature, domestic life, and aristocracy/chivalry."
+        },
+        {
+          "device": "Simile (Nature Imagery)",
+          "example": "Thy soul was like a Star, and dwelt apart: / Thou hadst a voice whose sound was like the sea:",
+          "effect": "Contrasts Milton's pure, dynamic natural grandeur (star, sea, naked heavens) against England's stagnant swamp."
+        },
+        {
+          "device": "Paradox / Contrast",
+          "example": "Pure as the naked heavens, majestic, free, / ... and yet thy heart / The lowliest duties on herself did lay.",
+          "effect": "Shows true heroism: being both majestic like a star and humble enough for everyday chores."
+        }
+      ],
+      "solSays": [
+        "SOL notes (which title the poem simply 'London') link it to Industrial Revolution alienation and post-French Revolution disillusionment.",
+        "SOL explains 'dower' as an inheritance (like a bride's dowry) of inward happiness that England has thrown away.",
+        "SOL emphasizes that while 'Tintern Abbey' seeks healing in Nature and private memory, 'London, 1802' demands public moral reform and civic duty."
+      ]
+    },
+    {
+      "name": "Ode: Intimations of Immortality (Stanza V)",
+      "fullText": "Our birth is but a sleep and a forgetting:\nThe Soul that rises with us, our life's Star,\nHath had elsewhere its setting,\nAnd cometh from afar:\nNot in entire forgetfulness,\nAnd not in utter nakedness,\nBut trailing clouds of glory do we come\nFrom God, who is our home:\nHeaven lies about us in our infancy!\nShades of the prison-house begin to close\nUpon the growing Boy,\nBut He beholds the light, and whence it flows,\nHe sees it in his joy;\nThe Youth, who daily farther from the east\nMust travel, still is Nature's priest,\nAnd by the vision splendid\nIs on his way attended;\nAt length the Man perceives it die away,\nAnd fade into the light of common day.",
+      "basics": [
+        "Full title: 'Ode: Intimations of Immortality from Recollections of Early Childhood' (begun 1802, completed 1804, published 1807).",
+        "Why it's here: Stanza V ('Our birth is but a sleep and a forgetting...') appeared as a 10-mark RTC in PYQ III Paper 2 (Q1b) and is quoted in the SOL Wordsworth intro!",
+        "Form: Pindaric/irregular ode with varying line lengths and rhyme scheme.",
+        "Core idea: Draws on Plato's idea of pre-existence—the soul exists with God before birth and slowly forgets its divine home as the child grows into an adult."
+      ],
+      "summary": [
+        "Stanza V explains why childhood feels magical and adulthood feels dull. Birth is not the soul's beginning; it is a 'sleep and a forgetting' of our heavenly life before birth. A newborn baby still trails 'clouds of glory' from God, so 'Heaven lies about us in our infancy!'",
+        "As the child grows into a Boy, the 'Shades of the prison-house' (worldly rules, society, custom) begin to close around him, though he still sees the divine light. As a Youth, he travels farther from that heavenly east, yet remains 'Nature's priest'. Finally, the grown Man watches the 'vision splendid' fade completely into 'the light of common day'."
+      ],
+      "partByPart": [
+        {
+          "part": "Lines 1–9: Infancy & 'Clouds of Glory'",
+          "explain": "Uses the metaphor of a rising star ('our life's Star') that set in heaven before rising on earth. Babies are closest to God, bathed in heaven's light."
+        },
+        {
+          "part": "Lines 10–19: Boy, Youth, and Man",
+          "explain": "Traces the tragic fading of spiritual vision across three stages. First, the Boy feels the 'prison-house' of worldly rules closing in, though he still sees the heavenly light. Next, the Youth moves farther east from heaven, yet stays 'Nature's Priest' with the vision still bright. Finally, the Man watches the magical glow fade completely into 'the light of common day'."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Metaphor (Pre-existence & Star)",
+          "example": "Our birth is but a sleep and a forgetting: / The Soul that rises with us, our life's Star",
+          "effect": "Frames human life as a journey from a divine pre-birth home, giving childhood spiritual dignity."
+        },
+        {
+          "device": "Metaphor (Prison-house)",
+          "example": "Shades of the prison-house begin to close / Upon the growing Boy",
+          "effect": "Shows adult society, education, and worldly routine as a dark prison trapping the free child's soul."
+        },
+        {
+          "device": "Metaphor (Common Day)",
+          "example": "And fade into the light of common day.",
+          "effect": "Contrasts the magical heavenly glow of childhood with the flat, uninspiring daylight of ordinary adulthood."
+        }
+      ],
+      "solSays": [
+        "SOL notes mention the Immortality Ode alongside Tintern Abbey as showing the 'pilgrimage of the poet's soul' and man's tendency to lose his natural paradise.",
+        "SOL links 'light of common day' in Stanza V to 'joyless daylight' in Tintern Abbey (line 51)."
+      ]
+    }
+  ],
+  "keyLines": [
+    {
+      "lines": "Five years have past; five summers, with the length\nOf five long winters! and again I hear\nThese waters, rolling from their mountain-springs\nWith a soft inland murmur.—Once again\nDo I behold these steep and lofty cliffs,\nThat on a wild secluded scene impress\nThoughts of more deep seclusion; and connect\nThe landscape with the quiet of the sky.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 1, lines 1–8",
+      "priority": 3,
+      "meaning": "Five years (which felt like five long, cold winters) have passed since my last visit. I hear the River Wye flowing gently again and see the tall cliffs that make this quiet valley feel even deeper and join the earth to the peaceful sky.",
+      "analysis": "Opens the poem in medias res with time ('five years') and sensory return ('hear', 'behold'). Repeating 'five' and calling winters 'long' shows how painful his city exile was. The cliffs act as a bridge between horizontal earth and vertical 'quiet of the sky' (cosmic harmony).",
+      "rtcTemplate": "IDENTIFY: These are the opening lines (1–8) of William Wordsworth's 'Lines Composed a Few Miles above Tintern Abbey' (1798), published in Lyrical Ballads. CONTEXT: Wordsworth is revisiting the River Wye valley in Wales in July 1798 after a stressful five-year absence since 1793, accompanied by his sister Dorothy. MEANING: He notes the gap of five summers and 'five long winters', hears the soft murmur of the river, and sees the steep cliffs that deepen the valley's peace and link earth to the quiet sky. COMMENT: (1) The adjective 'long' and the exclamation mark give a personal, emotional weight to his five-year absence. (2) Sound comes before sight: the 'soft inland murmur' contrasts with noisy cities. (3) Repetition of 'again' and 'once again' shows him reconnecting with his past self. (4) As critic James Benziger notes, 'quiet of the sky' signals a movement from urban noise to spiritual calm. CONCLUSION: These lines set up the poem's central contrast between city turmoil and Nature's timeless harmony.",
+      "themes": [
+        "Memory and Time",
+        "Nature as Healer",
+        "Sublime vs. Beautiful"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "That time is past,\nAnd all its aching joys are now no more,\nAnd all its dizzy raptures. Not for this\nFaint I, nor mourn nor murmur; other gifts\nHave followed; for such loss, I would believe,\nAbundant recompense.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 4, lines 83–88",
+      "priority": 3,
+      "meaning": "My youth—with its intense, overwhelming thrills in Nature—is over. Yet I do not give up or complain, because new, deeper gifts have replaced that loss; I want to believe the trade-off is more than worth it.",
+      "analysis": "The emotional turning point of the poem (asked twice in DU PYQs!). Oxymorons ('aching joys', 'dizzy raptures') show that youthful passion was thrilling but exhausting. Crucially, 'I would believe' reveals quiet doubt—he is trying to convince himself that maturity truly compensates for lost youth.",
+      "rtcTemplate": "IDENTIFY: These lines (83–88) are from the fourth stanza of William Wordsworth's 'Tintern Abbey' (1798). CONTEXT: After recalling his 1793 visit when he chased Nature with raw physical passion like a wild deer, the speaker faces the fact that he has grown older and changed. MEANING: He admits that the intense, dizzying thrills of youth are gone forever, yet refuses to grieve because he trusts that mature spiritual gifts have given him 'abundant recompense'. COMMENT: (1) The oxymorons 'aching joys' and 'dizzy raptures' capture how overwhelming youthful sensation was. (2) Alliteration in 'mourn nor murmur' gives a calm, stoic rhythm. (3) The tentative phrase 'I would believe' betrays what critic Albert Gérard calls Wordsworth's 'sad perplexity'—a lingering doubt about whether maturity truly replaces lost spontaneity. (4) This marks the shift from Stage 2 (youthful appetite) to Stage 3 (mature reflection). CONCLUSION: These lines capture the Romantic tension between inevitable loss and hopeful spiritual growth.",
+      "themes": [
+        "Memory and Time",
+        "Loss and Recompense",
+        "Stages of Growth"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "That on the banks of this delightful stream\nWe stood together; and that I, so long\nA worshipper of Nature, hither came\nUnwearied in that service: rather say\nWith warmer love—oh! with far deeper zeal\nOf holier love.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 5, lines 150–155",
+      "priority": 3,
+      "meaning": "Do not forget that we stood together by this lovely river. Remember that I—who worshipped Nature for so long—returned here not tired, but with an even warmer, holier love.",
+      "analysis": "Addressed to Dorothy near the poem's end. Wordsworth imagines a future where he may be dead or absent, asking her to remember their shared moment. He upgrades his devotion from mere 'service' to 'holier love'—blending Nature-worship with human affection for his sister.",
+      "rtcTemplate": "IDENTIFY: These lines (150–155) come from the concluding fifth stanza of William Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Addressing his sister Dorothy, the speaker imagines future years when he may no longer be with her and asks her to remember this shared visit to the River Wye. MEANING: He hopes she will remember that they stood here together and that he returned as a faithful 'worshipper of Nature', not tired out, but filled with a 'warmer' and 'holier love'. COMMENT: (1) Religious diction ('worshipper', 'service', 'zeal', 'holier') turns Nature-love into a spiritual faith. (2) Self-correction ('rather say') makes the speech feel spontaneous and deeply sincere. (3) The shift from solitary reflection to 'We stood together' shows that human love completes his bond with Nature. (4) It echoes his opening hope that this moment will be 'life and food for future years'—now for Dorothy too. CONCLUSION: The passage crowns the poem by uniting Nature, memory, and sisterly love into a lasting spiritual anchor.",
+      "themes": [
+        "Human Love & Companionship",
+        "Nature as Religion",
+        "Memory and Time"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "Our birth is but a sleep and a forgetting:\nThe Soul that rises with us, our life's Star,\nHath had elsewhere its setting,\nAnd cometh from afar:\nNot in entire forgetfulness,\nAnd not in utter nakedness,\nBut trailing clouds of glory do we come\nFrom God, who is our home:",
+      "work": "Ode: Intimations of Immortality (Stanza V)",
+      "where": "Stanza V, lines 1–8",
+      "priority": 3,
+      "meaning": "Being born is like falling asleep and forgetting where we came from. Our soul is like a star that set in another world (heaven) before rising here. We do not arrive completely empty or forgetful—we bring traces of divine beauty ('clouds of glory') from God, our true home.",
+      "analysis": "Asked in PYQ III Paper 2! Uses the Platonic idea of pre-existence (anamnesis): the soul knows heaven before birth, which explains why children see the world as magical and adults feel a sense of loss.",
+      "rtcTemplate": "IDENTIFY: These are the opening lines of Stanza V of William Wordsworth's 'Ode: Intimations of Immortality from Recollections of Early Childhood' (published 1807). CONTEXT: Having asked in earlier stanzas where the 'visionary gleam' of childhood has gone, the poet here offers a philosophical explanation for why children possess a special spiritual radiance. MEANING: Birth is described as a 'sleep and a forgetting' of heaven; like a rising star that set elsewhere, the soul arrives from God 'trailing clouds of glory'. COMMENT: (1) The star metaphor gives the soul cosmic dignity and continuity beyond earthly life. (2) Drawing on Plato's idea of pre-existence, Wordsworth makes childhood a sacred state closest to God. (3) 'Trailing clouds of glory' is one of the most famous Romantic images for innate innocence and imagination. (4) Unlike 'Tintern Abbey', which finds compensation in maturity, this Ode mourns the fading of childhood's visionary light. CONCLUSION: These lines define the Romantic ideal of the child as a spiritual seer rather than an incomplete adult.",
+      "themes": [
+        "Childhood and Innocence",
+        "Memory and Loss",
+        "Spirituality"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "and wreaths of smoke\nSent up, in silence, from among the trees!\nWith some uncertain notice, as might seem\nOf vagrant dwellers in the houseless woods,\nOr of some Hermit's cave, where by his fire\nThe Hermit sits alone.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 1, lines 17–22",
+      "priority": 2,
+      "meaning": "Smoke rises silently from the woods, giving an uncertain hint of homeless wanderers living in the forest or a solitary hermit sitting alone by his cave fire.",
+      "analysis": "Note: The actual poem says 'and wreaths of smoke' (let's match exact substring!). The silent rising smoke contrasts with heavy, noisy factory smoke in cities. The Hermit represents ideal spiritual solitude in Nature.",
+      "rtcTemplate": "IDENTIFY: From Stanza 1 of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Surveying the Wye valley after five years, the speaker notices human presence hidden inside the green landscape. MEANING: Silent smoke rising from the trees makes him guess that vagrants or a solitary hermit live in the woods. COMMENT: (1) 'In silence' contrasts rural smoke with industrial city pollution. (2) Phrases like 'uncertain notice' and 'might seem' show his imagination at work. (3) The Hermit symbolizes pure contemplation away from society. (4) Critics note he overlooks real rural poverty (vagrants) by romanticizing them. CONCLUSION: Bridges outer landscape and inner imagination.",
+      "themes": [
+        "Nature vs. City",
+        "Solitude"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "These beauteous forms,\nThrough a long absence, have not been to me\nAs is a landscape to a blind man's eye:\nBut oft, in lonely rooms, and 'mid the din\nOf towns and cities, I have owed to them,\nIn hours of weariness, sensations sweet,\nFelt in the blood, and felt along the heart;\nAnd passing even into my purer mind,\nWith tranquil restoration:",
+      "work": "Tintern Abbey",
+      "where": "Stanza 2, lines 22–30",
+      "priority": 3,
+      "meaning": "During my five-year absence, these beautiful scenes were not forgotten like a picture to a blind man. Often, in lonely city rooms amid noise and exhaustion, remembering them gave me sweet feelings in my blood and heart that calmed my mind.",
+      "analysis": "Shows Wordsworth's psychology of memory: sensory image -> physical feeling ('blood') -> emotion ('heart') -> mental peace ('purer mind'). Directly illustrates 'emotion recollected in tranquillity'.",
+      "rtcTemplate": "IDENTIFY: From Stanza 2 (lines 22–30) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Having described the Wye valley, the speaker explains how its memory sustained him during five years in the city. MEANING: The 'beauteous forms' were never lost to him; in lonely rooms and urban noise, remembering them brought sweet physical and emotional relief and restored his mind. COMMENT: (1) The simile of the 'blind man's eye' stresses how vivid visual memory is. (2) Traces a chain reaction from body ('blood') to emotion ('heart') to spirit ('purer mind'). (3) Contrasts 'lonely rooms' and 'din' with 'tranquil restoration'. (4) Enacts his theory of 'emotion recollected in tranquillity'. CONCLUSION: Proves that Nature's healing power works even when we are physically far away from it.",
+      "themes": [
+        "Memory and Time",
+        "Nature as Healer",
+        "Nature vs. City"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "On that best portion of a good man's life,\nHis little, nameless, unremembered, acts\nOf kindness and of love.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 2, lines 33–35",
+      "priority": 2,
+      "meaning": "The best part of a good person's life is made of small, ordinary, forgotten acts of kindness and love—which the memory of Nature quietly inspires.",
+      "analysis": "Wordsworth argues that Nature does not just give private peace; it makes us kinder to other people in daily life.",
+      "rtcTemplate": "IDENTIFY: From Stanza 2 (lines 33–35) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Explaining the second gift of his memories of the Wye valley. MEANING: Forgotten feelings of pleasure from Nature silently nudge a person toward small, everyday deeds of love and kindness. COMMENT: (1) Rejects grand heroism in favour of quiet, everyday goodness. (2) Links aesthetic beauty to moral behaviour. (3) Simple monosyllabic words mirror the humility of those acts. (4) Connects Wordsworth's ethics to ordinary human sympathy rather than grand philosophy. CONCLUSION: Shows that Nature's true test is how it improves human character.",
+      "themes": [
+        "Moral Growth",
+        "Nature as Healer"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "that serene and blessed mood,\nIn which the affections gently lead us on,—\nUntil, the breath of this corporeal frame\nAnd even the motion of our human blood\nAlmost suspended, we are laid asleep\nIn body, and become a living soul:\nWhile with an eye made quiet by the power\nOf harmony, and the deep power of joy,\nWe see into the life of things.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 2, lines 41–49",
+      "priority": 3,
+      "meaning": "This calm, sacred mood is guided by gentle feelings. Our breathing and heartbeat almost pause, as if our body falls asleep and we become a pure living soul.",
+      "analysis": "The mystical climax of Stanza 2 (listed in SOL Questions for Discussion!). Transcends physical senses ('corporeal frame') to reach spiritual insight ('life of things').",
+      "rtcTemplate": "IDENTIFY: From Stanza 2 (lines 41–49) of William Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Describing the third and highest gift of remembering Nature—a sublime state that lightens 'the burthen of the mystery'. MEANING: Guided by gentle affections, bodily functions slow down until we are 'laid asleep in body' and become a 'living soul', able to 'see into the life of things'. COMMENT: (1) Describes a mystical, trance-like state without needing supernatural machinery. (2) Paradox of 'laid asleep in body' yet 'living soul' shows spiritual awakening. (3) 'Eye made quiet' means seeing without selfish desire or mental noise. (4) Forms the first 'ascent' of the poem's meditative arc. CONCLUSION: Captures Wordsworth's belief that deep joy and harmony unlock truth.",
+      "themes": [
+        "Mysticism & Sublime",
+        "Imagination",
+        "Nature as Healer"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "If this\nBe but a vain belief, yet, oh! how oft—\nIn darkness and amid the many shapes\nOf joyless daylight; when the fretful stir\nUnprofitable, and the fever of the world,\nHave hung upon the beatings of my heart—\nHow oft, in spirit, have I turned to thee,\nO sylvan Wye! thou wanderer thro' the woods,\nHow often has my spirit turned to thee!",
+      "work": "Tintern Abbey",
+      "where": "Stanza 3, lines 49–57",
+      "priority": 2,
+      "meaning": "Even if that mystical trance was just an empty dream, it still saved me. Whenever I felt trapped in meaningless daily chatter, my spirit turned back to you, River Wye.",
+      "analysis": "Key shift from doubt ('vain belief') to emotional certainty. Personifies the River Wye as 'thou wanderer thro' the woods'—an apostrophe that treats the river as a living companion.",
+      "rtcTemplate": "IDENTIFY: Stanza 3 (lines 49–57) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Immediately after claiming Nature lets him 'see into the life of things', the speaker pauses to question his own claim. MEANING: Even if his mystical vision is an illusion, the memory of the River Wye genuinely rescued him from 'the fever of the world' and 'joyless daylight'. COMMENT: (1) 'If this be but a vain belief' shows Romantic self-doubt and honesty. (2) 'Fretful stir unprofitable' and 'fever of the world' condemn empty urban ambition. (3) Apostrophe to 'O sylvan Wye!' personifies the river as a friend. (4) Repetition of 'How oft' stresses how frequently memory saved him. CONCLUSION: Grounds the poem's philosophy in real psychological need.",
+      "themes": [
+        "Nature vs. City",
+        "Doubt and Faith",
+        "Memory and Time"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "And now, with gleams of half-extinguished thought,\nWith many recognitions dim and faint,\nAnd somewhat of a sad perplexity,\nThe picture of the mind revives again:\nWhile here I stand, not only with the sense\nOf present pleasure, but with pleasing thoughts\nThat in this moment there is life and food\nFor future years.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 4, lines 58–65",
+      "priority": 2,
+      "meaning": "Now, standing here again, my faded memories flicker back to life with a mix of faint recognition and sad confusion. Yet I feel both present joy and comfort knowing today's moment will nourish me in future years.",
+      "analysis": "Listed in SOL Questions for Discussion! 'Life and food for future years' is Wordsworth's classic metaphor for memory as mental nourishment.",
+      "rtcTemplate": "IDENTIFY: From the opening of Stanza 4 (lines 58–65) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: The speaker shifts from past city memories to the present moment ('And now') on the riverbanks. MEANING: As he compares the real scene to his faded mental picture, he feels 'sad perplexity', yet trusts that this visit will provide 'life and food for future years'. COMMENT: (1) 'Half-extinguished' and 'dim and faint' show that memory blurs over time. (2) 'Sad perplexity' sums up his mixed grief over losing youth. (3) 'Life and food' treats memory as spiritual nourishment. (4) Links past, present, and future in one continuous line. CONCLUSION: Shows how the Romantic mind uses present experience to insure itself against future sorrow.",
+      "themes": [
+        "Memory and Time",
+        "Doubt and Faith"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "The sounding cataract\nHaunted me like a passion: the tall rock,\nThe mountain, and the deep and gloomy wood,\nTheir colours and their forms, were then to me\nAn appetite; a feeling and a love,\nThat had no need of a remoter charm,\nBy thought supplied, nor any interest\nUnborrowed from the eye.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 4, lines 76–83",
+      "priority": 3,
+      "meaning": "In 1793, roaring waterfalls obsessed me like a fierce passion. Tall rocks, mountains, and dark woods were a physical hunger to me—an intense love that needed no deep philosophy or thought, only what my eyes could see.",
+      "analysis": "Defines Stage 2 (youthful passion). Words like 'haunted', 'passion', and 'appetite' show how overwhelming and purely sensory his early love of Nature was—contrasted with the 'soft inland murmur' of 1798.",
+      "rtcTemplate": "IDENTIFY: From Stanza 4 (lines 76–83) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Looking back at his 1793 visit, the speaker tries to describe how he experienced Nature five years earlier. MEANING: Waterfalls, rocks, and dark woods gripped him like a physical 'appetite', requiring no deeper meaning beyond immediate sight. COMMENT: (1) 'Sounding cataract' contrasts sharply with Stanza 1's 'soft inland murmur'. (2) 'Haunted' and 'appetite' suggest an almost desperate, restless hunger. (3) 'No need of a remoter charm, by thought supplied' marks Stage 2 as purely sensuous, before philosophical reflection. (4) This is the 'wild' stage he now sees reflected in Dorothy. CONCLUSION: Vividly captures the raw, unthinking intensity of youthful Romanticism.",
+      "themes": [
+        "Stages of Growth",
+        "Sublime vs. Beautiful"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "For I have learned\nTo look on nature, not as in the hour\nOf thoughtless youth; but hearing oftentimes\nThe still, sad music of humanity,\nNor harsh nor grating, though of ample power\nTo chasten and subdue.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 4, lines 88–93",
+      "priority": 3,
+      "meaning": "I have learned to view Nature not as a careless youth. Instead, I now hear the quiet, sorrowful music of human suffering. It is neither harsh nor grating (unpleasant), yet strong enough to humble and calm the mind.",
+      "analysis": "One of the most quoted phrases in English poetry ('the still, sad music of humanity'). Shows that mature Wordsworth does NOT use Nature to escape people; instead, Nature deepens his empathy for human pain.",
+      "rtcTemplate": "IDENTIFY: From Stanza 4 (lines 88–93) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Explaining the 'abundant recompense' that replaced his lost youthful raptures. MEANING: Maturity has taught him to see Nature alongside 'the still, sad music of humanity'—human sorrow that humbles and softens the mind. COMMENT: (1) 'Still, sad music' is an oxymoron blending quietness, grief, and harmony. (2) 'Chasten and subdue' shows that suffering brings moral humility, not bitterness. (3) Proves Wordsworth is not an escapist: Nature leads him back to humanity. (4) Reflects his post-1793 disillusionment with war and the French Revolution. CONCLUSION: Defines Stage 3 of Wordsworth's growth—empathy uniting Nature and human suffering.",
+      "themes": [
+        "Stages of Growth",
+        "Humanity & Empathy",
+        "Loss and Recompense"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "a sense sublime\nOf something far more deeply interfused,\nWhose dwelling is the light of setting suns,\nAnd the round ocean and the living air,\nAnd the blue sky, and in the mind of man:\nA motion and a spirit, that impels\nAll thinking things, all objects of all thought,\nAnd rolls through all things.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 4, lines 95–102",
+      "priority": 3,
+      "meaning": "I have felt a grand spiritual presence woven into everything. It lives in sunsets, the ocean, the air, the blue sky, and the human mind alike. One single motion and spirit moves through all things.",
+      "analysis": "The classic statement of Wordsworth's pantheism (a divine spirit inside all things). Notice how 'the mind of man' is placed on the exact same level as sun, ocean, air, and sky.",
+      "rtcTemplate": "IDENTIFY: From Stanza 4 (lines 95–102) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Having heard 'the still, sad music of humanity', the speaker describes the highest spiritual insight of his maturity. MEANING: He feels a 'sense sublime'—a living motion and spirit—dwelling equally in sunsets, ocean, air, sky, and 'the mind of man', uniting everything. COMMENT: (1) Expresses Wordsworth's pantheism: the divine is not distant in heaven, but 'deeply interfused' in Nature and mind. (2) Polysyndeton ('And... And... And...') creates a sweeping cosmic rhythm. (3) 'Motion and a spirit' bridges physical energy and spiritual meaning. (4) Marks the second, higher ascent of the poem, including all humanity. CONCLUSION: Gives the Romantic credo of cosmic unity between mind and Nature.",
+      "themes": [
+        "Pantheism & Spirit",
+        "Sublime vs. Beautiful",
+        "Imagination"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "of all the mighty world\nOf eye, and ear,—both what they half create,\nAnd what perceive; well pleased to recognise\nIn nature and the language of the sense\nThe anchor of my purest thoughts, the nurse,\nThe guide, the guardian of my heart, and soul\nOf all my moral being.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 4, lines 105–111",
+      "priority": 3,
+      "meaning": "I still love the great world of sight and sound—both what our senses receive and what our imagination half-creates. I gladly recognize Nature and sensory experience as the anchor of my best thoughts, and the nurse, guide, guardian, and soul of my moral life.",
+      "analysis": "Crucial for Romantic theory of imagination ('half create, / And what perceive') and for comparing Wordsworth with Coleridge ('Dejection: An Ode'). Also shows Nature as a moral teacher ('nurse, guide, guardian').",
+      "rtcTemplate": "IDENTIFY: The closing lines of Stanza 4 (105–111) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Having felt the universal spirit, the poet reaffirms his love for the physical world of mountains and woods. MEANING: He celebrates the senses ('eye, and ear') as active partners that 'half create' what they 'perceive', calling Nature the anchor, nurse, guide, and moral soul of his being. COMMENT: (1) 'Half create, and what perceive' shows Romantic imagination: the mind is an active co-creator, not a passive mirror. (2) Contrast with Coleridge's 'Dejection: An Ode', which argues we receive ONLY what we project. (3) Four metaphors ('anchor, nurse, guide, guardian') personify Nature as a loving parent and protector. (4) Grounds his morality in sensory contact with Nature. CONCLUSION: Summarizes Wordsworth's mature faith in Nature as moral and imaginative teacher.",
+      "themes": [
+        "Imagination",
+        "Moral Growth",
+        "Nature as Healer"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Knowing that Nature never did betray\nThe heart that loved her; 'tis her privilege,\nThrough all the years of this our life, to lead\nFrom joy to joy:",
+      "work": "Tintern Abbey",
+      "where": "Stanza 5, lines 122–125",
+      "priority": 2,
+      "meaning": "I pray this because I know Nature has never let down anyone who truly loved her. It is her special gift to lead us from joy to joy across our whole life.",
+      "analysis": "Reassuring both Dorothy and himself. Notice 'never did betray' (past tense)—SOL notes this hints at a tiny unspoken fear about whether Nature can keep doing so in the future.",
+      "rtcTemplate": "IDENTIFY: From Stanza 5 (lines 122–125) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Addressing his sister Dorothy, in whose 'wild eyes' he sees his own youth, the poet makes a prayer for her future. MEANING: He expresses faith that Nature never betrays those who love her and always leads them 'from joy to joy' across every stage of life. COMMENT: (1) Personifies Nature as a faithful friend and guide. (2) 'From joy to joy' sums up his belief that losing youthful thrill leads to mature joy. (3) Critics note the past tense 'never did betray' subtly masks anxiety about aging. (4) Echoes the biblical blessing style, turning landscape into a spiritual protector. CONCLUSION: Encapsulates Wordsworth's optimistic creed of Nature's faithfulness.",
+      "themes": [
+        "Nature as Healer",
+        "Doubt and Faith"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "that neither evil tongues,\nRash judgments, nor the sneers of selfish men,\nNor greetings where no kindness is, nor all\nThe dreary intercourse of daily life,\nShall e'er prevail against us, or disturb\nOur cheerful faith, that all which we behold\nIs full of blessings.",
+      "work": "Tintern Abbey",
+      "where": "Stanza 5, lines 128–134",
+      "priority": 2,
+      "meaning": "Gossip, unfair judgments, mocking selfish people, fake polite greetings, and boring daily routines will never destroy our joyful faith in Nature.",
+      "analysis": "Listed in SOL Questions for Discussion! Shows Wordsworth's disgust with fake city/social manners ('greetings where no kindness is') and his protective bond with Dorothy ('against us').",
+      "rtcTemplate": "IDENTIFY: From Stanza 5 (lines 128–134) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Explaining how Nature shapes and protects the mind of those who love her, especially Dorothy and himself. MEANING: Nature fills the mind with quiet beauty and lofty thoughts so that gossip, cruelty, fake politeness, and dull daily routine cannot destroy their 'cheerful faith'. COMMENT: (1) Sharp social critique of urban hypocrisy ('greetings where no kindness is'). (2) Shifts from 'I' to 'us', uniting brother and sister against a cold world. (3) 'Full of blessings' echoes his belief in a sacred, benevolent Nature. (4) Mirrors Stanza 2's rescue from 'lonely rooms' and city noise. CONCLUSION: Shows Nature as an emotional shield against social cynicism.",
+      "themes": [
+        "Nature vs. City",
+        "Human Love & Companionship"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "when thy mind\nShall be a mansion for all lovely forms,\nThy memory be as a dwelling-place\nFor all sweet sounds and harmonies; oh! then,\nIf solitude, or fear, or pain, or grief,\nShould be thy portion, with what healing thoughts\nOf tender joy wilt thou remember me,\nAnd these my exhortations!",
+      "work": "Tintern Abbey",
+      "where": "Stanza 5, lines 139–146",
+      "priority": 2,
+      "meaning": "In future years, your mind will become a grand house full of beautiful images. Your memory will be a home for all sweet sounds and harmonies. In moments of fear or pain, you will remember my loving words.",
+      "analysis": "Wordsworth projects his own past-to-present healing onto Dorothy's future. The 'mansion' metaphor turns memory into an inner sanctuary.",
+      "rtcTemplate": "IDENTIFY: From Stanza 5 (lines 139–146) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Looking ahead to when Dorothy's youthful 'wild ecstasies' mature into 'sober pleasure'. MEANING: Her mind and memory will become a 'mansion' and 'dwelling-place' storing lovely sights and sounds, which will heal her if 'solitude, or fear, or pain, or grief' ever strike. COMMENT: (1) Architectural metaphors ('mansion', 'dwelling-place') make memory feel solid, spacious, and safe. (2) Echoes Stanza 2 ('lovely forms' / 'beauteous forms', 'healing thoughts' / 'tranquil restoration'). (3) Reveals Wordsworth's deep need to be remembered by Dorothy. (4) Echoes the 'tranquil restoration' of Stanza 2, showing memory works across generations. CONCLUSION: Completes the poem's cycle of memory passing from brother to sister.",
+      "themes": [
+        "Memory and Time",
+        "Human Love & Companionship",
+        "Nature as Healer"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "these steep woods and lofty cliffs,\nAnd this green pastoral landscape, were to me\nMore dear, both for themselves and for thy sake!",
+      "work": "Tintern Abbey",
+      "where": "Stanza 5, lines 157–159",
+      "priority": 2,
+      "meaning": "These steep woods, tall cliffs, and green countryside became even more precious to me—both for their own natural beauty and because I shared them with you.",
+      "analysis": "The final lines of the poem! Brings back the exact imagery of Stanza 1 ('steep... cliffs', 'green') but transforms it through human love ('for thy sake').",
+      "rtcTemplate": "IDENTIFY: The closing three lines (157–159) of Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Concluding his address to Dorothy, asking her never to forget their shared day by the River Wye. MEANING: The woods, cliffs, and green pastoral landscape are doubly precious to him—for their own beauty and because of his love for Dorothy. COMMENT: (1) Circular structure: 'steep woods and lofty cliffs' and 'green' echo the opening stanza. (2) Resolves the loneliness of the Hermit in Stanza 1 through human companionship. (3) Balances Nature-worship with human affection. (4) Uses repetition ('more dear') to stress that shared love deepens natural beauty. CONCLUSION: Ends the poem on warmth, continuity, and relational love.",
+      "themes": [
+        "Human Love & Companionship",
+        "Nature as Healer"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Milton! thou shouldst be living at this hour:\nEngland hath need of thee: she is a fen\nOf stagnant waters: altar, sword, and pen,\nFireside, the heroic wealth of hall and bower,\nHave forfeited their ancient English dower\nOf inward happiness.",
+      "work": "London, 1802",
+      "where": "Octave, lines 1–6",
+      "priority": 3,
+      "meaning": "John Milton, you ought to be alive right now! England desperately needs you because she has become a dead, stagnant swamp. Religion (altar), the military (sword), literature (pen), family life (fireside), and the nobility (hall and bower) have all lost England's inherited gift of inner joy.",
+      "analysis": "Explosive opening of 'London, 1802'. Uses apostrophe, swamp metaphor, and five synecdoches to diagnose England's moral rot.",
+      "rtcTemplate": "IDENTIFY: The opening six lines of William Wordsworth's Petrarchan sonnet 'London, 1802' (written 1802, published 1807). CONTEXT: Returning from France in 1802 during the Peace of Amiens, Wordsworth was shocked by England's materialism and moral complacency. MEANING: He calls on the 17th-century poet John Milton to return because England has become a 'fen of stagnant waters', losing its inherited 'inward happiness' across church, army, arts, home, and aristocracy. COMMENT: (1) The opening apostrophe ('Milton!') with an exclamation mark creates urgent moral alarm. (2) 'Fen of stagnant waters' symbolizes spiritual inertia and decay. (3) 'Altar, sword, and pen, fireside... hall and bower' are synecdoches covering every sphere of English society. (4) 'Dower' frames virtue and joy as a birthright that England squandered. CONCLUSION: Sets up the octave's bleak diagnosis of national decline.",
+      "themes": [
+        "National Decline & Moral Decay",
+        "Poet as Moral Prophet"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "We are selfish men;\nOh! raise us up, return to us again;\nAnd give us manners, virtue, freedom, power.",
+      "work": "London, 1802",
+      "where": "Octave, lines 6–8",
+      "priority": 2,
+      "meaning": "We have become selfish people; please lift us up, come back to us, and restore our good conduct, morality, true liberty, and strength.",
+      "analysis": "Notice Wordsworth says 'We are selfish men'—he includes himself in the blame rather than preaching from above. Lists the four qualities England lacks.",
+      "rtcTemplate": "IDENTIFY: Lines 6–8 (the end of the octave) of Wordsworth's sonnet 'London, 1802'. CONTEXT: After listing the decaying institutions of England, the speaker turns to the people themselves. MEANING: Confessing 'We are selfish men', he begs Milton to return and give England 'manners, virtue, freedom, power'. COMMENT: (1) Using 'We' shows humility and shared guilt. (2) Imperative verbs ('raise', 'return', 'give') sound like a prayer for national resurrection. (3) The four nouns move from social grace ('manners') to inner morality ('virtue') to political and spiritual strength ('freedom, power'). (4) Enjambment mirrors the urgent, breathless plea of a nation in crisis. CONCLUSION: Completes the octave's plea before the sestet's volta (turn).",
+      "themes": [
+        "National Decline & Moral Decay",
+        "Humility & Duty"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Thy soul was like a Star, and dwelt apart:\nThou hadst a voice whose sound was like the sea:\nPure as the naked heavens, majestic, free,\nSo didst thou travel on life's common way,\nIn cheerful godliness; and yet thy heart\nThe lowliest duties on herself did lay.",
+      "work": "London, 1802",
+      "where": "Sestet, lines 9–14",
+      "priority": 3,
+      "meaning": "Your soul shone like a solitary star above the crowd, and your poetic voice sounded as mighty as the ocean. Pure as clear skies, noble and free, you still walked the ordinary path of life in joyful faith and willingly took on the humblest everyday duties.",
+      "analysis": "The entire sestet (volta) of 'London, 1802'. Balances towering cosmic imagery (star, sea, naked heavens) with everyday humility ('life's common way', 'lowliest duties').",
+      "rtcTemplate": "IDENTIFY: The sestet (lines 9–14) of William Wordsworth's Petrarchan sonnet 'London, 1802' (published 1807). CONTEXT: After lamenting England's moral decay in the octave, the sonnet turns (the volta) to praise John Milton as the ideal solution. MEANING: Milton's soul was pure and independent like a star, and his voice mighty like the sea, yet he lived humbly on 'life's common way' and embraced 'the lowliest duties'. COMMENT: (1) Nature similes ('Star', 'sea', 'naked heavens') contrast Milton's vitality with England's 'stagnant waters'. (2) 'Dwelt apart' shows moral integrity untouched by corruption. (3) The paradox in the final two lines—greatness paired with 'lowliest duties'—defines true heroism. (4) Presents the poet as a public moral guide. CONCLUSION: Offers Milton's blend of purity and humble service as the cure for a selfish age.",
+      "themes": [
+        "Poet as Moral Prophet",
+        "Humility & Duty",
+        "Nature as Standard"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Shades of the prison-house begin to close\nUpon the growing Boy,\nBut He beholds the light, and whence it flows,\nHe sees it in his joy;",
+      "work": "Ode: Intimations of Immortality (Stanza V)",
+      "where": "Stanza V, lines 10–13",
+      "priority": 2,
+      "meaning": "As the child grows into a boy, the dark shadows of worldly rules and routine close in around him. Still, he keeps seeing the heavenly light and feels its joy.",
+      "analysis": "Shows the gradual loss of childhood's spiritual vision due to social conditioning ('prison-house'). Compare with Blake's 'mind-forg'd manacles' in 'London'.",
+      "rtcTemplate": "IDENTIFY: Lines 10–13 of Stanza V of Wordsworth's 'Ode: Intimations of Immortality' (1807). CONTEXT: Following the claim that infants come 'trailing clouds of glory' from God, the poet traces what happens as we grow older. MEANING: Society's rules act like a 'prison-house' closing around the growing boy, though he still glimpses divine joy. COMMENT: (1) 'Prison-house' critiques how adult custom and education dull imagination. (2) Contrast of 'Shades' (darkness) and 'light' (divinity). (3) Parallels Blake's idea of Experience trapping Innocence. (4) Uses 'growing Boy' to mark the first step away from infant divinity. CONCLUSION: Marks the first step in the adult loss of visionary wonder.",
+      "themes": [
+        "Childhood and Innocence",
+        "Memory and Loss"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "The day is come when I again repose\nHere, under this dark sycamore, and view\nThese plots of cottage-ground, these orchard-tufts,\nWhich at this season, with their unripe fruits,\nAre clad in one green hue, and lose themselves\n'Mid groves and copses. Once again I see\nThese hedge-rows, hardly hedge-rows, little lines\nOf sportive wood run wild: these pastoral farms,\nGreen to the very door;",
+      "work": "Tintern Abbey",
+      "where": "Stanza 1, lines 9–17",
+      "priority": 2,
+      "meaning": "Resting under a dark sycamore tree, the speaker sees cottage gardens, orchards with unripe fruit, wild hedgerows, and green farms blending into the woods.",
+      "analysis": "Shows Wordsworth's ideal of harmony between human labour and wild Nature: cottages and orchards 'lose themselves' in one green hue rather than conquering the landscape.",
+      "rtcTemplate": "IDENTIFY: These lines (9–17) are from the opening stanza of William Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Having noted the five-year gap since his last visit, the speaker sits under a dark sycamore and surveys the Wye valley. MEANING: He sees cottage plots, unripe orchards, untrimmed hedgerows, and green pastoral farms melting seamlessly into the surrounding woods. COMMENT: (1) Repetition of 'these' creates immediacy, as if he is pointing at the scene in real time. (2) 'One green hue' and 'lose themselves' show human dwellings blending peacefully with wild Nature. (3) 'Hardly hedge-rows, little lines / Of sportive wood run wild' personifies Nature as playful and gently reclaiming human boundaries. (4) Unripe summer fruits suggest quiet growth rather than dramatic spectacle. CONCLUSION: Establishes a gentle, humanised pastoral landscape before the poem turns inward to memory.",
+      "themes": [
+        "Nature as Living & Spiritual Force",
+        "Human & Nature Harmony"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Nor perchance,\nIf I were not thus taught, should I the more\nSuffer my genial spirits to decay:\nFor thou art with me here upon the banks\nOf this fair river; thou my dearest Friend,\nMy dear, dear Friend; and in thy voice I catch\nThe language of my former heart, and read",
+      "work": "Tintern Abbey",
+      "where": "Stanza 5, lines 112–118",
+      "priority": 2,
+      "meaning": "The speaker says that even without Nature's earlier teaching, his creative energy ('genial spirits') would not decay because his sister Dorothy is beside him, mirroring his own younger heart.",
+      "analysis": "Marks the crucial turn from solitary philosophy to human companionship; 'genial spirits' (creative joy) directly links to Coleridge's 'Dejection: An Ode'.",
+      "rtcTemplate": "IDENTIFY: These lines (112–118) open the final stanza of William Wordsworth's 'Tintern Abbey' (1798). CONTEXT: Having just called Nature the anchor and soul of his moral being, the speaker suddenly turns to address his sister Dorothy standing beside him. MEANING: He declares that his creative and joyful energy ('genial spirits') will not fade, because in Dorothy's voice and presence he hears and sees his own youthful self again. COMMENT: (1) The sudden turn ('For thou art with me') rescues the poem from solitary self-absorption. (2) 'My dearest Friend, / My dear, dear Friend' uses tender repetition to show deep emotional reliance on Dorothy. (3) 'Genial spirits' refers to the inner creative vitality that Coleridge later feared losing in 'Dejection: An Ode'. (4) Hearing his 'former heart' in her voice turns Dorothy into a living mirror of his 1793 self. CONCLUSION: Bridges private memory and shared human love at the poem's emotional climax.",
+      "themes": [
+        "Dorothy & Human Connection",
+        "Memory as Healing"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "The Youth, who daily farther from the east\nMust travel, still is Nature's priest,\nAnd by the vision splendid\nIs on his way attended;\nAt length the Man perceives it die away,\nAnd fade into the light of common day.",
+      "work": "Ode: Intimations of Immortality (Stanza V)",
+      "where": "Stanza V, lines 14–19",
+      "priority": 3,
+      "meaning": "As the child grows into a youth, he moves farther from heaven ('the east') yet still serves as 'Nature's priest' guided by a divine vision—until adulthood makes that glow fade into ordinary daylight.",
+      "analysis": "Traces the tragic yet dignified decline from sacred childhood vision to ordinary adult perception ('light of common day').",
+      "rtcTemplate": "IDENTIFY: These are the closing six lines (14–19) of Stanza V of William Wordsworth's 'Ode: Intimations of Immortality' (1807). CONTEXT: After describing how society's 'prison-house' closes around the growing boy, the speaker follows him into youth and manhood. MEANING: Moving farther from his heavenly origin ('the east'), the youth still feels Nature's sacredness as 'Nature's priest', until the adult Man sees the 'vision splendid' fade into ordinary daylight. COMMENT: (1) 'The east' symbolises dawn, birth, and our divine origin before earthly life. (2) Calling the youth 'Nature's priest' elevates natural perception into a sacred calling. (3) Contrast between 'vision splendid' and 'light of common day' captures the loss of imaginative wonder. (4) Shortening the final lines gives the fade-out a quiet, resigned finality. CONCLUSION: Sums up Wordsworth's central myth of how growing up dims our spiritual sight.",
+      "themes": [
+        "Childhood Vision & Loss",
+        "Nature as Living & Spiritual Force"
+      ],
+      "askedInPYQ": false
+    }
+  ],
+  "themes": [
+    {
+      "name": "Nature as Healer, Teacher, and Moral Guide",
+      "explain": "For Wordsworth, Nature is not pretty wallpaper. It is a living force that calms stressed minds, inspires everyday kindness ('acts of kindness and of love'), and acts as 'nurse, guide, guardian' of human morality.",
+      "evidence": [
+        "'sensations sweet, / Felt in the blood, and felt along the heart' (Tintern Abbey, 27–28) — Nature heals body and mind.",
+        "'Nature never did betray / The heart that loved her' (Tintern Abbey, 122–123) — Nature is a faithful protector."
+      ],
+      "connects": "Compare with Coleridge's 'Dejection: An Ode' ('we receive but what we give, / And in our life alone does Nature live'—Nature CANNOT heal a depressed mind unless joy comes from within). Also contrast 'Kubla Khan' ('caverns measureless to man') and Mary Shelley's Frankenstein (Alpine nature briefly soothes Victor but cannot undo his guilt)."
+    },
+    {
+      "name": "Memory and the Growth of the Mind",
+      "explain": "Memory acts like a mental savings bank. Scenes of peace stored in youth become 'life and food for future years', rescuing us during dark city days and connecting our past, present, and future selves.",
+      "evidence": [
+        "'oft, in lonely rooms, and 'mid the din / Of towns and cities, I have owed to them... tranquil restoration' (Tintern Abbey, 25–30).",
+        "'Thy memory be as a dwelling-place / For all sweet sounds and harmonies' (Tintern Abbey, 141–142)."
+      ],
+      "connects": "Crucial for Q7 on childhood & memory! Compare with Blake's 'Songs of Innocence' (childhood as a spiritual state), Keats's 'Ode to a Nightingale' (memory vs. fleeting joy), and Immortality Ode Stanza V (forgetting heaven as we grow)."
+    },
+    {
+      "name": "Loss, Change, and 'Abundant Recompense'",
+      "explain": "Wordsworth is brutally honest about growing older: we lose the raw, breathless thrill of youth ('aching joys' and 'dizzy raptures'). Yet he argues we gain something deeper—empathy for human suffering ('still, sad music of humanity') and spiritual insight.",
+      "evidence": [
+        "'That time is past, / And all its aching joys are now no more... other gifts / Have followed; for such loss, I would believe, / Abundant recompense.' (Tintern Abbey, 83–88).",
+        "'At length the Man perceives it die away, / And fade into the light of common day.' (Immortality Ode V, 18–19) — here loss is felt more painfully."
+      ],
+      "connects": "Links directly to Coleridge's 'Dejection: An Ode' (where 'My genial spirits fail' and the 'shaping spirit of Imagination' is lost) and 'Kubla Khan' (an interrupted dream vision). Also compare with Keats's 'Ode to a Nightingale' (the fleeting nature of ecstasy)."
+    },
+    {
+      "name": "Pantheism and the 'Sense Sublime'",
+      "explain": "Wordsworth feels a single divine spirit ('a motion and a spirit') flowing through sunsets, oceans, skies, and the human mind alike. The mind is not passive—eyes and ears 'half create' and 'perceive' the world.",
+      "evidence": [
+        "'a sense sublime / Of something far more deeply interfused... And rolls through all things.' (Tintern Abbey, 95–102).",
+        "'both what they half create, / And what perceive' (Tintern Abbey, 106–107)."
+      ],
+      "connects": "Great for Q7 on the Sublime! Compare with Shelley's 'Ode to the West Wind' (nature as uncontrollable revolutionary force) and Blake's 'The Tyger' (terrifying divine creator)."
+    },
+    {
+      "name": "City Decay vs. Rural Purity (Social Critique)",
+      "explain": "Wordsworth hates noisy, selfish industrial cities ('fretful stir unprofitable', 'greetings where no kindness is'). In 'London, 1802', he expands this into a sharp political attack: England itself has become a 'fen of stagnant waters' needing moral rebirth.",
+      "evidence": [
+        "'she is a fen / Of stagnant waters: altar, sword, and pen... Have forfeited their ancient English dower' (London, 1802, 2–5).",
+        "'neither evil tongues, / Rash judgments, nor the sneers of selfish men' (Tintern Abbey, 128–129)."
+      ],
+      "connects": "Pairs directly with Blake's 'London' / 'Chimney Sweeper' poems (social critique of England) and Shelley's 'Ozymandias' (critique of corrupt power)."
+    },
+    {
+      "name": "The Poet as Moral Prophet & Human Companionship",
+      "explain": "In 'Tintern Abbey', lonely mysticism isn't enough—human love for Dorothy anchors the poem ('for thy sake!'). In 'London, 1802', the ideal poet (Milton) combines lofty moral purity ('like a Star') with humble civic duty ('lowliest duties').",
+      "evidence": [
+        "'More dear, both for themselves and for thy sake!' (Tintern Abbey, 159).",
+        "'Thy soul was like a Star, and dwelt apart... and yet thy heart / The lowliest duties on herself did lay.' (London, 1802, 9–14)."
+      ],
+      "connects": "Compare with Shelley's claim that poets are 'unacknowledged legislators of the world' and Coleridge's vision of the inspired poet in 'Kubla Khan'."
+    }
+  ],
+  "characters": [
+    {
+      "name": "The Speaker (William Wordsworth)",
+      "role": "Poet-philosopher revisiting the Wye (1798) & civic prophet in 'London, 1802'",
+      "details": [
+        "In 'Tintern Abbey', he is 28 years old, comparing his restless 23-year-old self (1793) with his calmer, more empathetic present self.",
+        "Honest about his doubts ('I would believe', 'If this be but a vain belief'), which makes his faith feel earned rather than preachy.",
+        "In 'London, 1802', he speaks as a humble citizen ('We are selfish men') calling on Milton to rescue England."
+      ],
+      "keyQuote": "I have learned / To look on nature, not as in the hour / Of thoughtless youth; but hearing oftentimes / The still, sad music of humanity"
+    },
+    {
+      "name": "Dorothy Wordsworth",
+      "role": "The poet's sister, 'dearest Friend', and mirror of his younger self",
+      "details": [
+        "Only two years younger than William, though he treats her 'wild eyes' as an image of his own lost youth.",
+        "Silently present throughout 'Tintern Abbey' until Stanza 5, when he turns directly to bless her future.",
+        "Rescued Wordsworth from his 1793–95 depression after the French Revolution; represents real human love that outlasts lonely mysticism."
+      ],
+      "keyQuote": "in thy voice I catch / The language of my former heart, and read / My former pleasures in the shooting lights / Of thy wild eyes."
+    },
+    {
+      "name": "The Hermit & Vagrant Dwellers",
+      "role": "Imagined solitary figures in 'Tintern Abbey' Stanza 1",
+      "details": [
+        "Wordsworth never actually sees them—he guesses their presence from 'wreaths of smoke' rising silently from the trees.",
+        "The Hermit represents total spiritual withdrawal into Nature, contrasting with the noisy loneliness of city rooms.",
+        "New Historicist critics note that romanticizing 'vagrant dwellers' glosses over real rural poverty in 1798 Britain."
+      ],
+      "keyQuote": "Or of some Hermit's cave, where by his fire / The Hermit sits alone."
+    },
+    {
+      "name": "John Milton",
+      "role": "17th-century poet and symbol of lost English virtue in 'London, 1802'",
+      "details": [
+        "Author of Paradise Lost and fearless defender of political and religious liberty during the English Civil War.",
+        "Presented as a shining 'Star' and mighty 'sea'—pure, majestic, and free—yet humble enough for 'the lowliest duties'."
+      ],
+      "keyQuote": "Thy soul was like a Star, and dwelt apart: / Thou hadst a voice whose sound was like the sea"
+    }
+  ],
+  "critics": [
+    {
+      "critic": "S.T. Coleridge (Biographia Literaria)",
+      "idea": "Explained that Wordsworth's goal in Lyrical Ballads was to awaken the mind from 'the lethargy of custom' by showing everyday things with the freshness of wonder.",
+      "useFor": "Essays on Wordsworth's poetic style, plain language, and ordinary subjects."
+    },
+    {
+      "critic": "Albert Gérard ('Exploring Tintern Abbey')",
+      "idea": "Highlighted Wordsworth's 'sad perplexity': the poet is torn between clear loss (youthful joy) and uncertain gain (mystical insight), using hesitant phrases like 'I would believe' and 'If this be but a vain belief'.",
+      "useFor": "Essays and RTCs on memory, loss, and doubt in 'Tintern Abbey'."
+    },
+    {
+      "critic": "James Benziger",
+      "idea": "Pointed out the poem's movement toward stillness: from city 'din' to 'soft inland murmur' to 'quiet of the sky', and from human life to cliffs and sky.",
+      "useFor": "RTCs on Stanza 1 and essays on landscape/imagery in 'Tintern Abbey'."
+    },
+    {
+      "critic": "M.H. Abrams",
+      "idea": "Defined 'Tintern Abbey' as a 'Greater Romantic Lyric': a poem that begins in a specific outdoor scene, moves into memory and crisis, and returns to the scene with a new resolution.",
+      "useFor": "Structure and form questions on 'Tintern Abbey'."
+    },
+    {
+      "critic": "Marjorie Levinson (New Historicism)",
+      "idea": "Argued that Wordsworth deliberately ignores the real poverty, beggars, and industrial pollution around Tintern Abbey in 1798 to create a purely spiritual, mental landscape.",
+      "useFor": "Q7 essays asking whether Romantic nature is escapist or 'distant meditation' (PYQ III Paper 1 Q7a)."
+    }
+  ],
+  "pyqs": [
+    {
+      "question": "Identify, contextualize and critically comment: '... That time is past, / And all its aching joys are now no more, / And all its dizzy raptures. Not for this / Faint I, nor mourn nor murmur; other gifts / Have followed; for such loss, I would believe, / Abundant recompense.'",
+      "type": "RTC",
+      "timesAsked": 2,
+      "plan": [
+        "IDENTIFY: 'Tintern Abbey' (1798), Stanza 4, lines 83–88.",
+        "CONTEXT: Wordsworth contrasts his 1793 youthful visit with his 1798 mature return.",
+        "COMMENT: Oxymorons ('aching joys', 'dizzy raptures'), Stage 2 to Stage 3 shift, Albert Gérard on 'I would believe' (hesitation/perplexity), and the gain of 'still, sad music of humanity'."
+      ],
+      "openingLine": "These pivotal lines from the fourth stanza of William Wordsworth's 'Tintern Abbey' (1798) mark the emotional turning point where the poet confronts the loss of his youthful rapture.",
+      "mustQuote": [
+        "aching joys",
+        "dizzy raptures",
+        "I would believe",
+        "Abundant recompense"
+      ]
+    },
+    {
+      "question": "With reference to the context, identify and critically comment on: 'Five years have past; five summers, with the length / Of five long winters! and again I hear / These waters, rolling from their mountain-springs / With a soft inland murmur.—Once again / Do I behold these steep and lofty cliffs, / That on a wild secluded scene impress / Thoughts of more deep seclusion; and connect / The landscape with the quiet of the sky.'",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: Opening lines (1–8) of 'Tintern Abbey' (1798), Lyrical Ballads.",
+        "CONTEXT: Revisiting the River Wye in Wales after five years away in cities.",
+        "COMMENT: Emotional weight of 'five long winters!', auditory-to-visual movement, repetition of 'again/once again', cliffs linking earth to 'quiet of the sky' (Benziger)."
+      ],
+      "openingLine": "These opening lines of William Wordsworth's 'Tintern Abbey' (1798) establish the physical setting and emotional urgency of a return after five years of urban exile.",
+      "mustQuote": [
+        "five long winters!",
+        "soft inland murmur",
+        "quiet of the sky"
+      ]
+    },
+    {
+      "question": "Identify, contextualize and critically comment: 'That on the banks of this delightful stream / We stood together; and that I, so long / A worshipper of Nature, hither came / Unwearied in that service: rather say / With warmer love—oh! with far deeper zeal / Of holier love.'",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: Stanza 5, lines 150–155 of 'Tintern Abbey' (1798).",
+        "CONTEXT: Addressed to his sister Dorothy near the end of the poem, imagining future separation.",
+        "COMMENT: Religious diction ('worshipper', 'service', 'holier love'), self-correction ('rather say'), shift from solitary mysticism to human companionship ('We stood together')."
+      ],
+      "openingLine": "Drawn from the concluding stanza of 'Tintern Abbey' (1798), these lines fuse Wordsworth's lifelong devotion to Nature with his tender love for his sister Dorothy.",
+      "mustQuote": [
+        "We stood together",
+        "worshipper of Nature",
+        "holier love"
+      ]
+    },
+    {
+      "question": "Identify, contextualize and critically comment: 'Our birth is but a sleep and a forgetting: / The Soul that rises with us, our life's Star, / Hath had elsewhere its setting, / And cometh from afar: / Not in entire forgetfulness, / And not in utter nakedness, / But trailing clouds of glory do we come / From God, who is our home:'",
+      "type": "RTC",
+      "timesAsked": 1,
+      "plan": [
+        "IDENTIFY: Stanza V, lines 1–8 of Wordsworth's 'Ode: Intimations of Immortality' (1807).",
+        "CONTEXT: Explaining why children see a divine glow in Nature that adults lose.",
+        "COMMENT: Platonic pre-existence of the soul, star metaphor, 'trailing clouds of glory', contrast with adult 'light of common day'."
+      ],
+      "openingLine": "These celebrated opening lines of Stanza V of Wordsworth's 'Ode: Intimations of Immortality' (1807) offer a spiritual explanation for the wonder of childhood.",
+      "mustQuote": [
+        "sleep and a forgetting",
+        "life's Star",
+        "trailing clouds of glory"
+      ]
+    },
+    {
+      "question": "Discuss the theme of memory and loss in Wordsworth's 'Tintern Abbey'.",
+      "type": "Short note",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: 'Tintern Abbey' (1798) is built on a 5-year gap (1793–98); memory bridges the past and present.",
+        "Memory as healer: 'beauteous forms' in 'lonely rooms' bring 'tranquil restoration' and 'life and food for future years'.",
+        "Loss of youth: 'aching joys' and 'dizzy raptures' are gone; 'sad perplexity' and doubt ('I would believe').",
+        "Recompense & Conclusion: Gains 'still, sad music of humanity', pantheism, and passes memory to Dorothy's 'mansion'."
+      ],
+      "openingLine": "In 'Tintern Abbey' (1798), William Wordsworth treats memory not as passive nostalgia, but as an active healing power that helps the mind survive the inevitable loss of youth.",
+      "mustQuote": [
+        "beauteous forms",
+        "tranquil restoration",
+        "aching joys",
+        "still, sad music of humanity"
+      ]
+    },
+    {
+      "question": "Analyse how William Wordsworth's 'London, 1802' reflects his concerns about societal decay, and in what ways does he idealize Milton as a solution to these issues?",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Historical context (1802 Peace of Amiens, Industrial Revolution, moral complacency); Petrarchan sonnet form.",
+        "Octave — Societal Decay: 'fen of stagnant waters'; five synecdoches (altar, sword, pen, fireside, hall & bower); 'We are selfish men'.",
+        "Sestet — Idealizing Milton: Nature similes ('Star', 'sea', 'naked heavens') vs. swamp; moral independence ('dwelt apart') + humility ('lowliest duties').",
+        "Critical balance & Conclusion: Nostalgic hero-worship vs. urgent call for civic virtue ('manners, virtue, freedom, power')."
+      ],
+      "openingLine": "Written in 1802 amid industrial growth and political disillusionment, Wordsworth's Petrarchan sonnet 'London, 1802' diagnoses England's spiritual paralysis and turns to John Milton as its moral cure.",
+      "mustQuote": [
+        "fen / Of stagnant waters",
+        "altar, sword, and pen",
+        "We are selfish men",
+        "like a Star",
+        "lowliest duties"
+      ]
+    },
+    {
+      "question": "Compare the role and portrayal of nature in the poetry of Wordsworth and that of Coleridge, with reference to at least one poem by each poet.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Both poets co-authored Lyrical Ballads (1798), yet view Nature very differently in 'Tintern Abbey' and Coleridge's 'Dejection: An Ode' (and 'Kubla Khan').",
+        "Wordsworth: Nature is an active healer, moral 'anchor', and partner ('half create, / And what perceive'). He trusts that 'Nature never did betray / The heart that loved her'.",
+        "Coleridge: In 'Dejection: An Ode', Nature is passive and cannot heal a numb mind. As Coleridge writes, 'we receive but what we give, / And in our life alone does Nature live'.",
+        "Supernatural vs. Everyday: In 'Kubla Khan', Coleridge paints exotic, terrifying Nature ('caverns measureless to man', 'sunny pleasure-dome with caves of ice'). Wordsworth celebrates ordinary Wye cliffs and cottages.",
+        "Conclusion: Wordsworth finds faith in external Nature and human love (Dorothy); Coleridge locates all meaning strictly inside human joy and imagination."
+      ],
+      "openingLine": "Although Wordsworth and Coleridge launched the Romantic movement together, 'Tintern Abbey' and 'Dejection: An Ode' reveal a sharp philosophical divide over whether healing comes from Nature or from the mind itself.",
+      "mustQuote": [
+        "half create, / And what perceive",
+        "Nature never did betray",
+        "still, sad music of humanity",
+        "we receive but what we give",
+        "caverns measureless to man"
+      ]
+    },
+    {
+      "question": "Loss of poetic vision is a recurrent theme in the poetry of Wordsworth and Coleridge, and this tendency indicates a deep insecurity about creativity and its limitations in the mind of the poets. Do you agree? Discuss.",
+      "type": "Essay",
+      "timesAsked": 1,
+      "plan": [
+        "Intro: Both poets wrestle with fading inspiration—Wordsworth in 'Tintern Abbey' & 'Immortality Ode', Coleridge in 'Dejection: An Ode' & 'Kubla Khan'.",
+        "Wordsworth's anxiety: Critic Albert Gérard calls it 'sad perplexity'. Phrases like 'If this be but a vain belief', 'I would believe', and the lost 'dizzy raptures' / 'visionary gleam' show real doubt.",
+        "How Wordsworth copes: He turns loss into moral maturity ('still, sad music of humanity') and passes his memory bank to Dorothy ('for thy sake!').",
+        "Coleridge's deeper despair: In 'Dejection', Coleridge admits 'My genial spirits fail' and his 'shaping spirit of Imagination' is suspended by grief. In 'Kubla Khan', the dream breaks ('Could I revive within me / Her symphony and song').",
+        "Conclusion: Yes, both poets feel creative insecurity. Yet Coleridge sees a near-permanent breakdown, while Wordsworth builds a bridge through memory and empathy."
+      ],
+      "openingLine": "Far from showing simple confidence, the major lyrics of Wordsworth and Coleridge are haunted by the fear that intense poetic vision fades with age and worldly care.",
+      "mustQuote": [
+        "sad perplexity",
+        "vain belief",
+        "aching joys",
+        "fade into the light of common day",
+        "shaping spirit of Imagination"
+      ]
+    }
+  ],
+  "likelyQuestions": [
+    {
+      "question": "Trace the three stages of Wordsworth's relationship with Nature in 'Tintern Abbey'.",
+      "why": "Core SOL syllabus question (Check Your Progress & Questions for Discussion) that can appear as a 10-mark short note or 20-mark essay.",
+      "plan": [
+        "Boyhood ('glad animal movements')",
+        "Youth 1793 ('sounding cataract', 'appetite')",
+        "Maturity 1798 ('still, sad music of humanity', 'sense sublime')"
+      ]
+    },
+    {
+      "question": "Examine the role of Dorothy Wordsworth in the final stanza of 'Tintern Abbey'. Is she a real presence or a mirror of the poet's own ego?",
+      "why": "Connects directly to recent DU Q7 questions on male poetic imagination and female figures.",
+      "plan": [
+        "Dorothy as 'dearest Friend' who saved him from 1793–95 crisis",
+        "Her 'wild eyes' mirror his lost youth",
+        "Passing memory to her 'mansion'",
+        "Feminist critique vs. genuine relational love ('for thy sake!')"
+      ]
+    },
+    {
+      "question": "Comment on 'Tintern Abbey' as a poem of spiritual crisis and self-doubt rather than simple Nature worship.",
+      "why": "Draws directly on Albert Gérard's reading emphasized heavily in SOL notes.",
+      "plan": [
+        "HESITATIONS: 'Nor less, I trust', 'vain belief', 'I would believe'",
+        "'Sad perplexity' over lost youth",
+        "Why he needs Dorothy to confirm 'Nature never did betray'"
+      ]
+    },
+    {
+      "question": "Discuss Wordsworth's concept of the 'sublime' in 'Tintern Abbey'.",
+      "why": "Sublime vs. Beautiful is a favourite DU Part B Q7 topic.",
+      "plan": [
+        "Two ascents: Stanza 2 ('serene and blessed mood') and Stanza 4 ('sense sublime')",
+        "Contrast with picturesque/beautiful Stanza 1",
+        "Pantheism uniting cosmos and 'mind of man'"
+      ]
+    },
+    {
+      "question": "How does Wordsworth contrast urban civilization with the natural world in 'Tintern Abbey' and 'London, 1802'?",
+      "why": "Pairs both prescribed Wordsworth texts in one 20-mark Unit I question.",
+      "plan": [
+        "'Tintern Abbey': 'din of towns', 'fever of the world', 'greetings where no kindness is' vs. Wye",
+        "'London, 1802': 'fen of stagnant waters', 'selfish men' vs. Star/Sea",
+        "Private healing vs. public reform"
+      ]
+    },
+    {
+      "question": "Discuss the significance of the title and setting of 'Tintern Abbey'. Why is the abbey itself never described?",
+      "why": "Classic DU trap question based on SOL notes.",
+      "plan": [
+        "Ruined abbey = silent backdrop of time and decay",
+        "Wordsworth looks at living Nature and his own mind, not gothic ruins",
+        "New Historicist angle (Levinson): turning away from real social ruins"
+      ]
+    },
+    {
+      "question": "Write a short note on 'the still, sad music of humanity' in 'Tintern Abbey'.",
+      "why": "Listed explicitly in SOL Questions for Discussion (#10).",
+      "plan": [
+        "Meaning of the oxymoron",
+        "Shift from thoughtless youth to moral empathy",
+        "How suffering chastens and subdues without causing bitterness"
+      ]
+    },
+    {
+      "question": "Analyse the imagery and poetic devices in 'London, 1802' (synecdoche, metaphor, and Petrarchan form).",
+      "why": "Listed in SOL Questions for Discussion (#16, #17).",
+      "plan": [
+        "Octave vs. Sestet structure",
+        "Swamp metaphor vs. Star/Sea similes",
+        "Five synecdoches: altar, sword, pen, fireside, hall & bower"
+      ]
+    },
+    {
+      "question": "RTC: 'that serene and blessed mood... We see into the life of things.' (Lines 41–49)",
+      "why": "Listed twice in SOL Questions for Discussion (#7, #11) and prime Part A RTC material.",
+      "plan": [
+        "Identify Stanza 2, lines 41–49",
+        "Mystical suspension of body ('corporeal frame')",
+        "Contrast with Stanza 3's doubt ('vain belief')"
+      ]
+    },
+    {
+      "question": "RTC: 'a sense sublime / Of something far more deeply interfused... And rolls through all things.' (Lines 95–102)",
+      "why": "Most famous philosophical lines in 'Tintern Abbey', very likely for Part A.",
+      "plan": [
+        "Identify Stanza 4, lines 95–102",
+        "Pantheism and cosmic unity",
+        "Inclusion of 'the mind of man'"
+      ]
+    },
+    {
+      "question": "RTC: 'Milton! thou shouldst be living at this hour: / England hath need of thee...' (Lines 1–8)",
+      "why": "'London, 1802' has appeared in Part B (PYQ II Paper 4) and is prime for a Part A RTC.",
+      "plan": [
+        "Identify Octave of 'London, 1802'",
+        "1802 context",
+        "Swamp metaphor + 5 synecdoches + plea for 'manners, virtue, freedom, power'"
+      ]
+    },
+    {
+      "question": "How does Wordsworth redefine the 'sublime' in 'Tintern Abbey'—shifting from youthful sensory thrill to mature moral and spiritual awareness?",
+      "why": "Combines the PYQ interest in the Romantic sublime with the three-stage growth arc of Tintern Abbey.",
+      "plan": [
+        "Intro: Define the sublime (overwhelming awe mixed with reverence) and introduce Tintern Abbey (1798) as an inward, psychological journey.",
+        "Stage 1 & 2 (Boyhood & 1793): Show how the young Wordsworth experienced nature as physical thrill and 'aching joys' / 'dizzy raptures'—the 'sounding cataract / Haunted me like a passion'.",
+        "The Loss & Crisis: Explain Stanza 3–4's 'sad perplexity' when those intense sensory thrills vanish.",
+        "Redefining the Sublime (1798): Analyse 'a sense sublime / Of something far more deeply interfused'—awe is no longer loud waterfalls, but quiet pantheistic unity and moral empathy ('still, sad music of humanity').",
+        "Conclusion: Wordsworth domesticates and internalises the sublime, making the mind ('half create, / And what perceive') co-author of spiritual grandeur."
+      ]
+    },
+    {
+      "question": "Examine 'London, 1802' as a political and moral critique of Regency England. Why does Wordsworth invoke John Milton rather than a contemporary leader?",
+      "why": "Tests London, 1802 from a historical-political angle, a frequent DU Part B framing.",
+      "plan": [
+        "Intro: Situate 'London, 1802' (written Sept 1802, published 1807) during the brief Peace of Amiens, when Wordsworth felt Britain had grown selfish and materialistic.",
+        "The Octave's Diagnosis: Analyse 'fen / Of stagnant waters' and the five synecdoches (altar, sword, pen, fireside, heroic wealth) showing total institutional decay.",
+        "Shared Guilt: Highlight 'We are selfish men'—Wordsworth includes himself in the moral failure rather than lecturing from above.",
+        "Why Milton? Explain that Milton (1608–1674) combined poetic greatness with political courage, republican virtue, and humble duty ('lowliest duties')—unlike corrupt contemporary politicians.",
+        "Conclusion: The Petrarchan sonnet form itself (learned from Milton) enacts discipline and moral order against modern chaos."
+      ]
+    },
+    {
+      "question": "Compare how Wordsworth treats childhood and the loss of visionary joy in 'Tintern Abbey' and Stanza V of 'Ode: Intimations of Immortality'.",
+      "why": "Unites the two Wordsworth texts on the syllabus around the core DU theme of childhood and loss.",
+      "plan": [
+        "Intro: Introduce both poems as meditations on growing older and losing early ecstasy, written four to nine years apart (1798 vs 1802–1807).",
+        "Tintern Abbey's Developmental Model: Trace boyhood 'glad animal movements' -> 1793 'dizzy raptures' -> 1798 'abundant recompense' (loss is fully repaid by empathy and pantheism).",
+        "Immortality Ode Stanza V's Mythic Model: Contrast 'trailing clouds of glory' and 'Nature's priest' with the 'prison-house' and 'light of common day'.",
+        "Key Difference in Tone: 'Tintern Abbey' is confident that Nature 'never did betray', while the Ode admits the 'vision splendid' genuinely dies away in adulthood.",
+        "Conclusion: Together, both poems show why Romanticism treats childhood not as immaturity, but as a lost peak of spiritual perception."
+      ]
+    }
+  ],
+  "modelAnswers": [
+    {
+      "question": "Discuss the theme of memory, loss, and spiritual growth in William Wordsworth's 'Tintern Abbey'.",
+      "type": "Essay",
+      "wordCount": 846,
+      "answer": "William Wordsworth's 'Lines Composed a Few Miles above Tintern Abbey' (1798) closes Lyrical Ballads and stands as a landmark of Romanticism. Written in blank verse (unrhymed iambic pentameter), the poem is not a simple landscape sketch. It is a deeply personal drama about memory, painful loss, and spiritual growth.\n\nRevisiting the River Wye in July 1798 after five turbulent years—marked by war with France, the Reign of Terror, and personal disillusionment—Wordsworth measures how his mind has changed since 1793. As critic M.H. Abrams observes, it inaugurates the 'Greater Romantic Lyric': a poem that begins in a specific landscape, moves into memory and crisis, and returns to the scene transformed.\n\nFrom its opening words, the poem establishes the weight of time and memory: 'Five years have past; five summers, with the length / Of five long winters!' The repetition of 'five' stresses how slowly those years dragged by in the city. Yet as he hears the river's 'soft inland murmur' and sees the 'steep and lofty cliffs', the landscape brings immediate calm. Critic James Benziger notes how the poem moves steadily from city noise toward inner stillness.\n\nEven the 'plots of cottage-ground' and 'orchard-tufts' blend into wild woods under 'one green hue'. This visual harmony shows that nature and human life can coexist peacefully, unlike the harsh industrial city.\n\nIn the second stanza, Wordsworth reveals that memory is his primary defence against urban despair. During his five-year absence, 'in lonely rooms, and 'mid the din / Of towns and cities', these 'beauteous forms' acted like a mental savings bank. He owed them three distinct gifts.\n\nFirst, they brought 'sensations sweet, / Felt in the blood, and felt along the heart', restoring his weary body. Second, they inspired 'little, nameless, unremembered, acts / Of kindness and of love', turning private memory into social goodness. Third, they lifted him into a 'blessed mood' where the 'heavy and the weary weight' of the world fades, letting him 'see into the life of things'. In this way, 'emotion recollected in tranquillity' (Wordsworth's famous Preface formula) becomes a source of spiritual survival.\n\nCrucially, however, Wordsworth is too honest to pretend that memory erases loss. In the third stanza, a sudden wave of doubt breaks through: 'If this / Be but a vain belief'. Critic Albert Gérard famously calls this honesty Wordsworth's 'sad perplexity'—a tension between faith in Nature and fear of self-deception.\n\nStanza four deepens this sense of loss as Wordsworth traces his three stages of growth. As a boy, he knew only 'coarse' physical energy ('glad animal movements'). As a young man in 1793, Nature was an overwhelming passion that 'Haunted me like a passion'—a time of 'aching joys' and 'dizzy raptures'.\n\nNow, at twenty-eight, he mourns that 'That time is past'. The oxymorons (opposite words joined together) 'aching joys' and 'dizzy raptures' show how intense, yet unstable, that youthful thrill was.\n\nYet Wordsworth refuses to despair ('Not for this / Faint I, nor mourn nor murmur'). He claims that maturity has brought 'Abundant recompense'—two deeper gifts that outweigh lost thrills. The first is moral empathy: he has learned to hear 'The still, sad music of humanity', a quiet awareness of human suffering that is 'Nor harsh nor grating, though of ample power / To chasten and subdue'.\n\nThe second is pantheistic vision (seeing God in all of Nature). He now feels 'A presence that disturbs me with the joy / Of elevated thoughts; a sense sublime / Of something far more deeply interfused'. This spirit unites sunsets, oceans, and the human mind.\n\nImportantly, the mind is not passive: eyes and ears 'half create, / And what perceive'. Here Wordsworth differs sharply from Samuel Taylor Coleridge, who later argued in 'Dejection: An Ode' that 'we receive but what we give' and that Nature cannot heal a numb mind.\n\nIn the final stanza, Wordsworth anchors his spiritual growth in human love by turning to his sister Dorothy. In her 'wild eyes', he sees 'what I was once'—his own lost youth preserved alive. He reassures both her and himself that 'Nature never did betray / The heart that loved her'.\n\nHe prays that her mind will become a 'mansion for all lovely forms' and her memory a 'dwelling-place / For all sweet sounds and harmonies'. By ending not in solitary mysticism—like the imagined 'Hermit' of Stanza 1—but in shared affection for Dorothy, Wordsworth proves that spiritual growth requires human connection. At the same time, New Historicist critic Marjorie Levinson reminds us that Wordsworth achieves this inner peace by looking away from real poverty, beggars, and industrial smoke around Tintern.\n\nUltimately, 'Tintern Abbey' transforms private loss into an enduring philosophy of growth. Youthful ecstasy inevitably fades, and 'sad perplexity' never fully disappears. Indeed, Wordsworth himself later mourned the fading of the 'visionary gleam' even more painfully in the 'Immortality Ode'.\n\nYet here, through memory, moral empathy for human suffering, and the quiet companionship of Dorothy, he builds a faith strong enough to outlast the 'evil tongues' of the city. Memory does not freeze the past; instead, it fuels 'life and food for future years'."
+    },
+    {
+      "question": "Analyse how William Wordsworth's 'London, 1802' reflects his concerns about societal decay, and in what ways does he idealize Milton as a solution to these issues?",
+      "type": "Essay",
+      "wordCount": 744,
+      "answer": "Written in September 1802 and published in Poems, in Two Volumes (1807), William Wordsworth's 'London, 1802' is a fiery political sonnet. In August 1802, during the brief Peace of Amiens, Wordsworth visited Calais, France, and saw a nation reshaped by revolution and Napoleon. Returning to London, he felt disgusted by Britain's smug materialism, commercial greed, and shallow vanity.\n\nTo confront this moral crisis, he revives the Miltonic Petrarchan sonnet (a 14-line poem split into an 8-line octave and a 6-line sestet, rhyming ABBAABBA CDDECE). Unlike the eighteenth-century preference for polite satire, Wordsworth adopts the prophetic voice of a moral reformer. By attacking England's decay and idealizing the seventeenth-century poet John Milton, Wordsworth argues that national renewal requires both towering moral purity and humble civic duty.\n\nThe sonnet opens with an urgent apostrophe (addressing an absent or dead person): 'Milton! thou shouldst be living at this hour: / England hath need of thee'. The exclamation mark and imperative 'shouldst' give the opening the force of a public alarm. Wordsworth's diagnosis is blunt: 'she is a fen / Of stagnant waters'.\n\nA 'fen' is a marshy bog, and 'stagnant' water breeds rot because it has stopped flowing. This metaphor contrasts sharply with the flowing rivers of Wordsworth's Lake District poetry. Instead of a vibrant, principled nation, England has become spiritually dead, trapped in wealth and complacency.\n\nTo prove that this rot infects every layer of British life, Wordsworth uses a rapid list of synecdoches (parts standing for wholes): 'altar, sword, and pen, / Fireside, the heroic wealth of hall and bower'. The 'altar' represents the Church, now reduced to empty ritual and political obedience. The 'sword' stands for the military, stripped of true honour.\n\nThe 'pen' signifies writers and thinkers, trading truth for flattery and money. The 'fireside' points to family life, while 'hall and bower' denote aristocratic chivalry and noble estates. All five pillars have 'forfeited their ancient English dower / Of inward happiness'. The legal word 'forfeited' suggests England carelessly threw away its spiritual birthright through greed.\n\nImportantly, Wordsworth does not preach from a safe distance or pretend to be superior. Confessing 'We are selfish men', he includes himself in the national guilt. The abrupt, heavy pause at 'We are selfish men' hits like a courtroom verdict after the sweeping list of institutions.\n\nHe then begs Milton: 'Oh! raise us up, return to us again; / And give us manners, virtue, freedom, power.' Each noun is chosen carefully to rebuild what England lost. 'Manners' means ethical conduct, 'virtue' means moral integrity, 'freedom' means inner liberty rather than mere trade, and 'power' means spiritual strength rather than imperial force.\n\nAt line 9—the Petrarchan volta (the turn in thought)—the poem shifts from England's foul swamp to Milton's shining example. Wordsworth idealizes Milton through grand natural similes that echo Romanticism's reverence for the sublime: 'Thy soul was like a Star, and dwelt apart'. Like a distant star, Milton stayed pure and uncorrupted by courtly flattery or mob politics.\n\nNext, 'Thou hadst a voice whose sound was like the sea'. Like the ocean, Milton's epic poetry and fearless political prose (such as Areopagitica) carried unstoppable moral force. Third, he was 'Pure as the naked heavens, majestic, free'. By linking Milton to star, sea, and sky, Wordsworth turns the Puritan poet into an eternal force of Nature.\n\nYet Wordsworth's idealization is not about creating an aloof, unreachable genius who looks down on ordinary people. The sonnet's brilliance lies in its closing paradox: despite being as majestic as a star, Milton travelled 'on life's common way, / In cheerful godliness'. Even more striking is the final line: 'and yet thy heart / The lowliest duties on herself did lay'.\n\nThis echoes Milton's real-life service as Latin Secretary under Oliver Cromwell, where he sacrificed his eyesight to defend the English Commonwealth. True greatness does not hide in an ivory tower. It combines lofty moral independence ('dwelt apart') with humble, everyday service to ordinary citizens ('lowliest duties').\n\nA critical reader might note that idealizing the seventeenth century risks looking backward rather than offering concrete economic or parliamentary reform. Yet in 1802, invoking Milton—a Puritan republican who defended regicide and free speech—was a bold political act. Wordsworth challenges Britain's Tory complacency at a moment of imperial arrogance, echoing William Blake's fierce critique of London's 'charter'd' streets. Through tight Petrarchan form, unforgettable metaphors, and a call for selfless leadership, 'London, 1802' turns a private cry of disgust into a timeless demand for public virtue."
+    },
+    {
+      "question": "Identify, contextualize and critically comment: 'That time is past, / And all its aching joys are now no more, / And all its dizzy raptures. Not for this / Faint I, nor mourn nor murmur; other gifts / Have followed; for such loss, I would believe, / Abundant recompense.'",
+      "type": "RTC",
+      "wordCount": 333,
+      "answer": "IDENTIFY: These pivotal lines (83–88) come from the fourth stanza of William Wordsworth's 'Lines Composed a Few Miles above Tintern Abbey' (1798). Published as the closing poem of Lyrical Ballads, it is written in blank verse (unrhymed iambic pentameter) and exemplifies what M.H. Abrams calls the 'Greater Romantic Lyric'.\n\nCONTEXT: Wordsworth is revisiting the River Wye in Wales in July 1798 after five stressful years in London. Just before these lines, he recalled his 23-year-old self bounding over the hills like a wild roe. Back then, Nature 'Haunted me like a passion', offering raw physical thrills without deep thought. Now twenty-eight, he confronts the painful truth that his relationship with Nature has changed forever.\n\nMEANING: The speaker admits that his youthful phase of breathless, intense thrills is over ('now no more'). Yet he refuses to lose heart or complain ('Faint I, nor mourn nor murmur'). Maturity has brought 'other gifts' that more than pay him back for what he lost. He trusts that this exchange offers 'Abundant recompense' (a rich reward for his loss).\n\nCOMMENT: (1) The oxymorons (two opposite words joined together) 'aching joys' and 'dizzy raptures' capture how overwhelming and unstable youthful passion was—a thrill so sharp it felt like pain. (Note: DU PYQ III Paper 1 misquotes this as 'dizzying raptures', so always quote 'dizzy raptures'.) (2) The rhythmic negation 'Faint I, nor mourn nor murmur' shows quiet, stoic strength through steady alliteration. (3) The hesitant phrase 'I would believe' is crucial: critic Albert Gérard calls this Wordsworth's 'sad perplexity'—he wants to believe maturity is better, yet half-doubts his own claim.\n\n(4) Structurally, this moment pivots from Stage 2 (sensuous youth) to Stage 3 (mature reflection), preparing directly for 'The still, sad music of humanity' and 'a sense sublime'. Unlike Coleridge's 'Dejection: An Ode', where loss leads to despair, Wordsworth turns loss into moral growth.\n\nCONCLUSION: These lines form the emotional hinge of 'Tintern Abbey'. They transform private grief over growing older into a calm, hard-won philosophy of spiritual maturity."
+    },
+    {
+      "question": "Identify, contextualize and critically comment: 'Our birth is but a sleep and a forgetting: / The Soul that rises with us, our life's Star, / Hath had elsewhere its setting, / And cometh from afar: / Not in entire forgetfulness, / And not in utter nakedness, / But trailing clouds of glory do we come / From God, who is our home:'",
+      "type": "RTC",
+      "wordCount": 313,
+      "answer": "IDENTIFY: These are the opening eight lines of Stanza V of William Wordsworth's 'Ode: Intimations of Immortality from Recollections of Early Childhood'. Begun in 1802 and published in 1807, the poem is an irregular Pindaric ode (varying line lengths and rhyme schemes).\n\nCONTEXT: In the first four stanzas of the Ode, Wordsworth grieves that the magical 'celestial light' of his childhood has vanished. At the end of Stanza IV, he asks: 'Whither is fled the visionary gleam? / Where is it now, the glory and the dream?' In Stanza V, he offers a philosophical myth to explain why young children feel closer to heaven than adults do.\n\nMEANING: Birth into this world is not our soul's true beginning. Instead, it is a 'sleep and a forgetting' of our soul's earlier home in heaven. Our soul—our 'life's Star'—shone elsewhere before arriving on earth.\n\nBabies do not arrive completely empty or forgetful. Instead, they come 'trailing clouds of glory' straight from God, our true home.\n\nCOMMENT: (1) Wordsworth adapts Plato's doctrine of pre-existence and anamnesis (the idea that learning is remembering a prior life) to celebrate childhood innocence. (2) The astronomical metaphor 'our life's Star' makes the soul feel vast, luminous, and cosmic—rising here only because it 'set' in another realm. (3) The famous image 'trailing clouds of glory' suggests that an infant still glows with divine radiance, like a comet's tail, before earthly life dims it. (4) Unlike 'Tintern Abbey', which celebrates mature 'recompense', this Ode views aging more painfully: later in Stanza V, the boy enters a 'prison-house' of worldly routine and the heavenly glow fades into 'the light of common day'.\n\nCONCLUSION: These lines capture the core Romantic belief in the sacredness of childhood. They turn a child's wonder into proof of our spiritual origin, contrasting sharply with John Locke's Enlightenment view of the infant mind as a blank slate (tabula rasa)."
+    }
+  ],
+  "examTips": [
+    "PYQ Misquote Trap: In PYQ III Paper 1 (Q1a), the exam paper misquotes 'dizzy raptures' as 'dizzying raptures' (Tintern Abbey, line 85). Always quote the exact text ('dizzy raptures') in your answer!",
+    "SOL Notes Typos to Watch: SOL notes write 'glad animal moments' (in the SOL intro) and 'Hunted me like a passion' (in the SOL poem text)—the real poem says 'glad animal movements' and 'Haunted me like a passion'. Also SOL calls the sonnet simply 'London', whereas DU syllabus/PYQs call it 'London, 1802'.",
+    "Classic Tintern Abbey Trap: NEVER say Wordsworth describes the ruined church/abbey in 'Tintern Abbey'! He is standing a few miles upriver; the abbey building is never mentioned in the poem.",
+    "The Hermit Trap: Wordsworth does NOT meet a hermit in Stanza 1—he only sees 'wreaths of smoke' and guesses there might be vagrants or a hermit.",
+    "Memory Hook for 3 Stages: Puppy (boyhood 'glad animal movements') -> Crush (youthful 'appetite' and 'dizzy raptures') -> Soulmate (adult 'still, sad music of humanity' + 'sense sublime').",
+    "Memory Hook for 'London, 1802' Synecdoches: A-S-P-F-H = Altar (church), Sword (army), Pen (writers), Fireside (home), Hall & bower (nobility).",
+    "RTC Golden Rule: Never just paraphrase! Always name the stanza/date, spot 2–3 poetic devices (oxymoron, synecdoche, apostrophe, blank verse), and drop 1 critic name (e.g., Albert Gérard on 'sad perplexity' or James Benziger on 'din to quiet').",
+    "1798 Text Check: In 'Tintern Abbey', the canonical 1798 text reads 'Nor harsh nor grating, though of ample power' (not 'Not harsh nor grating', which appears in some online reprints).",
+    "Memory Hook for Immortality Ode Stanza V: Birth is a 'Fading Palace Glow'—from 'trailing clouds of glory' in infancy to the 'prison-house' of boyhood and finally 'the light of common day'."
+  ],
+  "quiz": [
+    {
+      "q": "In what year was 'Tintern Abbey' composed and published?",
+      "options": [
+        "1798",
+        "1802",
+        "1789",
+        "1807"
+      ],
+      "answer": 0,
+      "explain": "Wordsworth composed 'Tintern Abbey' on July 13, 1798, and published it as the final poem of Lyrical Ballads (1798).",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "In which collection was 'Tintern Abbey' first published?",
+      "options": [
+        "The Prelude",
+        "Lyrical Ballads",
+        "Songs of Innocence",
+        "Poems, in Two Volumes"
+      ],
+      "answer": 1,
+      "explain": "It concluded the 1798 volume of Lyrical Ballads, co-authored with Coleridge.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "How many years had passed between Wordsworth's first visit to the Wye and his return in 'Tintern Abbey'?",
+      "options": [
+        "Seven years",
+        "Ten years",
+        "Five years",
+        "Three years"
+      ],
+      "answer": 2,
+      "explain": "The opening line states: 'Five years have past; five summers, with the length / Of five long winters!' (1793 to 1798).",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "What poetic form is 'Tintern Abbey' written in?",
+      "options": [
+        "Heroic couplets",
+        "Spenserean stanzas",
+        "Petrarchan sonnet",
+        "Blank verse (unrhymed iambic pentameter)"
+      ],
+      "answer": 3,
+      "explain": "It has 159 lines of unrhymed iambic pentameter divided into five verse paragraphs.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "Which famous landmark is in the title of 'Tintern Abbey' but NEVER described in the poem?",
+      "options": [
+        "The ruined abbey building itself",
+        "The steep cliffs",
+        "The River Wye",
+        "The orchard-tufts"
+      ],
+      "answer": 0,
+      "explain": "Wordsworth is a few miles above the abbey looking at cliffs, woods, and farms; the ruined building never appears.",
+      "topic": "Tintern Abbey",
+      "level": "medium"
+    },
+    {
+      "q": "Who accompanies Wordsworth on his 1798 visit to the Wye valley?",
+      "options": [
+        "S.T. Coleridge",
+        "His sister Dorothy",
+        "John Milton",
+        "Mary Hutchinson"
+      ],
+      "answer": 1,
+      "explain": "He addresses Dorothy in Stanza 5 as 'my dearest Friend' and 'My dear, dear Sister!'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "In Stanza 1, what makes Wordsworth imagine 'vagrant dwellers' or a 'Hermit's cave'?",
+      "options": [
+        "Bells ringing from the abbey",
+        "Voices singing in the woods",
+        "Wreaths of smoke rising silently from the trees",
+        "Footprints on the riverbank"
+      ],
+      "answer": 2,
+      "explain": "He sees 'wreaths of smoke / Sent up, in silence, from among the trees!' and guesses their source.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "According to critic James Benziger, what progression of sound defines 'Tintern Abbey'?",
+      "options": [
+        "From bells to birdsong to roaring wind",
+        "From laughter to weeping to prayer",
+        "From silence to thunder to music",
+        "From city 'din' to 'soft inland murmur' to 'quiet of the sky'"
+      ],
+      "answer": 3,
+      "explain": "Benziger highlights the poem's gradual ascent from urban noise to cosmic stillness.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "In Stanza 2, what is 'that best portion of a good man's life'?",
+      "options": [
+        "His little, nameless, unremembered acts of kindness and love",
+        "His scholarly books and fame",
+        "His lonely retreats in a cave",
+        "His grand heroic deeds in war"
+      ],
+      "answer": 0,
+      "explain": "Lines 33–35 praise small, everyday acts of kindness inspired by Nature's memory.",
+      "topic": "Tintern Abbey",
+      "level": "medium"
+    },
+    {
+      "q": "What happens in the 'serene and blessed mood' of Stanza 2?",
+      "options": [
+        "The speaker runs like a deer",
+        "The body is 'laid asleep' and we 'become a living soul'",
+        "The speaker falls into a nightmare",
+        "The speaker forgets his sister"
+      ],
+      "answer": 1,
+      "explain": "Bodily breath and blood seem suspended so we 'see into the life of things'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "What does 'corporeal frame' mean in 'Tintern Abbey' line 43?",
+      "options": [
+        "A wooden picture frame",
+        "A church building",
+        "The physical human body",
+        "A political constitution"
+      ],
+      "answer": 2,
+      "explain": "'Corporeal' means relating to the physical body, contrasted with the spiritual 'living soul'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "Which line in Stanza 3 shows Wordsworth's momentary doubt about his mystical trance?",
+      "options": [
+        "We are laid asleep",
+        "Nature never did betray",
+        "Five years have past",
+        "If this / Be but a vain belief"
+      ],
+      "answer": 3,
+      "explain": "He admits his 'blessed mood' might be an empty ('vain') belief, yet still thanks the River Wye.",
+      "topic": "Tintern Abbey",
+      "level": "medium"
+    },
+    {
+      "q": "What does 'sylvan' mean in 'O sylvan Wye!'?",
+      "options": [
+        "Wooded / belonging to woods and trees",
+        "Silver-coloured",
+        "Dangerous and flooded",
+        "Sacred to Apollo"
+      ],
+      "answer": 0,
+      "explain": "'Sylvan' refers to forests and trees, fitting 'thou wanderer thro' the woods'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "In Stanza 4, what metaphor does Wordsworth use for how today's visit will help him later?",
+      "options": [
+        "A sword against enemies",
+        "Life and food for future years",
+        "A map across the ocean",
+        "Gold in a locked chest"
+      ],
+      "answer": 1,
+      "explain": "Lines 64–65 call the present moment 'life and food / For future years'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "In 1793 (Stage 2), Wordsworth says he bounded over the mountains like a what?",
+      "options": [
+        "An eagle",
+        "A lion",
+        "A roe (deer)",
+        "A storm cloud"
+      ],
+      "answer": 2,
+      "explain": "Lines 67–68: 'when like a roe / I bounded o'er the mountains'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "Which exact phrase does Wordsworth use for his boyhood's physical energy in 'Tintern Abbey'?",
+      "options": [
+        "Glad animal moments",
+        "Thoughtless infant steps",
+        "Wild childish games",
+        "Glad animal movements"
+      ],
+      "answer": 3,
+      "explain": "Line 74 reads 'glad animal movements' (note: SOL notes accidentally print 'moments' once).",
+      "topic": "Tintern Abbey",
+      "level": "medium"
+    },
+    {
+      "q": "In 1793, what 'Haunted me like a passion'?",
+      "options": [
+        "The sounding cataract (waterfall)",
+        "The city of London",
+        "The voice of Milton",
+        "The ruined abbey"
+      ],
+      "answer": 0,
+      "explain": "Line 76: 'The sounding cataract / Haunted me like a passion'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "What are 'aching joys' and 'dizzy raptures' an example of?",
+      "options": [
+        "Allusion",
+        "Oxymoron",
+        "Synecdoche",
+        "Simile"
+      ],
+      "answer": 1,
+      "explain": "They pair opposite ideas ('aching' + 'joys') to show how intense and exhausting youthful passion was.",
+      "topic": "Devices",
+      "level": "medium"
+    },
+    {
+      "q": "Which phrase in Stanza 4 reveals Wordsworth's hesitation about whether maturity truly compensates for lost youth?",
+      "options": [
+        "I shout with joy",
+        "I prove beyond doubt",
+        "I would believe",
+        "I know for sure"
+      ],
+      "answer": 2,
+      "explain": "Albert Gérard notes that 'I would believe' (line 87) signals 'sad perplexity' rather than total certainty.",
+      "topic": "Tintern Abbey",
+      "level": "hard"
+    },
+    {
+      "q": "What does 'The still, sad music of humanity' mean?",
+      "options": [
+        "Angry revolutionary songs",
+        "Birds singing at sunset",
+        "Church choir music in London",
+        "A quiet, humbling awareness of shared human suffering"
+      ],
+      "answer": 3,
+      "explain": "It is 'nor harsh nor grating', yet strong enough 'to chasten and subdue' the mature poet.",
+      "topic": "Tintern Abbey",
+      "level": "medium"
+    },
+    {
+      "q": "Which belief is expressed in 'a sense sublime / Of something far more deeply interfused... And rolls through all things'?",
+      "options": [
+        "Pantheism (a divine spirit living inside all of Nature and human minds)",
+        "Deism (a distant clockmaker God)",
+        "Strict Calvinism",
+        "Atheism"
+      ],
+      "answer": 0,
+      "explain": "The spirit dwells in suns, oceans, air, sky, and 'in the mind of man'.",
+      "topic": "Themes",
+      "level": "medium"
+    },
+    {
+      "q": "Complete the famous line on perception in 'Tintern Abbey': 'both what they half create, / And what...'",
+      "options": [
+        "imagine",
+        "perceive",
+        "forget",
+        "destroy"
+      ],
+      "answer": 1,
+      "explain": "Lines 106–107: 'both what they half create, / And what perceive'—showing mind and Nature co-operate.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "In lines 109–111, Wordsworth calls Nature the anchor, nurse, guide, guardian, and what of his moral being?",
+      "options": [
+        "Judge",
+        "King",
+        "Soul",
+        "Mirror"
+      ],
+      "answer": 2,
+      "explain": "'The anchor of my purest thoughts, the nurse, / The guide, the guardian of my heart, and soul / Of all my moral being.'",
+      "topic": "Tintern Abbey",
+      "level": "medium"
+    },
+    {
+      "q": "Why does Wordsworth look at Dorothy's 'wild eyes' in Stanza 5?",
+      "options": [
+        "She is blind to the landscape",
+        "He thinks she is afraid of the dark",
+        "He is angry at her for talking",
+        "He sees his own passionate younger self reflected in her"
+      ],
+      "answer": 3,
+      "explain": "He catches 'the language of my former heart' and 'what I was once' in her eyes.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "What architectural metaphor does Wordsworth use for Dorothy's future mind?",
+      "options": [
+        "A mansion for all lovely forms",
+        "A prison-house of stone",
+        "A ruined gothic abbey",
+        "A lighthouse on a cliff"
+      ],
+      "answer": 0,
+      "explain": "Lines 139–140: 'when thy mind / Shall be a mansion for all lovely forms'.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "How does 'Tintern Abbey' end?",
+      "options": [
+        "With Wordsworth entering the ruined church",
+        "With the landscape becoming 'More dear, both for themselves and for thy sake!'",
+        "With a warning about Napoleon",
+        "With Dorothy walking away alone"
+      ],
+      "answer": 1,
+      "explain": "The final line unites love of Nature with human love for Dorothy.",
+      "topic": "Tintern Abbey",
+      "level": "easy"
+    },
+    {
+      "q": "Which critic coined the term 'Greater Romantic Lyric' for poems like 'Tintern Abbey'?",
+      "options": [
+        "Cleanth Brooks",
+        "T.S. Eliot",
+        "M.H. Abrams",
+        "F.R. Leavis"
+      ],
+      "answer": 2,
+      "explain": "M.H. Abrams defined the Greater Romantic Lyric as moving from outer scene to inner meditation and back.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "Which New Historicist critic argued that Wordsworth ignores real poverty around Tintern Abbey in 1798?",
+      "options": [
+        "James Benziger",
+        "Albert Gérard",
+        "S.T. Coleridge",
+        "Marjorie Levinson"
+      ],
+      "answer": 3,
+      "explain": "Marjorie Levinson noted that Tintern Abbey was actually surrounded by ironworks and beggars.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "When was 'London, 1802' written and when was it published?",
+      "options": [
+        "Written in 1802, published in 1807",
+        "Written in 1818, published in 1820",
+        "Written in 1793, published in 1800",
+        "Written in 1798, published in 1798"
+      ],
+      "answer": 0,
+      "explain": "Composed in September 1802 after visiting France; published in Poems, in Two Volumes (1807).",
+      "topic": "London, 1802",
+      "level": "medium"
+    },
+    {
+      "q": "What poetic form is 'London, 1802'?",
+      "options": [
+        "Ballad",
+        "Petrarchan (Italian) sonnet",
+        "Shakespearean sonnet",
+        "Blank verse ode"
+      ],
+      "answer": 1,
+      "explain": "14 lines of iambic pentameter divided into an 8-line octave and 6-line sestet (ABBAABBA CDDECE).",
+      "topic": "London, 1802",
+      "level": "easy"
+    },
+    {
+      "q": "Who is addressed in the opening line of 'London, 1802'?",
+      "options": [
+        "William Shakespeare",
+        "Oliver Cromwell",
+        "John Milton",
+        "William Blake"
+      ],
+      "answer": 2,
+      "explain": "'Milton! thou shouldst be living at this hour:'",
+      "topic": "London, 1802",
+      "level": "easy"
+    },
+    {
+      "q": "What metaphor describes England's moral condition in 'London, 1802'?",
+      "options": [
+        "A roaring furnace",
+        "A barren desert",
+        "A sinking ship",
+        "A fen of stagnant waters"
+      ],
+      "answer": 3,
+      "explain": "A 'fen' is a marshy swamp—symbolizing moral inertia and lack of progress.",
+      "topic": "London, 1802",
+      "level": "easy"
+    },
+    {
+      "q": "In 'London, 1802', 'altar, sword, and pen' are examples of which figure of speech?",
+      "options": [
+        "Synecdoche (or metonymy)",
+        "Oxymoron",
+        "Hyperbole",
+        "Onomatopoeia"
+      ],
+      "answer": 0,
+      "explain": "Parts stand for wholes: altar = Church, sword = military, pen = writers/arts.",
+      "topic": "Devices",
+      "level": "medium"
+    },
+    {
+      "q": "What does 'bower' refer to in 'the heroic wealth of hall and bower'?",
+      "options": [
+        "A pirate ship",
+        "A lady's private retreat/chamber, symbolizing chivalry",
+        "A London factory",
+        "A farmer's wooden plough"
+      ],
+      "answer": 1,
+      "explain": "SOL notes explain 'hall and bower' as aristocratic estates and chivalry in decline.",
+      "topic": "London, 1802",
+      "level": "hard"
+    },
+    {
+      "q": "What does 'dower' mean in 'forfeited their ancient English dower'?",
+      "options": [
+        "A military defeat",
+        "A medieval tax",
+        "An inheritance or birthright (like a dowry)",
+        "A heavy storm"
+      ],
+      "answer": 2,
+      "explain": "England has thrown away its inherited gift of 'inward happiness'.",
+      "topic": "London, 1802",
+      "level": "medium"
+    },
+    {
+      "q": "Which four qualities does Wordsworth beg Milton to give back to England in line 8?",
+      "options": [
+        "Wealth, empire, gold, ships",
+        "Reason, science, logic, trade",
+        "Peace, silence, sleep, dreams",
+        "Manners, virtue, freedom, power"
+      ],
+      "answer": 3,
+      "explain": "Line 8: 'And give us manners, virtue, freedom, power.'",
+      "topic": "London, 1802",
+      "level": "medium"
+    },
+    {
+      "q": "In the sestet of 'London, 1802', Milton's soul and voice are compared to what?",
+      "options": [
+        "A Star and the sea",
+        "A mountain and a waterfall",
+        "A lion and thunder",
+        "A rose and a nightingale"
+      ],
+      "answer": 0,
+      "explain": "'Thy soul was like a Star, and dwelt apart: / Thou hadst a voice whose sound was like the sea:'",
+      "topic": "London, 1802",
+      "level": "easy"
+    },
+    {
+      "q": "What paradox appears in the final two lines of 'London, 1802'?",
+      "options": [
+        "Milton was blind yet painted landscapes",
+        "Though majestic and free, Milton cheerfully did 'the lowliest duties'",
+        "Milton hated England yet loved London",
+        "Milton was rich yet lived in a cave"
+      ],
+      "answer": 1,
+      "explain": "True greatness pairs lofty moral purity with humble everyday service.",
+      "topic": "London, 1802",
+      "level": "medium"
+    },
+    {
+      "q": "What is the rhyme scheme of the octave of 'London, 1802'?",
+      "options": [
+        "AABBCCDD",
+        "ABABCDCDEFEFGG",
+        "ABBAABBA",
+        "ABCBDEFE"
+      ],
+      "answer": 2,
+      "explain": "Standard Petrarchan octave: hour/fen/pen/bower/dower/men/again/power.",
+      "topic": "London, 1802",
+      "level": "medium"
+    },
+    {
+      "q": "Where does 'Our birth is but a sleep and a forgetting' come from?",
+      "options": [
+        "The Prelude (Book I)",
+        "London, 1802",
+        "Tintern Abbey (Stanza 4)",
+        "Ode: Intimations of Immortality (Stanza V)"
+      ],
+      "answer": 3,
+      "explain": "Asked as an RTC in PYQ III Paper 2 (Q1b)!",
+      "topic": "Immortality Ode",
+      "level": "easy"
+    },
+    {
+      "q": "Which philosopher's idea of pre-existence inspired Stanza V of the 'Immortality Ode'?",
+      "options": [
+        "Plato",
+        "Aristotle",
+        "John Locke",
+        "William Godwin"
+      ],
+      "answer": 0,
+      "explain": "Plato's theory of anamnesis suggests the soul knew a higher realm before birth.",
+      "topic": "Immortality Ode",
+      "level": "medium"
+    },
+    {
+      "q": "In Stanza V of the 'Immortality Ode', what do we come 'trailing' from God?",
+      "options": [
+        "Drops of rain",
+        "Clouds of glory",
+        "Chains of iron",
+        "Ashes and sparks"
+      ],
+      "answer": 1,
+      "explain": "Line 7: 'But trailing clouds of glory do we come / From God, who is our home:'",
+      "topic": "Immortality Ode",
+      "level": "easy"
+    },
+    {
+      "q": "What begins to close upon the growing Boy in Stanza V of the 'Immortality Ode'?",
+      "options": [
+        "Gates of paradise",
+        "Walls of Tintern Abbey",
+        "Shades of the prison-house",
+        "Mists of the Wye"
+      ],
+      "answer": 2,
+      "explain": "'Shades of the prison-house begin to close / Upon the growing Boy'—symbolizing adult routine and custom.",
+      "topic": "Immortality Ode",
+      "level": "easy"
+    },
+    {
+      "q": "Into what does the 'vision splendid' fade for the grown Man in Stanza V?",
+      "options": [
+        "The darkness of the sea",
+        "The fire of the hearth",
+        "The quiet of the sky",
+        "The light of common day"
+      ],
+      "answer": 3,
+      "explain": "Line 19: 'And fade into the light of common day.'",
+      "topic": "Immortality Ode",
+      "level": "easy"
+    },
+    {
+      "q": "In the Preface to Lyrical Ballads, how does Wordsworth define a poet?",
+      "options": [
+        "A man speaking to men",
+        "A mimic of Greek classics",
+        "A solitary prophet in a tower",
+        "An unacknowledged legislator"
+      ],
+      "answer": 0,
+      "explain": "He rejected artificial poetic diction in favour of real human speech.",
+      "topic": "Wordsworth's Theory",
+      "level": "easy"
+    },
+    {
+      "q": "What is Wordsworth's famous formula for how poetry originates?",
+      "options": [
+        "Pure reason without feeling",
+        "Emotion recollected in tranquillity",
+        "Strict imitation of Pope",
+        "Automatic writing in sleep"
+      ],
+      "answer": 1,
+      "explain": "You feel deeply, calm down, remember the emotion, and compose.",
+      "topic": "Wordsworth's Theory",
+      "level": "easy"
+    },
+    {
+      "q": "Which political event in 1793–94 caused Wordsworth deep anguish and disillusionment?",
+      "options": [
+        "The Glorious Revolution of 1688",
+        "The Crimean War",
+        "The Reign of Terror in the French Revolution (and war with France)",
+        "The American Revolution"
+      ],
+      "answer": 2,
+      "explain": "Wordsworth loved the 1789 Revolution, so the Terror and Britain's war with France shattered him.",
+      "topic": "Biography",
+      "level": "medium"
+    },
+    {
+      "q": "Whose cold rationalist philosophy did Wordsworth briefly follow before Dorothy rescued him in 1795?",
+      "options": [
+        "Edmund Burke",
+        "Thomas Paine",
+        "Jean-Jacques Rousseau",
+        "William Godwin"
+      ],
+      "answer": 3,
+      "explain": "Godwin's Political Justice relied on pure reason, leaving Wordsworth emotionally barren.",
+      "topic": "Biography",
+      "level": "hard"
+    },
+    {
+      "q": "Which line in Coleridge's 'Dejection: An Ode' directly disagrees with Wordsworth's view of Nature?",
+      "options": [
+        "O Lady! we receive but what we give, / And in our life alone does Nature live",
+        "A damsel with a dulcimer",
+        "Water, water, every where",
+        "Five years have past"
+      ],
+      "answer": 0,
+      "explain": "Coleridge argues Nature has no life of its own; Wordsworth says Nature actively heals and 'half creates' with us.",
+      "topic": "Cross-Course",
+      "level": "hard"
+    },
+    {
+      "q": "Which PYQ misquotes 'dizzy raptures' in 'Tintern Abbey' as 'dizzying raptures'?",
+      "options": [
+        "PYQ I (Q1b)",
+        "PYQ III Paper 1 (Q1a)",
+        "PYQ III Paper 2 (Q1b)",
+        "PYQ II Paper 2 (Q1b)"
+      ],
+      "answer": 1,
+      "explain": "Watch out for this exam paper typo—always write 'dizzy raptures'!",
+      "topic": "Exam Traps",
+      "level": "hard"
+    },
+    {
+      "q": "What is the 'I-thou' relationship mentioned in the SOL notes on 'Tintern Abbey'?",
+      "options": [
+        "A debate between rich and poor",
+        "A grammatical rule in Latin",
+        "Treating Nature as a living person/partner rather than a dead object",
+        "A quarrel between Wordsworth and Coleridge"
+      ],
+      "answer": 2,
+      "explain": "Seen when Wordsworth addresses 'O sylvan Wye!' as a living friend.",
+      "topic": "SOL Notes",
+      "level": "medium"
+    },
+    {
+      "q": "Why did Wordsworth choose 'humble and rustic life' in Lyrical Ballads?",
+      "options": [
+        "Because city people couldn't read",
+        "Because publishers paid more for farm stories",
+        "Because rustic people never felt sadness",
+        "Because essential human passions are purer and closer to permanent Nature"
+      ],
+      "answer": 3,
+      "explain": "From the Preface to Lyrical Ballads, cited in SOL notes.",
+      "topic": "Wordsworth's Theory",
+      "level": "medium"
+    },
+    {
+      "q": "In 'Tintern Abbey', what does 'greetings where no kindness is' criticize?",
+      "options": [
+        "Fake, cold politeness in city/social life",
+        "Silent hermits in caves",
+        "Dorothy's quietness",
+        "River travellers"
+      ],
+      "answer": 0,
+      "explain": "Part of Stanza 5's list of social evils that Nature's faith helps us resist.",
+      "topic": "Tintern Abbey",
+      "level": "medium"
+    },
+    {
+      "q": "How does 'London, 1802' differ in tone from 'Tintern Abbey'?",
+      "options": [
+        "'London, 1802' is comic; 'Tintern Abbey' is tragic",
+        "'London, 1802' is public, urgent, and civic; 'Tintern Abbey' is private, meditative, and healing",
+        "'London, 1802' is a long epic; 'Tintern Abbey' is a haiku",
+        "Both are identical in form and mood"
+      ],
+      "answer": 1,
+      "explain": "SOL notes contrast Tintern Abbey's restorative nature with London's call for moral reform.",
+      "topic": "Comparison",
+      "level": "medium"
+    },
+    {
+      "q": "Which personal tragedy in 1805 darkened Wordsworth's later poetry?",
+      "options": [
+        "The death of his sister Dorothy",
+        "A fire at Tintern Abbey",
+        "The drowning of his brother John at sea",
+        "His exile to America"
+      ],
+      "answer": 2,
+      "explain": "John Wordsworth's death at sea in 1805 deeply shook William's spontaneous joy.",
+      "topic": "Biography",
+      "level": "hard"
+    },
+    {
+      "q": "In 'Tintern Abbey', why does Wordsworth say his 1793 self was 'more like a man / Flying from something that he dreads'?",
+      "options": [
+        "He was running away from Dorothy",
+        "He was chased by wild animals",
+        "He hated the River Wye",
+        "His youthful love of Nature was partly an escape from inner turmoil and revolutionary shock"
+      ],
+      "answer": 3,
+      "explain": "SOL notes link 1793 to his emotional turmoil over the French Revolution and war.",
+      "topic": "Tintern Abbey",
+      "level": "hard"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Wordsworth's dates & Great Decade",
+      "back": "Born 1770, died 1850. His 'Great Decade' was 1798–1808 (Lyrical Ballads, Tintern Abbey, London 1802, Immortality Ode, The Prelude).",
+      "type": "basic"
+    },
+    {
+      "front": "Publication of 'Tintern Abbey'",
+      "back": "Written July 13, 1798; published as the last poem in Lyrical Ballads (1798).",
+      "type": "basic"
+    },
+    {
+      "front": "Form of 'Tintern Abbey'",
+      "back": "159 lines of blank verse (unrhymed iambic pentameter) in 5 verse paragraphs; Greater Romantic Lyric.",
+      "type": "basic"
+    },
+    {
+      "front": "Form & rhyme of 'London, 1802'",
+      "back": "14-line Petrarchan sonnet (Octave + Sestet) in iambic pentameter; rhyme scheme ABBAABBA CDDECE. Published 1807.",
+      "type": "basic"
+    },
+    {
+      "front": "Wordsworth's definition of poetry (Preface to Lyrical Ballads)",
+      "back": "'The spontaneous overflow of powerful feelings' taking its origin from 'emotion recollected in tranquillity'.",
+      "type": "basic"
+    },
+    {
+      "front": "Wordsworth's definition of a poet",
+      "back": "'A man speaking to men'—using everyday language rather than artificial 18th-century poetic diction.",
+      "type": "basic"
+    },
+    {
+      "front": "The 5-year gap in 'Tintern Abbey'",
+      "back": "1793 (first visit, aged 23, turbulent French Revolution period) to 1798 (second visit, aged 28, with Dorothy).",
+      "type": "basic"
+    },
+    {
+      "front": "Does 'Tintern Abbey' describe the ruined church?",
+      "back": "No! Wordsworth stands a few miles upriver; the abbey building never appears in the poem.",
+      "type": "basic"
+    },
+    {
+      "front": "3 Stages of Nature-love in 'Tintern Abbey'",
+      "back": "(1) Boyhood: 'glad animal movements'. (2) Youth (1793): sensuous 'appetite' ('sounding cataract'). (3) Maturity (1798): 'still, sad music of humanity' + 'sense sublime'.",
+      "type": "theme"
+    },
+    {
+      "front": "Memory trick for the 3 Stages",
+      "back": "Puppy (boyhood play) -> Crush (youthful obsession) -> Soulmate (mature empathy & spiritual unity).",
+      "type": "theme"
+    },
+    {
+      "front": "3 Gifts of Memory in Stanza 2",
+      "back": "(1) 'Tranquil restoration' (body/mind). (2) 'Little, nameless, unremembered, acts of kindness'. (3) 'Blessed mood' ('see into the life of things').",
+      "type": "theme"
+    },
+    {
+      "front": "What does 'corporeal frame' mean?",
+      "back": "The physical body, which seems 'laid asleep' during the 'serene and blessed mood' so we become a 'living soul'.",
+      "type": "basic"
+    },
+    {
+      "front": "What does 'sylvan' mean in 'O sylvan Wye!'?",
+      "back": "Wooded / surrounded by trees. Wordsworth personifies the river via apostrophe.",
+      "type": "basic"
+    },
+    {
+      "front": "5 Synecdoches in 'London, 1802'",
+      "back": "A-S-P-F-H: Altar (Church), Sword (army), Pen (writers), Fireside (home), Hall & bower (nobility/chivalry).",
+      "type": "basic"
+    },
+    {
+      "front": "What does 'fen of stagnant waters' mean?",
+      "back": "A motionless, rotting swamp—Wordsworth's metaphor for England's moral paralysis in 1802.",
+      "type": "line"
+    },
+    {
+      "front": "What does 'dower' mean in 'London, 1802'?",
+      "back": "An inheritance or birthright (like a dowry) of 'inward happiness' that England threw away.",
+      "type": "basic"
+    },
+    {
+      "front": "4 Virtues begged from Milton in line 8",
+      "back": "'Manners, virtue, freedom, power.'",
+      "type": "line"
+    },
+    {
+      "front": "3 Nature similes for Milton in 'London, 1802'",
+      "back": "Soul = 'like a Star' (dwelt apart); Voice = 'like the sea'; Pure as 'the naked heavens'.",
+      "type": "line"
+    },
+    {
+      "front": "Final paradox of 'London, 1802'",
+      "back": "Though majestic and star-like, Milton walked 'life's common way' and took on 'the lowliest duties'.",
+      "type": "theme"
+    },
+    {
+      "front": "'Five years have past; five summers, with the length / Of five long winters!'",
+      "back": "Tintern Abbey, lines 1–2. 'Long winters!' shows the pain of his 5-year urban exile.",
+      "type": "line"
+    },
+    {
+      "front": "'and wreaths of smoke / Sent up, in silence, from among the trees!'",
+      "back": "Tintern Abbey, lines 17–18. Contrasts silent rural smoke with noisy industrial smoke; hints at vagrants or a Hermit.",
+      "type": "line"
+    },
+    {
+      "front": "'As is a landscape to a blind man's eye'",
+      "back": "Tintern Abbey, line 24. Simile proving he never forgot the Wye's 'beauteous forms' during his absence.",
+      "type": "line"
+    },
+    {
+      "front": "'His little, nameless, unremembered, acts / Of kindness and of love.'",
+      "back": "Tintern Abbey, lines 34–35. Nature's memory quietly makes us kinder to others in daily life.",
+      "type": "line"
+    },
+    {
+      "front": "'we are laid asleep / In body, and become a living soul... We see into the life of things.'",
+      "back": "Tintern Abbey, lines 45–49. Mystical trance in Stanza 2 ('serene and blessed mood').",
+      "type": "line"
+    },
+    {
+      "front": "'If this / Be but a vain belief'",
+      "back": "Tintern Abbey, lines 49–50. Honest self-doubt about his mystical trance before thanking the Wye.",
+      "type": "line"
+    },
+    {
+      "front": "'when the fretful stir / Unprofitable, and the fever of the world'",
+      "back": "Tintern Abbey, lines 52–53. Wordy, stressful city life that the River Wye's memory cures.",
+      "type": "line"
+    },
+    {
+      "front": "'And somewhat of a sad perplexity'",
+      "back": "Tintern Abbey, line 60. Mixed grief and confusion as he compares his present self to 1793.",
+      "type": "line"
+    },
+    {
+      "front": "'That in this moment there is life and food / For future years.'",
+      "back": "Tintern Abbey, lines 64–65. Memory as mental nourishment stored for future hard times.",
+      "type": "line"
+    },
+    {
+      "front": "'The sounding cataract / Haunted me like a passion'",
+      "back": "Tintern Abbey, lines 76–77. Stage 2 (1793): waterfalls obsessed him physically without deep thought.",
+      "type": "line"
+    },
+    {
+      "front": "'That time is past, / And all its aching joys are now no more, / And all its dizzy raptures.'",
+      "back": "Tintern Abbey, lines 83–85 (ASKED TWICE IN PYQs!). Note: PYQ III misquotes 'dizzy' as 'dizzying'.",
+      "type": "line"
+    },
+    {
+      "front": "'other gifts / Have followed; for such loss, I would believe, / Abundant recompense.'",
+      "back": "Tintern Abbey, lines 86–88. 'I would believe' shows tentative hope rather than arrogant certainty.",
+      "type": "line"
+    },
+    {
+      "front": "'hearing oftentimes / The still, sad music of humanity'",
+      "back": "Tintern Abbey, lines 90–91. Oxymoron for mature empathy with human suffering that humbles the ego.",
+      "type": "line"
+    },
+    {
+      "front": "'a sense sublime / Of something far more deeply interfused... And rolls through all things.'",
+      "back": "Tintern Abbey, lines 95–102. Wordsworth's pantheism: one living spirit in Nature and 'the mind of man'.",
+      "type": "line"
+    },
+    {
+      "front": "'both what they half create, / And what perceive'",
+      "back": "Tintern Abbey, lines 106–107. Eye and ear are active co-creators with Nature, not passive cameras.",
+      "type": "line"
+    },
+    {
+      "front": "'The anchor of my purest thoughts, the nurse, / The guide, the guardian of my heart, and soul / Of all my moral being.'",
+      "back": "Tintern Abbey, lines 109–111. Four metaphors crowning Nature as moral teacher.",
+      "type": "line"
+    },
+    {
+      "front": "'Knowing that Nature never did betray / The heart that loved her'",
+      "back": "Tintern Abbey, lines 122–123. Spoken to Dorothy; reassures them both of Nature's faithfulness.",
+      "type": "line"
+    },
+    {
+      "front": "'Nor greetings where no kindness is, nor all / The dreary intercourse of daily life'",
+      "back": "Tintern Abbey, lines 130–131. Critique of fake urban politeness; Nature shields 'our cheerful faith'.",
+      "type": "line"
+    },
+    {
+      "front": "'when thy mind / Shall be a mansion for all lovely forms'",
+      "back": "Tintern Abbey, lines 139–140. Architectural metaphor for Dorothy's future storehouse of healing memories.",
+      "type": "line"
+    },
+    {
+      "front": "'That on the banks of this delightful stream / We stood together... With warmer love—oh! with far deeper zeal / Of holier love.'",
+      "back": "Tintern Abbey, lines 150–155 (ASKED IN PYQ III Paper 3!). Fuses Nature-worship with sisterly love.",
+      "type": "line"
+    },
+    {
+      "front": "'More dear, both for themselves and for thy sake!'",
+      "back": "Tintern Abbey, line 159 (final line). The cliffs and woods mean twice as much because Dorothy is there.",
+      "type": "line"
+    },
+    {
+      "front": "'Our birth is but a sleep and a forgetting'",
+      "back": "Immortality Ode, Stanza V, line 1 (ASKED IN PYQ III Paper 2!). Platonic idea that the soul existed with God before birth.",
+      "type": "line"
+    },
+    {
+      "front": "'trailing clouds of glory do we come / From God, who is our home'",
+      "back": "Immortality Ode, Stanza V, lines 7–8. Infants carry heavenly radiance into the world.",
+      "type": "line"
+    },
+    {
+      "front": "'Shades of the prison-house begin to close / Upon the growing Boy'",
+      "back": "Immortality Ode, Stanza V, lines 10–11. Worldly rules and education slowly dim childhood's vision.",
+      "type": "line"
+    },
+    {
+      "front": "'And fade into the light of common day.'",
+      "back": "Immortality Ode, Stanza V, line 19. Adulthood's dull routine replaces the 'vision splendid'.",
+      "type": "line"
+    },
+    {
+      "front": "Albert Gérard on 'Tintern Abbey'",
+      "back": "Highlights Wordsworth's 'sad perplexity': torn between clear loss (youth) and hesitant gain ('I would believe', 'vain belief').",
+      "type": "critic"
+    },
+    {
+      "front": "James Benziger on 'Tintern Abbey'",
+      "back": "Traces the poem's progression from city 'din' to 'soft inland murmur' to 'quiet of the sky'.",
+      "type": "critic"
+    },
+    {
+      "front": "M.H. Abrams on 'Tintern Abbey'",
+      "back": "Calls it a 'Greater Romantic Lyric': starts in a real landscape, moves into memory/crisis, returns resolved.",
+      "type": "critic"
+    },
+    {
+      "front": "Marjorie Levinson (New Historicism) on 'Tintern Abbey'",
+      "back": "Argues Wordsworth erases real 1798 poverty, beggars, and industry around the Wye to build a mental sanctuary.",
+      "type": "critic"
+    },
+    {
+      "front": "S.T. Coleridge's Biographia Literaria on Wordsworth",
+      "back": "Says Wordsworth aimed to awaken the mind from 'the lethargy of custom' by finding wonder in everyday life.",
+      "type": "critic"
+    },
+    {
+      "front": "Wordsworth vs. Coleridge on Nature",
+      "back": "Wordsworth: Nature heals and co-creates ('half create'). Coleridge ('Dejection'): 'we receive but what we give'—mind projects everything.",
+      "type": "theme"
+    },
+    {
+      "front": "Why was Dorothy Wordsworth so important in 1795–98?",
+      "back": "After his 1793–94 French Revolution trauma and Godwinian depression, Dorothy helped him reconnect with Nature and joy.",
+      "type": "basic"
+    },
+    {
+      "front": "What does 'I-thou' relationship mean in SOL notes?",
+      "back": "Treating Nature as a living, responsive person (e.g., 'O sylvan Wye!') rather than a dead object.",
+      "type": "theme"
+    },
+    {
+      "front": "SOL vs. Canonical Text typo #1",
+      "back": "SOL notes say 'glad animal moments' (once); actual poem says 'glad animal movements' (line 74).",
+      "type": "basic"
+    },
+    {
+      "front": "SOL vs. Canonical Text typo #2",
+      "back": "SOL poem text has 'Hunted me like a passion'; actual poem says 'Haunted me like a passion' (line 77).",
+      "type": "basic"
+    },
+    {
+      "front": "PYQ III Paper 1 misquote alert",
+      "back": "PYQ III Paper 1 prints 'dizzying raptures'—the real text in 'Tintern Abbey' (line 85) is 'dizzy raptures'.",
+      "type": "basic"
+    }
+  ]
+}
