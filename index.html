@@ -3,57 +3,71 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Romantic Literature (DSC-7) — Interactive Exam Course</title>
+  <title>Romantic Literature (DSC-7) · Interactive Exam Course</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f6f2e9;
-      --bg-elevated: #fdfbf6;
-      --bg-subtle: #ebe4d5;
-      --forest: #1b3b2b;
-      --forest-mid: #27533d;
-      --forest-light: #356d50;
-      --accent: #d9531e;
-      --accent-hover: #b84214;
-      --accent-soft: rgba(217, 83, 30, 0.13);
-      --gold: #c98a12;
-      --gold-soft: rgba(201, 138, 18, 0.16);
-      --green: #2c7a4b;
-      --green-soft: rgba(44, 122, 75, 0.14);
-      --red: #b92b27;
-      --red-soft: rgba(185, 43, 39, 0.13);
-      --ink: #1a241e;
-      --ink-muted: #526158;
-      --border: #d5ccb9;
-      --shadow: 0 4px 18px rgba(27, 59, 43, 0.08);
-      --radius: 14px;
-      --radius-sm: 9px;
-      --font-display: 'Fraunces', Georgia, serif;
+      --bg: #f3efe4;
+      --bg-elevated: #f3efe4;
+      --bg-subtle: #e5e0d0;
+      --forest: #274c3e;
+      --forest-mid: #3c6e58;
+      --forest-light: #6b9e78;
+      --sky: #d5e6e1;
+      --accent: #c95b3c;
+      --accent-hover: #ad472b;
+      --accent-soft: rgba(201, 91, 60, 0.13);
+      --gold: #d49a35;
+      --gold-soft: rgba(212, 154, 53, 0.16);
+      --green: #327a52;
+      --green-soft: rgba(50, 122, 82, 0.14);
+      --red: #b83a34;
+      --red-soft: rgba(184, 58, 52, 0.13);
+      --ink: #1e2823;
+      --ink-muted: #52635a;
+      --border: #d7d0be;
+      --shadow: 0 6px 24px rgba(39, 76, 62, 0.08);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font-display: 'Lora', Georgia, serif;
       --font-body: 'Atkinson Hyperlegible', system-ui, -apple-system, sans-serif;
+      --reader-size: 16.5px;
+    }
+
+    /* FIX3: dark mode card/panel contrast */
+    [data-theme="dark"] .panel,
+    [data-theme="dark"] .hero-card,
+    [data-theme="dark"] .mod-card,
+    [data-theme="dark"] .mixed-strip,
+    [data-theme="dark"] .goal-strip {
+      background: #243d2e;
+      border-color: rgba(255,255,255,0.07);
+      color: #e8dfc8;
     }
 
     [data-theme="dark"] {
-      --bg: #0e1a14;
-      --bg-elevated: #15261d;
-      --bg-subtle: #1d3327;
-      --forest: #12291e;
-      --forest-mid: #224a36;
-      --forest-light: #3c825e;
-      --accent: #ef6c35;
-      --accent-hover: #ff824d;
-      --accent-soft: rgba(239, 108, 53, 0.18);
-      --gold: #e6ab32;
-      --gold-soft: rgba(230, 171, 50, 0.18);
-      --green: #4fb377;
-      --green-soft: rgba(79, 179, 119, 0.18);
-      --red: #e35d59;
-      --red-soft: rgba(227, 93, 89, 0.18);
-      --ink: #efeae0;
-      --ink-muted: #a7b8ae;
-      --border: #2a4536;
-      --shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+      --bg: #121b17;
+      --bg-elevated: #1a2620;
+      --bg-subtle: #23332b;
+      --forest: #172b22;
+      --forest-mid: #2c5542;
+      --forest-light: #569977;
+      --sky: #1b2f28;
+      --accent: #e57a54;
+      --accent-hover: #f28e6b;
+      --accent-soft: rgba(229, 122, 84, 0.18);
+      --gold: #e8b85c;
+      --gold-soft: rgba(232, 184, 92, 0.18);
+      --green: #58b07e;
+      --green-soft: rgba(88, 176, 126, 0.18);
+      --red: #e0635d;
+      --red-soft: rgba(224, 99, 93, 0.18);
+      --ink: #f1ece0;
+      --ink-muted: #a3b5aa;
+      --border: #2c3f35;
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.38);
     }
 
     *, *::before, *::after {
@@ -66,8 +80,9 @@
       background: var(--bg);
       color: var(--ink);
       font-family: var(--font-body);
-      font-size: 16px;
-      line-height: 1.62;
+      font-size: var(--reader-size);
+      line-height: 1.72;
+      letter-spacing: 0.005em;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
@@ -357,6 +372,17 @@
     }
 
     .badge-orange { background: var(--accent-soft); color: var(--accent); }
+    /* warm-sand for 0%-mastery / neutral progress badges */
+    .badge-warm {
+      background: #e8e2d4;
+      color: #7a6a52;
+      border: 1px solid #c9bfa8;
+    }
+    [data-theme="dark"] .badge-warm {
+      background: #2e4a37;
+      color: #b8a98a;
+      border-color: #3f6050;
+    }
     .badge-gold { background: var(--gold-soft); color: var(--gold); }
     .badge-green { background: var(--green-soft); color: var(--green); }
     .badge-red { background: var(--red-soft); color: var(--red); }
@@ -641,10 +667,181 @@
       .container { padding: 12px 10px 56px; }
       .panel, .hero-card { padding: 13px; }
       .topbar { padding: 10px 12px; }
+      /* Horizontal scrollable pill tray on mobile */
+      .topbar-inner { flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding-bottom: 4px; }
+      .topbar-inner::-webkit-scrollbar { display: none; }
+      .topbar-stats { flex-wrap: nowrap; overflow-x: auto; gap: 6px; }
+      .topbar-stats::-webkit-scrollbar { display: none; }
+      .pill { white-space: nowrap; flex-shrink: 0; }
+      .brand { min-width: 120px; flex-shrink: 0; }
+    }
+
+    /* Cook Loop Focus & Ghibli Polish */
+    .read-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--forest-light), var(--gold), var(--accent));
+      z-index: 9999;
+      transition: width 0.1s linear;
+    }
+    .poem-box, .prose, .model-body, .qa-body {
+      max-width: 68ch;
+      line-height: 1.78;
+    }
+    .panel, .mod-card, .hero-card, .mixed-strip {
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+    }
+    .mod-card {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .mod-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--forest-light);
+    }
+    .focus-pill {
+      font-variant-numeric: tabular-nums;
+      gap: 6px;
+    }
+    .focus-pill.running {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+    .goal-strip {
+      margin-top: 1rem;
+      border-top: 1px solid rgba(39,76,62,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .goal-bar-wrap {
+      flex: 1;
+      min-width: 180px;
+      max-width: 320px;
+    }
+    .kbd-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      background: var(--bg-subtle);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    kbd {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.74rem;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+    }
+    body.zen-mode .topbar-stats > :not(#focusTimerBtn):not(#zenModeBtn):not(#themeToggleBtn) {
+      display: none;
+    }
+    body.zen-mode .container {
+      max-width: 780px;
+    }
+    body.zen-mode .hero-card,
+    body.zen-mode .goal-strip,
+    body.zen-mode .mixed-strip {
+      opacity: 0.25;
+      pointer-events: none;
+    }
+    body.zen-mode .panel {
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.14);
+    }
+
+    /* FIX5: Mobile trail waypoints */
+    .mobile-waypoints {
+      display: none;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 0.75rem 0;
+      list-style: none;
+      margin: 0;
+    }
+    .mobile-waypoints li {
+      display: flex; align-items: center; gap: 0.75rem;
+      background: rgba(39,76,62,0.08); border: 1px solid rgba(39,76,62,0.12);
+      border-radius: 10px; padding: 0.6rem 1rem; cursor: pointer;
+      transition: background 0.15s;
+    }
+    .mobile-waypoints li:hover { background: rgba(39,76,62,0.16); }
+    [data-theme="dark"] .mobile-waypoints li { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.08); }
+    .mobile-waypoints .stop-num {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--forest); color: #fff;
+      font-family: var(--font-display); font-weight: 700; font-size: 0.9rem;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .mobile-waypoints .stop-label { flex: 1; font-weight: 600; font-size: 0.95rem; }
+    .mobile-waypoints .stop-pct { font-size: 0.8rem; color: var(--gold); font-weight: 700; }
+    /* Extra padding so floating ring doesn't cover last waypoint */
+    @media (max-width: 640px) {
+      .hero-card { padding-bottom: 4rem; }
+    }
+    @media (max-width: 640px) {
+      .map-wrap { display: none; }
+      .mobile-waypoints { display: flex; }
+    }
+
+    /* FIX6: Floating Pomodoro ring */
+    .focus-ring {
+      position: fixed; bottom: 1.5rem; right: 1.5rem;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: var(--bg-elevated); border: none; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      box-shadow: 0 2px 14px rgba(0,0,0,0.18); z-index: 50;
+      transition: transform 0.15s ease; padding: 0; text-align: center;
+    }
+    .focus-ring:hover { transform: scale(1.1); }
+    .focus-ring svg { position: absolute; top: 0; left: 0; width: 56px; height: 56px; }
+    .focus-ring .ring-emoji { font-size: 1.1rem; z-index: 1; line-height: 1; }
+    .focus-ring .ring-label {
+      font-size: 0.52rem; font-weight: 700; letter-spacing: 0.02em;
+      color: var(--ink-muted); z-index: 1; line-height: 1; margin-top: 1px;
+    }
+    .focus-ring.running { box-shadow: 0 0 0 3px rgba(201,91,60,0.35), 0 2px 14px rgba(0,0,0,0.18); }
+    @media (max-width: 640px) {
+      /* On mobile, move ring to bottom-left so it doesn't overlap the waypoint list items */
+      .focus-ring { bottom: 0.75rem; left: 0.75rem; right: auto; width: 44px; height: 44px; }
+      .focus-ring svg { width: 44px; height: 44px; }
+      .focus-ring .ring-emoji { font-size: 1rem; }
+      .focus-ring .ring-label { font-size: 0.48rem; }
+    }
+
+    /* FIX7: kbd chip styling */
+    .kbd-hint kbd {
+      display: inline-block; padding: 1px 6px 2px;
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-bottom-width: 2px; border-radius: 4px;
+      font-family: inherit; font-size: 0.78rem; font-weight: 600;
+      color: var(--ink); line-height: 1.4;
+    }
+    [data-theme="dark"] .kbd-hint kbd {
+      background: #1a2620; border-color: rgba(255,255,255,0.18);
+      border-bottom-color: rgba(255,255,255,0.3); color: #e8dfc8;
     }
   </style>
 </head>
 <body>
+  <div class="read-progress" id="readProgressBar"></div>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand" id="brandHome" role="button" tabindex="0" aria-label="Go to Home">
@@ -661,6 +858,9 @@
           <span class="xp-bar-mini"><span id="xpBarFill" style="width:0%"></span></span>
         </div>
         <button class="pill pill-accent" id="weakSpotsBtn" type="button">Weak spots (0)</button>
+        <button class="pill focus-pill" id="focusTimerBtn" type="button" title="Click: start/pause 25m focus timer. Double-click: switch 25m Focus / 5m Tea Break">🍅 25:00</button>
+        <button class="pill" id="fontComfortBtn" type="button" title="Cycle comfortable reading text size">A+</button>
+        <button class="pill" id="zenModeBtn" type="button" title="Focus Mode (Shortcut: F)">Zen</button>
         <button class="pill" id="aiSettingsBtn" type="button" aria-label="AI Settings">⚙️</button>
         <button class="pill" id="themeToggleBtn" type="button" aria-label="Toggle dark mode">🌙</button>
       </div>
@@ -941,7 +1141,7 @@
         const copyBtn = document.getElementById('wsCopyBtn');
         if (copyBtn) {
           copyBtn.addEventListener('click', () => {
-            const text = active.map((w, i) => `${i + 1}. [${w.modId} / ${w.type}] ${w.label}${w.detail ? ' — ' + w.detail : ''}`).join('\n');
+            const text = active.map((w, i) => `${i + 1}. [${w.modId} / ${w.type}] ${w.label}${w.detail ? ' - ' + w.detail : ''}`).join('\n');
             navigator.clipboard?.writeText(text).then(() => toast('Weak spots copied!'));
           });
         }
@@ -1118,8 +1318,8 @@
                 stroke-linecap="round" transform="rotate(-90 ${pt.x} ${pt.y})" />
               <circle class="stop-core" cx="${pt.x}" cy="${pt.y}" r="18" fill="#fdfbf6" />
               <text x="${pt.x}" y="${pt.y + 5}" text-anchor="middle" fill="#1b3b2b" font-family="Fraunces, serif" font-weight="700" font-size="14">${m.stop}</text>
-              <text x="${pt.x}" y="${pt.y + 42}" text-anchor="middle" fill="#fdfbf6" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="12">${escHtml(m.shortTitle)}</text>
-              <text x="${pt.x}" y="${pt.y + 56}" text-anchor="middle" fill="#ffd166" font-family="Atkinson Hyperlegible, sans-serif" font-size="10">${pct}%</text>
+              <text x="${pt.x}" y="${pt.y + 42}" text-anchor="middle" fill="#fdfbf6" font-family="Atkinson Hyperlegible, sans-serif" font-weight="700" font-size="13" filter="url(#lblShadow)">${escHtml(m.shortTitle)}</text>
+              <text x="${pt.x}" y="${pt.y + 56}" text-anchor="middle" fill="#ffd166" font-family="Atkinson Hyperlegible, sans-serif" font-size="11" filter="url(#lblShadow)">${pct}%</text>
             </g>
           `;
         }).join('');
@@ -1127,15 +1327,15 @@
         const cardsHtml = MODULES.map(m => {
           const pct = computeMastery(m.id);
           const data = cache[m.id];
-          const qCount = data ? (data.quiz?.length || 0) : '—';
-          const fcCount = data ? (data.flashcards?.length || 0) : '—';
-          const pyqCount = data ? (data.pyqs?.length || 0) : '—';
+          const qCount = data ? (data.quiz?.length || 0) : '-';
+          const fcCount = data ? (data.flashcards?.length || 0) : '-';
+          const pyqCount = data ? (data.pyqs?.length || 0) : '-';
           return `
             <article class="mod-card">
               <div>
                 <div class="row-flex" style="justify-content:space-between;margin-bottom:8px;">
                   <span class="badge badge-orange">Stop ${m.stop} · ${escHtml(m.unit)}</span>
-                  <span class="badge">${pct}% mastery</span>
+                  <span class="badge badge-warm">${pct}% mastery</span>
                 </div>
                 <h3 style="margin-bottom:6px;font-size:1.15rem;">${escHtml(m.title)}</h3>
                 <p class="muted" style="margin:0 0 10px;">${escHtml(m.subtitle)}</p>
@@ -1158,18 +1358,41 @@
                 <h1>Your 7-Stop Romanticism Trail</h1>
                 <p class="hero-sub">Built from DU PYQs + SOL notes in plain English. Tap any stop to study, drill RTCs, and earn XP.</p>
               </div>
-              <span class="badge badge-gold">Exam: 8 Dec 2026 · 9:30 AM IST</span>
+              <span class="badge badge-gold" style="border-left:3px solid #d49a35;border-radius:4px 6px 6px 4px;padding-left:0.75rem;">📅 Exam: 8 Dec 2026 · 9:30 AM</span>
             </div>
             <div class="map-wrap">
               <svg class="map-svg" viewBox="0 0 950 220" aria-label="Course progress map">
-                <path d="M0 190 Q 220 120 460 175 T 950 155 L 950 220 L 0 220 Z" fill="rgba(0,0,0,0.16)" />
-                <circle cx="885" cy="42" r="18" fill="rgba(255, 224, 130, 0.25)" />
-                <path d="${pathD}" fill="none" stroke="rgba(253,251,246,0.38)" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round" />
+                <defs>
+                  <filter id="lblShadow" x="-20%" y="-40%" width="140%" height="180%"><feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="rgba(0,0,0,0.65)"/></filter>
+                  <linearGradient id="ghibliSky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#274c3e" />
+                    <stop offset="100%" stop-color="#3f7059" />
+                  </linearGradient>
+                </defs>
+                <rect width="950" height="220" rx="14" fill="url(#ghibliSky)" />
+                <!-- Soft Ghibli clouds -->
+                <path d="M90 48 Q115 30 145 40 Q168 28 188 44 Q205 46 205 58 L78 58 Q75 48 90 48 Z" fill="rgba(255,253,248,0.14)" />
+                <path d="M640 36 Q660 22 686 30 Q706 20 722 34 Q736 36 736 46 L628 46 Q626 36 640 36 Z" fill="rgba(255,253,248,0.11)" />
+                <!-- Distant misty ridge -->
+                <path d="M0 155 Q180 105 380 148 T760 132 T950 146 L950 220 L0 220 Z" fill="rgba(20,40,32,0.28)" />
+                <!-- Sunlit foreground meadow -->
+                <path d="M0 185 Q240 135 490 176 T950 160 L950 220 L0 220 Z" fill="rgba(107,158,120,0.28)" />
+                <!-- Crisp flat sun / moon -->
+                <circle cx="882" cy="44" r="18" fill="#f3d58d" opacity="0.88" />
+                <!-- Winding footpath -->
+                <path d="${pathD}" fill="none" stroke="rgba(255,253,248,0.45)" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round" />
                 ${stopNodes}
               </svg>
             </div>
+          <ol class="mobile-waypoints" aria-label="Course stops">
+            ${MODULES.map((m) => {
+              const pct = computeMastery(m.id);
+              return '<li data-open-mod="' + m.id + '"><div class="stop-num">' + m.stop + '</div><span class="stop-label">' + escHtml(m.shortTitle) + '</span><span class="stop-pct">' + pct + '%</span></li>';
+            }).join('')}
+          </ol>
           </section>
 
+          ${renderGoalStrip()}
           <section class="mixed-strip">
             <div>
               <strong class="display-font" style="font-size:1.08rem;">Mixed Course Practice</strong>
@@ -1228,6 +1451,166 @@
         stopEssayTimer();
         renderHome();
       }
+
+      // ---- Cook Loop: Focus Timer, Zen Mode, Font Comfort, Daily Goal, Scroll Progress, Shortcuts ----
+      let focusTimerSec = 25 * 60;
+      let focusTimerMode = 'focus'; // 'focus' | 'break'
+      let focusTimerRunning = false;
+      let focusTimerInterval = null;
+
+      function formatMMSS(sec) {
+        const m = String(Math.floor(sec / 60)).padStart(2, '0');
+        const s = String(sec % 60).padStart(2, '0');
+        return `${m}:${s}`;
+      }
+
+      function updateFocusTimerUI() {
+        const btn = document.getElementById('focusTimerBtn');
+        if (!btn) return;
+        const icon = focusTimerMode === 'focus' ? '🍅' : '🍵';
+        btn.textContent = `${icon} ${formatMMSS(focusTimerSec)}`;
+        btn.classList.toggle('running', focusTimerRunning);
+      }
+
+      function toggleFocusTimer() {
+        if (focusTimerRunning) {
+          clearInterval(focusTimerInterval);
+          focusTimerRunning = false;
+        } else {
+          focusTimerRunning = true;
+          focusTimerInterval = setInterval(() => {
+            focusTimerSec--;
+            if (focusTimerSec <= 0) {
+              clearInterval(focusTimerInterval);
+              focusTimerRunning = false;
+              if (focusTimerMode === 'focus') {
+                addXP(25, '25m Focus session complete');
+                focusTimerMode = 'break';
+                focusTimerSec = 5 * 60;
+              } else {
+                focusTimerMode = 'focus';
+                focusTimerSec = 25 * 60;
+              }
+            }
+            updateFocusTimerUI();
+          }, 1000);
+        }
+        updateFocusTimerUI();
+      }
+
+      function switchFocusTimerMode() {
+        clearInterval(focusTimerInterval);
+        focusTimerRunning = false;
+        focusTimerMode = focusTimerMode === 'focus' ? 'break' : 'focus';
+        focusTimerSec = focusTimerMode === 'focus' ? 25 * 60 : 5 * 60;
+        updateFocusTimerUI();
+        toast(focusTimerMode === 'focus' ? 'Switched to 25m Focus' : 'Switched to 5m Tea Break');
+      }
+
+      const FONT_SIZES = ['15.5px', '16.5px', '18px', '19.5px'];
+      let fontIdx = Number(localStorage.getItem('romantic_font_idx') || 1);
+      if (fontIdx < 0 || fontIdx >= FONT_SIZES.length) fontIdx = 1;
+      function applyFontComfort() {
+        document.documentElement.style.setProperty('--reader-size', FONT_SIZES[fontIdx]);
+        const btn = document.getElementById('fontComfortBtn');
+        if (btn) btn.textContent = fontIdx === 0 ? 'A-' : fontIdx === 1 ? 'A' : fontIdx === 2 ? 'A+' : 'A++';
+      }
+      applyFontComfort();
+
+      // ---- Floating focus ring wiring ----
+      (function wireRing() {
+        function updateRingUI() {
+          const ring = document.getElementById('focusRingBtn');
+          const arcEl = document.getElementById('focusRingArc');
+          const emojiEl = document.getElementById('focusRingEmoji');
+          const labelEl = document.getElementById('focusRingLabel');
+          if (!ring) return;
+          const totalSec = focusTimerMode === 'focus' ? 25 * 60 : 5 * 60;
+          const fraction = focusTimerSec / totalSec;
+          const C = 2 * Math.PI * 24;
+          if (arcEl) arcEl.style.strokeDashoffset = String(C * (1 - fraction));
+          if (emojiEl) emojiEl.textContent = focusTimerMode === 'focus' ? '\uD83C\uDF45' : '\uD83C\uDF75';
+          if (labelEl) labelEl.textContent = formatMMSS(focusTimerSec);
+          ring.classList.toggle('running', focusTimerRunning);
+        }
+        window._updateRingUI = updateRingUI;
+        document.getElementById('focusRingBtn')?.addEventListener('click', () => {
+          toggleFocusTimer();
+          updateRingUI();
+        });
+        document.getElementById('focusRingBtn')?.addEventListener('dblclick', (e) => {
+          e.stopPropagation();
+          switchFocusTimerMode();
+          updateRingUI();
+        });
+        updateRingUI();
+        // Patch updateFocusTimerUI to also refresh ring
+        const _origUpdate = updateFocusTimerUI;
+        // Override via interval — ring updates every second when timer runs
+        setInterval(() => { if (focusTimerRunning) updateRingUI(); }, 1000);
+      })();
+
+
+      function toggleZenMode() {
+        document.body.classList.toggle('zen-mode');
+        const on = document.body.classList.contains('zen-mode');
+        const btn = document.getElementById('zenModeBtn');
+        if (btn) btn.classList.toggle('pill-accent', on);
+        toast(on ? 'Focus Mode on (press F to exit)' : 'Focus Mode off');
+      }
+
+      function renderGoalStrip() {
+        const today = new Date().toISOString().slice(0, 10);
+        const daily = (state.dailyLog && state.dailyLog[today]) || 0;
+        const target = 15;
+        const pct = Math.min(100, Math.round((daily / target) * 100));
+        const streak = Object.keys(state.studyDays || {}).length;
+        return `
+          <section class="goal-strip" aria-label="Daily study goal">
+            <div class="row-flex" style="gap:10px;">
+              <span class="badge badge-gold">🔥 ${streak} day${streak === 1 ? '' : 's'} active</span>
+              <span><strong>Today's Focus Goal:</strong> ${daily} / ${target} practice items</span>
+            </div>
+            <div class="goal-bar-wrap">
+              <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </div>
+            <span class="kbd-hint"><kbd>F</kbd> Focus Mode · <kbd>Space</kbd> Flip · <kbd>1-4</kbd> Quiz</span>
+          </section>
+        `;
+      }
+
+      window.addEventListener('scroll', () => {
+        const bar = document.getElementById('readProgressBar');
+        if (!bar) return;
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        bar.style.width = max > 0 ? `${Math.min(100, (doc.scrollTop / max) * 100)}%` : '0%';
+      }, { passive: true });
+
+      document.getElementById('focusTimerBtn')?.addEventListener('click', toggleFocusTimer);
+      document.getElementById('focusTimerBtn')?.addEventListener('dblclick', switchFocusTimerMode);
+      document.getElementById('fontComfortBtn')?.addEventListener('click', () => {
+        fontIdx = (fontIdx + 1) % FONT_SIZES.length;
+        localStorage.setItem('romantic_font_idx', String(fontIdx));
+        applyFontComfort();
+      });
+      document.getElementById('zenModeBtn')?.addEventListener('click', toggleZenMode);
+
+      document.addEventListener('keydown', (e) => {
+        const tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (e.key === 'f' || e.key === 'F') {
+          e.preventDefault();
+          toggleZenMode();
+        } else if (['1', '2', '3', '4'].includes(e.key)) {
+          const opts = document.querySelectorAll('.quiz-opt:not([disabled])');
+          const idx = Number(e.key) - 1;
+          if (opts[idx]) opts[idx].click();
+        } else if (e.key === 'Enter') {
+          const nextBtn = document.getElementById('qNextBtn') || document.getElementById('mqNextBtn');
+          if (nextBtn && !nextBtn.disabled) nextBtn.click();
+        }
+      });
 
       function renderModule() {
         const mod = cache[view.modId];
@@ -1345,7 +1728,7 @@
           `).join('');
           const devices = (w.devices || []).map(d => `
             <div class="card-item">
-              <strong>${escHtml(d.device)}</strong> ${d.example ? `— <em>“${escHtml(d.example)}”</em>` : ''}
+              <strong>${escHtml(d.device)}</strong> ${d.example ? `- <em>“${escHtml(d.example)}”</em>` : ''}
               <div style="margin-top:4px;">${formatText(d.effect)}</div>
             </div>
           `).join('');
@@ -1944,7 +2327,7 @@
           const wsId = `rtc:${mod.id}:${item.idx}`;
           if (sc < 7) {
             logWeakSpot({ id: wsId, modId: mod.id, type: 'rtc', label: `${item.work} (${item.where})`, detail: `Scored ${sc}/10`, klIndex: item.idx });
-            toast(`Saved ${sc}/10 — added to Weak Spots`);
+            toast(`Saved ${sc}/10 - added to Weak Spots`);
           } else {
             markWeakSpotFixed(wsId);
             awardXP(15, 'RTC Drill');
@@ -2136,5 +2519,18 @@
       });
     })();
   </script>
+  <button class="focus-ring" id="focusRingBtn"
+    title="Pomodoro Timer — click to start/stop, double-click to switch mode"
+    aria-label="Focus timer">
+    <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="28" cy="28" r="24" stroke="rgba(201,91,60,0.2)" stroke-width="4"/>
+      <circle id="focusRingArc" cx="28" cy="28" r="24"
+        stroke="#c95b3c" stroke-width="4" stroke-linecap="round"
+        stroke-dasharray="150.8" stroke-dashoffset="150.8"
+        transform="rotate(-90 28 28)" style="transition:stroke-dashoffset 1s linear;"/>
+    </svg>
+    <span class="ring-emoji" id="focusRingEmoji">🍅</span>
+    <span class="ring-label" id="focusRingLabel">25:00</span>
+  </button>
 </body>
 </html>
